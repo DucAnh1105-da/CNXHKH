@@ -1,0 +1,95 @@
+{
+  "chapter_id": "CH03",
+  "chapter_title": "Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+  "overview": {
+    "objectives": [
+      "Phân tích các nghĩa của CNXH và vị thế thời kỳ quá độ",
+      "Nêu đặc điểm, điều kiện, mục đích của thời kỳ quá độ",
+      "Giải thích đường lối, cơ sở kinh tế, quá độ ở Việt Nam",
+      "Vận dụng vào tình huống thực tiễn"
+    ],
+    "main_concepts": ["Chủ nghĩa xã hội", "Thời kỳ quá độ", "Độc lập dân tộc và CNXH", "Kinh tế thị trường định hướng XHCN"],
+    "arguments": ["CNXH là hình thái cộng sản chủ nghĩa, giai đoạn đầu của hình thái ấy", "Quá độ là quá trình lâu dài, cần đấu tranh và đổi mới"],
+    "prerequisites": ["Chương 1, Chương 2"]
+  },
+  "topics": [
+    {
+      "id": "T1",
+      "title": "Khái niệm CNXH và thời kỳ quá độ lên CNXH",
+      "video_ids": ["VIDEO006"],
+      "sections": [
+        { "title": "Định nghĩa", "content": "CNXH là chế độ xã hội tốt đẹp, giai đoạn đầu của hình thái kinh tế - xã hội cộng sản chủ nghĩa, dựa trên nền kinh tế có sự công hữu, Nhà nước XHCN và sự lãnh đạo của Đảng Cộng sản." },
+        { "title": "Cơ sở lý luận", "content": "Học thuyết hình thái kinh tế - xã hội của C. Mác - Ph. Ăngghen, được V.I. Lênin bổ sung và hiện thực hóa." },
+        { "title": "Bối cảnh lịch sử", "content": "Sự phát triển CNTB, phong trào công nhân và trào lưu xã hội chủ nghĩa tạo nhu cầu lý luận về CNXH." },
+        { "title": "Đặc điểm", "content": "Có nền tảng kinh tế mới, nhà nước XHCN, liên minh giai cấp, Đảng lãnh đạo; mục tiêu giải phóng con người." },
+        { "title": "Phân loại", "content": "CNXH theo nghĩa chế độ, theo nghĩa phong trào, theo nghĩa lý luận; thời kỳ quá độ là giai đoạn thực hiện CNXH." },
+        { "title": "Luận điểm quan trọng", "content": "Thời kỳ quá độ từ khi giành chính quyền đến khi xây dựng xong CNXH." },
+        { "title": "Quan hệ khái niệm", "content": "CNXH (chế độ) gắn với thời kỳ quá độ (quá trình) và với hình thái cộng sản chủ nghĩa." },
+        { "title": "Ý nghĩa thực tiễn", "content": "Trả lời câu hỏi ‘CNXH là gì và đạt được khi nào’." },
+        { "title": "Ví dụ, ứng dụng", "content": "Việt Nam từ 1945/1954 đến nay là quá trình quá độ, chưa ‘xong’ theo nghĩa đầy đủ." },
+        { "title": "Lỗi thường gặp", "content": "Coi CNXH là một trạng thái đã hoàn tất, hoặc thời kỳ quá độ là một thời điểm." }
+      ],
+      "key_points": ["CNXH là giai đoạn đầu của hình thái cộng sản chủ nghĩa", "Quá độ: từ giành chính quyền đến xây xong CNXH"],
+      "common_mistakes": ["Đồng nhất CNXH với thời kỳ quá độ", "Nhầm ‘chế độ’ với ‘quá trình’"],
+      "exam_notes": "Hay hỏi khái niệm CNXH, thời kỳ quá độ, mốc bắt đầu/kết thúc."
+    },
+    {
+      "id": "T2",
+      "title": "Đặc điểm, điều kiện, mục đích của thời kỳ quá độ",
+      "video_ids": ["VIDEO007", "VIDEO008", "VIDEO009"],
+      "sections": [
+        { "title": "Định nghĩa", "content": "Thời kỳ quá độ là giai đoạn chuyển từ CNTB sang CNXH, có đấu tranh, xây dựng thể chế mới và phát triển kinh tế - xã hội mới." },
+        { "title": "Cơ sở lý luận", "content": "Quy luật phát triển hình thái kinh tế - xã hội; duy vật lịch sử; vai trò chủ quan của con người." },
+        { "title": "Bối cảnh lịch sử", "content": "Các nước quá độ theo những con đường, điều kiện khác nhau; Việt Nam quá độ bằng đổi mới." },
+        { "title": "Đặc điểm", "content": "Có đấu tranh giai cấp/tư tưởng, xây dựng Nhà nước, phát triển kinh tế, xây dựng con người; lâu dài." },
+        { "title": "Phân loại", "content": "Có thể theo con đường, điều kiện, mức độ; quá độ kiểu Xô viết, quá độ kiểu đổi mới." },
+        { "title": "Luận điểm quan trọng", "content": "Quá độ không thể bỏ qua đấu tranh và thể chế; không thể áp đặt mô hình." },
+        { "title": "Quan hệ khái niệm", "content": "Đặc điểm gắn với điều kiện, mục đích, đường lối và thực tiễn." },
+        { "title": "Ý nghĩa thực tiễn", "content": "Cơ sở cho hoạch định chính sách, phát triển kinh tế, xây dựng con người." },
+        { "title": "Ví dụ, ứng dụng", "content": "Đổi mới ở Việt Nam: kinh tế thị trường định hướng XHCN, hội nhập, CNH-HĐH." },
+        { "title": "Lỗi thường gặp", "content": "Tuyệt đối hóa một đặc điểm, bỏ qua đấu tranh hoặc bỏ qua vai trò chủ quan." }
+      ],
+      "key_points": ["Đấu tranh + xây dựng thể chế + phát triển kinh tế", "Lâu dài, không áp đặt mô hình"],
+      "common_mistakes": ["Coi quá độ chỉ là kinh tế", "Không nhắc đấu tranh tư tưởng"],
+      "exam_notes": "Hay hỏi đặc điểm, điều kiện, mục đích, tính tất yếu khách quan."
+    },
+    {
+      "id": "T3",
+      "title": "Đường lối, cơ sở kinh tế và quá độ ở Việt Nam",
+      "video_ids": ["VIDEO010"],
+      "sections": [
+        { "title": "Định nghĩa", "content": "Đường lối quá độ ở Việt Nam là độc lập dân tộc gắn liền với CNXH, dân chủ XHCN, kinh tế thị trường định hướng XHCN, hội nhập quốc tế." },
+        { "title": "Cơ sở lý luận", "content": "Vận dụng sáng tạo quan điểm Mác - Lênin và tư tưởng Hồ Chí Minh vào điều kiện Việt Nam." },
+        { "title": "Bối cảnh lịch sử", "content": "Đổi mới 1986, hội nhập, phát triển kinh tế thị trường, giữ vai trò lãnh đạo của Đảng." },
+        { "title": "Đặc điểm", "content": "Kết hợp chủ quan - khách quan, dân chủ - tập trung, nhanh - chắc, phù hợp điều kiện." },
+        { "title": "Phân loại", "content": "Có thể theo lĩnh vực: kinh tế, chính trị, văn hoá, xã hội, an ninh - quốc phòng." },
+        { "title": "Luận điểm quan trọng", "content": "Cơ sở kinh tế là nền kinh tế thị trường định hướng XHCN, nhiều thành phần, công hữu là sở hữu chủ yếu." },
+        { "title": "Quan hệ khái niệm", "content": "Đường lối gắn với thể chế, pháp luật, quản lý nhà nước và dân chủ." },
+        { "title": "Ý nghĩa thực tiễn", "content": "Định hướng phát triển, thu hút đầu tư, hội nhập, nâng cao đời sống." },
+        { "title": "Ví dụ, ứng dụng", "content": "Kinh tế thị trường nhiều thành phần, đổi mới thể chế, công nghiệp hóa, số hoá." },
+        { "title": "Lỗi thường gặp", "content": "Coi CNXH là ‘kinh tế kế hoạch hóa thuần túy’ hoặc ‘thị trường tự do thuần túy’." }
+      ],
+      "key_points": ["Độc lập dân tộc gắn liền với CNXH", "Kinh tế thị trường định hướng XHCN", "Nhiều thành phần, công hữu chủ yếu"],
+      "common_mistakes": ["Khẳng định chỉ có công hữu hoặc chỉ có tư nhân", "Bỏ qua hội nhập"],
+      "exam_notes": "Hay hỏi đường lối, cơ sở kinh tế, đặc điểm quá độ ở Việt Nam."
+    }
+  ],
+  "chapter_summary": "CNXH là chế độ, giai đoạn đầu của hình thái cộng sản chủ nghĩa; thời kỳ quá độ là quá trình lâu dài từ khi giành chính quyền đến khi xây xong CNXH. Việt Nam quá độ bằng đường lối độc lập dân tộc gắn liền với CNXH và kinh tế thị trường định hướng XHCN.",
+  "key_concept_table": [
+    { "term": "CNXH", "definition": "Chế độ, giai đoạn đầu của hình thái KT-XH cộng sản chủ nghĩa" },
+    { "term": "Thời kỳ quá độ", "definition": "Quá trình từ giành chính quyền đến xây xong CNXH" },
+    { "term": "Kinh tế thị trường định hướng XHCN", "definition": "Nền kinh tế nhiều thành phần, công hữu chủ yếu, nhà nước điều tiết" }
+  ],
+  "timeline": [
+    { "year": "1917", "event": "Cách mạng Tháng Mười - quá độ kiểu Xô viết" },
+    { "year": "1945", "event": "Cách mạng Tháng Tám, Việt Nam có chính quyền" },
+    { "year": "1986", "event": "Đại hội VI - đổi mới, quá độ theo kinh tế thị trường" },
+    { "year": "2020", "event": "Hoàn thiện các Đề án, định hướng phát triển dài hạn" }
+  ],
+  "exam_prep": {
+    "facts": ["Thời kỳ quá độ: giành chính quyền → xây xong CNXH", "Đổi mới 1986"],
+    "distinctions": ["CNXH ≠ thời kỳ quá độ", "Quá độ ≠ mô hình áp đặt"],
+    "traps": ["Coi quá độ là ngắn hạn", "Khẳng định một loại kinh tế duy nhất"]
+  },
+  "sources": ["SRC001"]
+}

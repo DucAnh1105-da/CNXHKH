@@ -1,0 +1,95 @@
+{
+  "chapter_id": "CH04",
+  "chapter_title": "Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa",
+  "overview": {
+    "objectives": [
+      "Giải thích khái niệm dân chủ, dân chủ XHCN",
+      "Phân tích Nhà nước XHCN và nhà nước pháp quyền XHCN",
+      "Nêu quyền công dân, vai trò pháp luật, kiểm tra giám sát",
+      "Vận dụng vào thực tiễn Việt Nam"
+    ],
+    "main_concepts": ["Dân chủ", "Dân chủ XHCN", "Nhà nước XHCN", "Pháp quyền XHCN"],
+    "arguments": ["Dân chủ là quyền lực thuộc về nhân dân", "Nhà nước XHCN là nhà nước của nhân dân, do nhân dân, cho nhân dân làm chủ"],
+    "prerequisites": ["Chương 1, Chương 3"]
+  },
+  "topics": [
+    {
+      "id": "T1",
+      "title": "Dân chủ và dân chủ xã hội chủ nghĩa",
+      "video_ids": ["VIDEO011", "VIDEO012"],
+      "sections": [
+        { "title": "Định nghĩa", "content": "Dân chủ là quyền lực thuộc về nhân dân, nhân dân là chủ nhân của nhà nước. Dân chủ XHCN là nền dân chủ do giai cấp công nhân lãnh đạo, nhằm mục đích giải phóng và phát triển con người." },
+        { "title": "Cơ sở lý luận", "content": "Duy vật lịch sử, quan điểm về quyền lực và dân chủ; sự thống nhất giữa dân chủ và Nhà nước." },
+        { "title": "Bối cảnh lịch sử", "content": "Dân chủ Hy Lạp cổ đại, đấu tranh của các giai cấp, phát triển dân chủ hiện đại; dân chủ XHCN gắn với cách mạng XHCN." },
+        { "title": "Đặc điểm", "content": "Đan xen quyền lực, quyền lợi; gắn với thể chế, pháp luật, tham gia của nhân dân; có tính phong tục - lịch sử." },
+        { "title": "Phân loại", "content": "Dân chủ trực tiếp/gián tiếp, dân chủ ở các lĩnh vực, dân chủ XHCN và dân chủ tư bản." },
+        { "title": "Luận điểm quan trọng", "content": "Dân chủ không chỉ là bầu cử mà là quyền làm chủ thực chất gắn với thể chế và trách nhiệm." },
+        { "title": "Quan hệ khái niệm", "content": "Dân chủ gắn với Nhà nước, pháp luật, tổ chức chính trị - xã hội và Đảng lãnh đạo." },
+        { "title": "Ý nghĩa thực tiễn", "content": "Tăng cường sự đồng thuận, trách nhiệm, hiệu quả quản lý." },
+        { "title": "Ví dụ, ứng dụng", "content": "Bầu cử, nghị hội, hiệp thương, dân chủ ở cơ sở, đoàn thể." },
+        { "title": "Lỗi thường gặp", "content": "Đồng nhất dân chủ với bầu cử; coi dân chủ chỉ là hình thức." }
+      ],
+      "key_points": ["Quyền lực thuộc về nhân dân", "Dân chủ XHCN gắn thể chế và thực tiễn"],
+      "common_mistakes": ["Chỉ nói bầu cử", "Coi dân chủ là của một giai cấp"],
+      "exam_notes": "Hay hỏi khái niệm dân chủ, dân chủ XHCN, nội dung cơ bản."
+    },
+    {
+      "id": "T2",
+      "title": "Nhà nước XHCN và nhà nước pháp quyền XHCN",
+      "video_ids": ["VIDEO013", "VIDEO014"],
+      "sections": [
+        { "title": "Định nghĩa", "content": "Nhà nước XHCN là nhà nước của nhân dân, do nhân dân, cho nhân dân làm chủ, là công cụ của giai cấp công nhân (qua Đảng) để thực hiện quyền làm chủ. Nhà nước pháp quyền XHCN là nhà nước mà nhân dân là chủ thể tối cao, hiến pháp - pháp luật có hiệu lực, quyền lực bị kiểm soát." },
+        { "title": "Cơ sở lý luận", "content": "Quan điểm về Nhà nước, quyền lực, pháp quyền; vai trò của Đảng, Nhà nước, nhân dân." },
+        { "title": "Bối cảnh lịch sử", "content": "Nhà nước qua các hình thức; cách mạng XHCN ra đời Nhà nước XHCN; pháp quyền phát triển." },
+        { "title": "Đặc điểm", "content": "Bản chất giai cấp, chức năng, hình thức tổ chức; pháp quyền gắn hiến pháp, kiểm soát quyền lực." },
+        { "title": "Phân loại", "content": "Nhà nước XHCN theo quy mô, hình thức; nhà nước pháp quyền XHCN như một hình thức hoàn thiện." },
+        { "title": "Luận điểm quan trọng", "content": "Nhà nước XHCN không thay thế vai trò của nhân dân; nhân dân làm chủ qua các cơ quan, thể chế." },
+        { "title": "Quan hệ khái niệm", "content": "Nhà nước gắn với pháp luật, dân chủ, Đảng và xã hội." },
+        { "title": "Ý nghĩa thực tiễn", "content": "Cơ sở cho quản lý xã hội, bảo đảm quyền công dân, chống tham nhũng." },
+        { "title": "Ví dụ, ứng dụng", "content": "Hiến pháp, Quốc hội, cơ quan hành chính, kiểm tra giám sát, phản ánh ý kiến dân." },
+        { "title": "Lỗi thường gặp", "content": "Coi Nhà nước XHCN là ‘nhà nước không có quyền lực’; bỏ qua kiểm soát quyền lực." }
+      ],
+      "key_points": ["Nhà nước của nhân dân, do nhân dân, cho nhân dân làm chủ", "Pháp quyền: hiến pháp - pháp luật, kiểm soát quyền lực"],
+      "common_mistakes": ["Nhầm Nhà nước XHCN với nhà nước thông thường", "Coi pháp quyền chỉ là có luật"],
+      "exam_notes": "Hay hỏi khái niệm Nhà nước XHCN, pháp quyền, vai trò hiến pháp - pháp luật."
+    },
+    {
+      "id": "T3",
+      "title": "Quyền công dân, kiểm tra, giám sát và thực tiễn",
+      "video_ids": [],
+      "sections": [
+        { "title": "Định nghĩa", "content": "Quyền con người, quyền công dân là các quyền cơ bản, phổ quát, được Nhà nước bảo đảm. Kiểm tra, giám sát là cơ chế kiểm soát quyền lực và bảo đảm trách nhiệm." },
+        { "title": "Cơ sở lý luận", "content": "Quyền con người, pháp luật, dân chủ, trách nhiệm của chủ thể quyền lực." },
+        { "title": "Bối cảnh lịch sử", "content": "Phát triển quyền con người, kiểm soát quyền lực, chống tham nhũng, tiêu cực." },
+        { "title": "Đặc điểm", "content": "Có tính phổ quát, pháp lý, kèm nghĩa vụ; kiểm tra giám sát cần tổ chức, minh bạch." },
+        { "title": "Phân loại", "content": "Quyền chính trị, kinh tế, văn hoá - xã hội; kiểm tra, giám sát qua cơ quan, nhánh, nhân dân, tổ chức." },
+        { "title": "Luận điểm quan trọng", "content": "Quyền đi kèm nghĩa vụ; giám sát cần nhiều chủ thể, không tự giám sát một cách trọn vẹn." },
+        { "title": "Quan hệ khái niệm", "content": "Quyền công dân gắn với dân chủ, Nhà nước pháp quyền, pháp luật." },
+        { "title": "Ý nghĩa thực tiễn", "content": "Bảo đảm công bằng, hiệu quả, chống xâm hại quyền lợi." },
+        { "title": "Ví dụ, ứng dụng", "content": "Tiếp họp, phản ánh, khiếu nại, kiểm tra nhà nước, giám sát của Mặt trận, đoàn thể." },
+        { "title": "Lỗi thường gặp", "content": "Quyền chỉ là đặc quyền; giám sát chỉ do một cơ quan thực hiện." }
+      ],
+      "key_points": ["Quyền và nghĩa vụ", "Kiểm soát quyền lực nhiều chủ thể"],
+      "common_mistakes": ["Chỉ nói quyền, bỏ nghĩa vụ", "Một cơ quan tự giám sát"],
+      "exam_notes": "Hay hỏi quyền công dân, kiểm tra giám sát, vai trò pháp luật."
+    }
+  ],
+  "chapter_summary": "Dân chủ XHCN là quyền lực thuộc về nhân dân, gắn với thể chế và thực tiễn. Nhà nước XHCN là nhà nước của nhân dân, do nhân dân, cho nhân dân làm chủ; pháp quyền XHCN đòi hiến pháp - pháp luật và kiểm soát quyền lực.",
+  "key_concept_table": [
+    { "term": "Dân chủ XHCN", "definition": "Nền dân chủ nhân dân, gắn với giai cấp công nhân lãnh đạo và Nhà nước XHCN" },
+    { "term": "Nhà nước XHCN", "definition": "Nhà nước của nhân dân, do nhân dân, cho nhân dân làm chủ" },
+    { "term": "Pháp quyền XHCN", "definition": "Nhân dân là chủ thể tối cao, hiến pháp - pháp luật có hiệu lực, quyền lực được kiểm soát" }
+  ],
+  "timeline": [
+    { "year": "1789", "event": "Cách mạng Pháp - tư tưởng dân chủ, quyền con người" },
+    { "year": "1917-1945", "event": "Hình thức hóa Nhà nước XHCN" },
+    { "year": "1946", "event": "Hiến pháp đầu tiên của Việt Nam" },
+    { "year": "2013", "event": "Hiến pháp hiện hành, pháp quyền XHCN" }
+  ],
+  "exam_prep": {
+    "facts": ["Dân chủ là quyền lực thuộc về nhân dân", "Nhà nước XHCN: của dân, do dân, cho dân làm chủ"],
+    "distinctions": ["Dân chủ ≠ dân chủ XHCN", "Nhà nước XHCN ≠ nhà nước pháp quyền (quan hệ bổ sung)"],
+    "traps": ["Đồng nhất dân chủ với bầu cử", "Coi pháp quyền chỉ là có luật"]
+  },
+  "sources": ["SRC001"]
+}

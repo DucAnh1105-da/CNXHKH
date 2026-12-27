@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CNXHKH — Chủ nghĩa xã hội khoa học</title>
+  <meta name="description" content="Nền tảng học Chủ nghĩa xã hội khoa học: lý thuyết, giảng video, ngân hàng câu hỏi, luyện tập, thi thử và thống kê." />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="manifest" href="manifest.webmanifest" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">CN</div>
+        <div>
+          <strong>CNXHKH</strong>
+          <span>Chủ nghĩa xã hội khoa học</span>
+        </div>
+      </div>
+      <nav aria-label="Điều hướng chính">
+        <a href="#/dashboard" data-nav="dashboard"><span>1.</span> Dashboard</a>
+        <a href="#/theory" data-nav="theory"><span>2.</span> Lý thuyết</a>
+        <a href="#/videos" data-nav="videos"><span>3.</span> Giảng video</a>
+        <a href="#/bank" data-nav="bank"><span>4.</span> Ngân hàng câu hỏi</a>
+        <a href="#/practice" data-nav="practice"><span>5.</span> Luyện tập</a>
+        <a href="#/exam" data-nav="exam"><span>6.</span> Thi thử</a>
+        <a href="#/mistakes" data-nav="mistakes"><span>7.</span> Câu hỏi sai</a>
+        <a href="#/stats" data-nav="stats"><span>8.</span> Thống kê</a>
+        <a href="#/bookmarks" data-nav="bookmarks"><span>9.</span> Đánh dấu</a>
+        <a href="#/settings" data-nav="settings"><span>10.</span> Cài đặt</a>
+      </nav>
+      <div class="sidebar-foot">
+        <div id="sidebar-progress"></div>
+        <button class="link-btn" id="theme-toggle" type="button">Chế độ tối</button>
+      </div>
+    </aside>
+    <main class="main" id="main">
+      <header class="topbar">
+        <div>
+          <button class="icon-btn mobile-only" id="menu-toggle" type="button" aria-label="Mở menu">☰</button>
+          <h1 id="page-title">Dashboard</h1>
+        </div>
+        <div class="topbar-right">
+          <span class="pill" id="top-progress">0% đã hoàn thành</span>
+          <button class="btn ghost" id="export-btn" data-action="export" type="button">Xuất dữ liệu</button>
+        </div>
+      </header>
+      <div id="view" class="view"></div>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="modal-root"></div>
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>

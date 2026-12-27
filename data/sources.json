@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "id": "SRC001",
+      "title": "Giáo trình Chủ nghĩa xã hội khoa học (Bộ Giáo dục và Đào tạo, bản sửa chữa 2019), 166 trang",
+      "type": "textbook",
+      "author": "Ban Chỉ đạo biên soạn giáo trình các môn Lý luận chính trị",
+      "url": "",
+      "reliability": "HIGH",
+      "notes": "Nguồn chuẩn cho nội dung lý thuyết và đối chiếu 74 câu hỏi."
+    },
+    {
+      "id": "SRC002",
+      "title": "Playlist YouTube: CHỦ NGHĨA XÃ HỘI KHOA HỌC (Elevate Media / SCIENTIFIC SOCIALISM)",
+      "type": "video",
+      "author": "Elevate Media; SCIENTIFIC SOCIALISM",
+      "url": "https://www.youtube.com/playlist?list=PLMu6BBxGFAG41OqE4nLc825QEO7Zo6gWm",
+      "reliability": "MEDIUM",
+      "notes": "25 video; metadata lấy bằng yt-dlp 2026-12-27. Một số video bằng tiếng Anh."
+    },
+    {
+      "id": "SRC003",
+      "title": "Ngân hàng câu hỏi CNXHKH (74 câu) do người dùng xây dựng, đã đối chiếu giáo trình 2019",
+      "type": "question_bank",
+      "author": "Người dùng",
+      "url": "",
+      "reliability": "MEDIUM",
+      "notes": "Giữ nguyên nội dung; cập nhật trạng thái VERIFIED_TEXTBOOK và nguồn SRC001."
+    }
+  ]
+}

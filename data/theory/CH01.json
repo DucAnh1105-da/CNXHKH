@@ -1,0 +1,95 @@
+{
+  "chapter_id": "CH01",
+  "chapter_title": "Nhập môn Chủ nghĩa xã hội khoa học",
+  "overview": {
+    "objectives": [
+      "Phân biệt CNXH khoa học theo nghĩa hẹp và rộng",
+      "Trình bày nguồn cội và sự ra đời của CNXH khoa học",
+      "Giải thích tư tưởng XHCN và hạn chế của chủ nghĩa không tưởng",
+      "Nêu đối tượng, chức năng, phương pháp, ý nghĩa của CNXH khoa học"
+    ],
+    "main_concepts": ["Chủ nghĩa xã hội khoa học", "Tư tưởng xã hội chủ nghĩa", "Chủ nghĩa xã hội không tưởng", "Duy vật biện chứng - duy vật lịch sử"],
+    "arguments": ["CNXH khoa học ra đời cùng CNTB, trên cơ sở phép thử thực tiễn và lý luận duy vật", "Tư tưởng XHCN trước Mác là nền tảng nhưng còn chủ quan, trừu tượng"],
+    "prerequisites": ["Kiến thức cơ bản về lịch sử tư tưởng phương Tây", "Khái niệm cơ bản về giai cấp, sản xuất, tư bản"]
+  },
+  "topics": [
+    {
+      "id": "T1",
+      "title": "Khái niệm, nguồn cội và sự ra đời của CNXH khoa học",
+      "video_ids": [],
+      "sections": [
+        { "title": "Định nghĩa", "content": "Theo nghĩa hẹp, CNXH khoa học là một trong ba bộ phận hợp thành của chủ nghĩa Mác - Lênin, khoa học về sứ mệnh lịch sử của giai cấp công nhân và về sự ra đời, mục đích, nhiệm vụ của CNXH. Theo nghĩa rộng, đó là chủ nghĩa Mác - Lênin luận giải sự chuyển biến tất yếu từ CNTB lên CNXH và CNCS." },
+        { "title": "Cơ sở lý luận", "content": "Nền tảng là quan điểm duy vật biện chứng và duy vật lịch sử, lý luận kinh tế - triết học về giá trị, tiền bạc, tư bản, và tư tưởng chính trị - xã hội của C. Mác - Ph. Ăngghen." },
+        { "title": "Bối cảnh lịch sử", "content": "Năm 1840s, CNTB với cách mạng công nghiệp tạo ra lực lượng sản xuất lớn hơn bao giờ hết, làm mâu thuẫn giữa lực lượng sản xuất xã hội hóa và quan hệ sản xuất tư bản chủ nghĩa trở nên gay gắt." },
+        { "title": "Đặc điểm", "content": "Khoa học, hệ thống, dựa trên thực tiễn, định hướng cho phong trào công nhân và sự xây dựng CNXH." },
+        { "title": "Phân loại / cấu trúc", "content": "Có hai nghĩa: rộng (chủ nghĩa Mác - Lênin) và hẹp (một bộ phận của chủ nghĩa Mác - Lênin). Trong môn học, nghiên cứu theo nghĩa hẹp." },
+        { "title": "Luận điểm quan trọng", "content": "C. Mác - Ph. Ăngghen khẳng định CNXH khoa học không phải là học thuyết ‘đã được chứng minh từ thuở sơ khai’ mà là sự tổng hợp kết quả đấu tranh thực tiễn." },
+        { "title": "Quan hệ khái niệm", "content": "CNXH khoa học nằm trong chủ nghĩa Mác - Lênin; kế thừa tư tưởng XHCN của các thế kỷ XVIII - XIX; bổ sung cho triết học và kinh tế chính trị." },
+        { "title": "Ý nghĩa thực tiễn", "content": "Cung cấp thế giới quan, quy luật và phương pháp để giai cấp công nhân, Đảng và Nhà nước hiểu con đường phát triển, xác định nhiệm vụ." },
+        { "title": "Ví dụ, ứng dụng", "content": "Ở Việt Nam, CNXH khoa học là cơ sở lập trường tư tưởng cho đường lối đổi mới, xây dựng kinh tế thị trường định hướng XHCN." },
+        { "title": "Lỗi thường gặp", "content": "Đánh đồng CNXH khoa học với chủ nghĩa xã hội nói chung; coi đó là tập quan điểm chủ quan của một đảng." }
+      ],
+      "key_points": ["Hai nghĩa: rộng và hẹp", "1848 - Tuyên ngôn của Đảng Cộng sản", "Ba nguồn cội: duy vật biện chứng - duy vật lịch sử; kinh tế chính trị; tư tưởng chính trị - xã hội"],
+      "common_mistakes": ["Nhầm ‘CNXH khoa học’ với ‘chủ nghĩa xã hội’", "Tưởng CNXH khoa học ra đời sau 1917"],
+      "exam_notes": "Trắc nghiệm hay hỏi: nghĩa hẹp/ rộng, năm 1848, tác phẩm Tuyên ngôn, ba nguồn cội."
+    },
+    {
+      "id": "T2",
+      "title": "Tư tưởng xã hội chủ nghĩa và lịch sử tư tưởng đến đầu thế kỷ XIX",
+      "video_ids": [],
+      "sections": [
+        { "title": "Định nghĩa", "content": "Tư tưởng XHCN là hệ thống quan niệm phản ánh nhu cầu, ước mơ, nguyện vọng của các giai cấp lao động về một xã hội không áp bức, bóc lột, mọi người bình đẳng và ấm no, hạnh phúc." },
+        { "title": "Cơ sở lý luận", "content": "Nêu cao giá trị con người, công bằng, bác ái; phản ứng trước chế độ bóc lột và bất bình đẳng." },
+        { "title": "Bối cảnh lịch sử", "content": "Thời cổ đại: quan niệm công bằng, ‘thành phố đẹp trời’; thời cận đại: T. More, T. Campanella, F. Bacon; đầu thế kỷ XIX: Babeuf, C. Fourier, Saint-Simon, Owen." },
+        { "title": "Đặc điểm", "content": "Mang tính khát vọng, chủ quan ở giai đoạn đầu, chưa có cơ sở khoa học thực tiễn." },
+        { "title": "Phân loại", "content": "CNXH không tưởng phê phán (More, Campanella, Babeuf, Fourier, Saint-Simon, Owen) và tư tưởng XHCN ra đời trong phong trào công nhân." },
+        { "title": "Luận điểm quan trọng", "content": "Babeuf đề xuất ‘chuyên chính cách mạng của những người lao động’; Fourier phê phán tích lũy tư bản; Owen thực nghiệm xã hội cộng sản." },
+        { "title": "Quan hệ khái niệm", "content": "Tư tưởng XHCN là khái niệm rộng, đi trước hệ thống lý luận CNXH khoa học." },
+        { "title": "Ý nghĩa thực tiễn", "content": "Đưa giá trị công bằng, giải phóng con người vào lý luận và thực tiễn cách mạng." },
+        { "title": "Ví dụ, ứng dụng", "content": "Các đô thị tưởng tượng, các làng cộng sản, phong trào công nhân đầu thế kỷ XIX." },
+        { "title": "Lỗi thường gặp", "content": "Gộp mọi nhà tư tưởng vào một thể loại; không phân biệt không tưởng phê phán với CNXH khoa học." }
+      ],
+      "key_points": ["Tư tưởng XHCN là ước mơ, nguyện vọng của giai cấp lao động", "Thế kỷ XIX: Babeuf, Fourier, Saint-Simon, Owen", "Hạn chế: chủ quan, trừu tượng, thiếu cơ sở khoa học"],
+      "common_mistakes": ["Coi T. More là tác giả CNXH khoa học", "Đánh đồng các nhà không tưởng với nhau"],
+      "exam_notes": "Hay hỏi ai đã viết Utopia, ai nêu ‘chuyên chính’, hạn chế của CNXH không tưởng."
+    },
+    {
+      "id": "T3",
+      "title": "Đối tượng, chức năng, phương pháp và ý nghĩa của CNXH khoa học",
+      "video_ids": [],
+      "sections": [
+        { "title": "Định nghĩa", "content": "Đối tượng là những quy luật và tính quy luật chính trị - xã hội của quá trình phát sinh, hình thành và phát triển hình thái kinh tế - xã hội cộng sản chủ nghĩa (giai đoạn thấp là CNXH)." },
+        { "title": "Cơ sở lý luận", "content": "Duy vật lịch sử và phương pháp luận khoa học; sự thống nhất biện chứng - lịch sử." },
+        { "title": "Bối cảnh lịch sử", "content": "Sự ra đời của khoa học xã hội học và yêu cầu phân tích lịch sử loài người theo quy luật." },
+        { "title": "Đặc điểm", "content": "Đối tượng hẹp, chính trị - xã hội, gắn với sự phát triển của hình thái cộng sản chủ nghĩa." },
+        { "title": "Phân loại", "content": "Có thể phân theo lĩnh vực: triết học, kinh tế chính trị, chính trị - xã hội." },
+        { "title": "Luận điểm quan trọng", "content": "CNXH khoa học không chỉ nghiên cứu CNXH mà còn luận giải quá trình đến với CNXH." },
+        { "title": "Quan hệ khái niệm", "content": "Đối tượng gắn với chức năng (trang bị tri thức, giáo dục, định hướng) và phương pháp (kết hợp logic - lịch sử, thống nhất lý luận - thực tiễn)." },
+        { "title": "Ý nghĩa thực tiễn", "content": "Giúp nghiên cứu có hệ thống, tránh cảm tính, phóng đại." },
+        { "title": "Ví dụ, ứng dụng", "content": "Phân tích sự chuyển biến từ CNTB sang CNXH ở các nước, trong đó có Việt Nam." },
+        { "title": "Lỗi thường gặp", "content": "Đối tượng bị hiểu là ‘toàn bộ xã hội’ hoặc ‘chỉ kinh tế’." }
+      ],
+      "key_points": ["Đối tượng: quy luật chính trị - xã hội của hình thái cộng sản chủ nghĩa", "Chức năng: khoa học, giáo dục, định hướng", "Phương pháp: duy vật biện chứng - lịch sử, thực tiễn"],
+      "common_mistakes": ["Đặt đối tượng là ‘mọi hình thái kinh tế - xã hội’", "Không phân biệt chức năng và nhiệm vụ"],
+      "exam_notes": "Hay hỏi đối tượng, chức năng (A-B-C trong nhiều ngân hàng), phương pháp, ý nghĩa."
+    }
+  ],
+  "chapter_summary": "CNXH khoa học ra đời gắn với CNTB và năm 1848; về nghĩa hẹp là một bộ phận của chủ nghĩa Mác - Lênin. Tư tưởng XHCN trước đó là nền tảng nhưng còn chủ quan; C. Mác - Ăngghen bổ sung bằng lý luận duy vật và thực tiễn.",
+  "key_concept_table": [
+    { "term": "CNXH khoa học (hẹp)", "definition": "Một bộ phận của chủ nghĩa Mác - Lênin, khoa học về sứ mệnh CCP và CNXH" },
+    { "term": "Tư tưởng XHCN", "definition": "Hệ thống quan niệm, ước mơ của giai cấp lao động về xã hội không áp bức" },
+    { "term": "CNXH không tưởng", "definition": "Tư tưởng phê phán, đặt mức kỳ vọng cao nhưng thiếu cơ sở khoa học" }
+  ],
+  "timeline": [
+    { "year": "1516", "event": "T. More công bố Utopia" },
+    { "year": "1831-1834", "event": "Phong trào Li-on" },
+    { "year": "1840s", "event": "Cách mạng công nghiệp, CNTB phát triển" },
+    { "year": "1848", "event": "C. Mác - Ph. Ăngghen công bố Tuyên ngôn của Đảng Cộng sản" }
+  ],
+  "exam_prep": {
+    "facts": ["1848 - Tuyên ngôn của Đảng Cộng sản", "C. Mác (1818-1883), Ph. Ăngghen (1820-1895)"],
+    "distinctions": ["Nghĩa rộng vs nghĩa hẹp của CNXH khoa học"],
+    "traps": ["Nhầm CNXH khoa học với CNXH nói chung", "Đánh giá Utopia là CNXH khoa học"]
+  },
+  "sources": ["SRC001"]
+}

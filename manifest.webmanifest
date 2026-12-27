@@ -1,0 +1,18 @@
+{
+  "name": "CNXHKH — Chủ nghĩa xã hội khoa học",
+  "short_name": "CNXHKH",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f3d2e",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "assets/images/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0",
+  "subject": {
+    "subject_id": "CNXHKH",
+    "name": "Chủ nghĩa xã hội khoa học",
+    "name_en": "Scientific Socialism",
+    "textbook": "Giáo trình Chủ nghĩa xã hội khoa học (Bộ GD&ĐT, 2019), 166 trang"
+  },
+  "chapters": [
+    {
+      "id": "CH01",
+      "title": "Nhập môn Chủ nghĩa xã hội khoa học",
+      "description": "Khái niệm, nguồn cội, sự ra đời; tư tưởng xã hội chủ nghĩa và lịch sử tư tưởng đến đầu thế kỷ XIX; đối tượng, chức năng, phương pháp và ý nghĩa.",
+      "objectives": [
+        "Phân biệt CNXH khoa học theo nghĩa hẹp và rộng",
+        "Trình bày nguồn cội và sự ra đời của CNXH khoa học (1848)",
+        "Giải thích tư tưởng xã hội chủ nghĩa và những hạn chế của chủ nghĩa không tưởng",
+        "Nêu đối tượng, chức năng, phương pháp và ý nghĩa của CNXH khoa học"
+      ],
+      "topics": [
+        { "id": "T1", "title": "Khái niệm, nguồn cội và sự ra đời của CNXH khoa học", "theory_file": "theory/CH01.json", "video_ids": [] },
+        { "id": "T2", "title": "Tư tưởng xã hội chủ nghĩa và lịch sử tư tưởng đến đầu thế kỷ XIX", "theory_file": "theory/CH01.json", "video_ids": [] },
+        { "id": "T3", "title": "Đối tượng, chức năng, phương pháp và ý nghĩa của CNXH khoa học", "theory_file": "theory/CH01.json", "video_ids": [] }
+      ],
+      "summary": "CNXH khoa học là hệ thống lý luận khoa học (theo nghĩa hẹp) về nền xã hội chủ nghĩa, ra đời gắn với CNTB và với C. Mác - Ph. Ăngghen (Tuyên ngôn Đảng Cộng sản, 1848).",
+      "key_concepts": ["Chủ nghĩa xã hội khoa học", "Tư tưởng xã hội chủ nghĩa", "Chủ nghĩa xã hội không tưởng", "Duy vật biện chứng - duy vật lịch sử"],
+      "exam_prep": {
+        "facts": ["1848 - Tuyên ngôn của Đảng Cộng sản", "C. Mác sinh 1818, mất 1883; Ph. Ăngghen sinh 1820, mất 1895"],
+        "distinctions": ["CNXH khoa học (lý luận khoa học) ≠ chủ nghĩa xã hội không tưởng (chủ quan, trừu tượng)"],
+        "traps": ["Đánh đồng CNXH khoa học với chủ nghĩa Mác - Lênin theo nghĩa rộng", "Nhầm Mác với các nhà tư tưởng không tưởng"]
+      },
+      "sources": ["SRC001"]
+    },
+    {
+      "id": "CH02",
+      "title": "Sứ mệnh lịch sử của giai cấp công nhân",
+      "description": "Khái niệm và đặc điểm của giai cấp công nhân; sứ mệnh lịch sử; đấu tranh giai cấp; liên minh công - nông - trí thức; giai cấp công nhân hiện nay.",
+      "objectives": [
+        "Trình bày khái niệm, đặc điểm, vai trò của giai cấp công nhân",
+        "Phân tích sứ mệnh lịch sử và điều kiện quy định sứ mệnh",
+        "Giải thích vai trò của liên minh công - nông - trí thức",
+        "Phân tích giai cấp công nhân hiện nay"
+      ],
+      "topics": [
+        { "id": "T1", "title": "Khái niệm, đặc điểm, vai trò của giai cấp công nhân", "theory_file": "theory/CH02.json", "video_ids": ["VIDEO001", "VIDEO002"] },
+        { "id": "T2", "title": "Sứ mệnh lịch sử của giai cấp công nhân", "theory_file": "theory/CH02.json", "video_ids": ["VIDEO003", "VIDEO004", "VIDEO005"] },
+        { "id": "T3", "title": "Liên minh công - nông - trí thức và giai cấp công nhân hiện nay", "theory_file": "theory/CH02.json", "video_ids": [] }
+      ],
+      "summary": "Giai cấp công nhân là giai cấp lớn lao động, không sở hữu tư liệu sản xuất, có tính chất tiên phong. Sứ mệnh lịch sử của họ là thực hiện sự nghiệp giải phóng giai cấp và toàn xã hội, xây dựng CNXH.",
+      "key_concepts": ["Giai cấp công nhân", "Sứ mệnh lịch sử", "Đấu tranh giai cấp", "Liên minh công - nông - trí thức"],
+      "exam_prep": {
+        "facts": ["CCP là con đẻ của đại công nghiệp, đại biểu cho lực lượng sản xuất tiên tiến"],
+        "distinctions": ["Sứ mệnh lịch sử (trên phạm vi lịch sử) ≠ lợi ích hiện tại của CCP", "Giai cấp ≠ tầng lớp"],
+        "traps": ["Hiểu CCP chỉ là nghề công nhân nhà máy", "Coi sứ mệnh chỉ là giành chính quyền cho CCP"]
+      },
+      "sources": ["SRC001"]
+    },
+    {
+      "id": "CH03",
+      "title": "Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+      "description": "Khái niệm CNXH; thời kỳ quá độ, đặc điểm, điều kiện, mục đích; đường lối, cơ sở kinh tế và quá độ ở Việt Nam.",
+      "objectives": [
+        "Phân tích các nghĩa của CNXH và vị thế của thời kỳ quá độ",
+        "Nêu đặc điểm, điều kiện, mục đích của thời kỳ quá độ",
+        "Giải thích đường lối, cơ sở kinh tế của quá độ ở Việt Nam",
+        "Vận dụng vào tình huống thực tiễn"
+      ],
+      "topics": [
+        { "id": "T1", "title": "Khái niệm CNXH và thời kỳ quá độ lên CNXH", "theory_file": "theory/CH03.json", "video_ids": ["VIDEO006"] },
+        { "id": "T2", "title": "Đặc điểm, điều kiện, mục đích của thời kỳ quá độ", "theory_file": "theory/CH03.json", "video_ids": ["VIDEO007", "VIDEO008", "VIDEO009"] },
+        { "id": "T3", "title": "Đường lối, cơ sở kinh tế và quá độ ở Việt Nam", "theory_file": "theory/CH03.json", "video_ids": ["VIDEO010"] }
+      ],
+      "summary": "CNXH là hình thái kinh tế - xã hội cộng sản chủ nghĩa, giai đoạn đầu của hình thái ấy. Thời kỳ quá độ là quá trình từ khi giành chính quyền đến khi xây dựng xong CNXH.",
+      "key_concepts": ["Chủ nghĩa xã hội", "Thời kỳ quá độ", "Độc lập dân tộc gắn liền với CNXH", "Kinh tế thị trường định hướng XHCN"],
+      "exam_prep": {
+        "facts": ["Thời kỳ quá độ bắt đầu khi giành chính quyền, kết thúc khi xây dựng xong CNXH"],
+        "distinctions": ["CNXH (chế độ) ≠ thời kỳ quá độ (quá trình)"],
+        "traps": ["Coi quá độ là một thời điểm ngắn", "Khẳng định chỉ có kinh tế kế hoạch hóa hoặc chỉ có thị trường"]
+      },
+      "sources": ["SRC001"]
+    },
+    {
+      "id": "CH04",
+      "title": "Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa",
+      "description": "Dân chủ và dân chủ XHCN; Nhà nước XHCN; nhà nước pháp quyền XHCN; quyền công dân; kiểm tra, giám sát.",
+      "objectives": [
+        "Giải thích khái niệm dân chủ, dân chủ XHCN",
+        "Phân tích Nhà nước XHCN và nhà nước pháp quyền XHCN",
+        "Nêu quyền công dân, vai trò của pháp luật, kiểm tra giám sát",
+        "Vận dụng vào thực tiễn Việt Nam"
+      ],
+      "topics": [
+        { "id": "T1", "title": "Dân chủ và dân chủ xã hội chủ nghĩa", "theory_file": "theory/CH04.json", "video_ids": ["VIDEO011", "VIDEO012"] },
+        { "id": "T2", "title": "Nhà nước XHCN và nhà nước pháp quyền XHCN", "theory_file": "theory/CH04.json", "video_ids": ["VIDEO013", "VIDEO014"] },
+        { "id": "T3", "title": "Quyền công dân, kiểm tra, giám sát và thực tiễn", "theory_file": "theory/CH04.json", "video_ids": [] }
+      ],
+      "summary": "Dân chủ XHCN là quyền lực thuộc về nhân dân, nhân dân làm chủ. Nhà nước XHCN là nhà nước của nhân dân, do nhân dân, cho nhân dân làm chủ, gắn với pháp quyền và Đảng lãnh đạo.",
+      "key_concepts": ["Dân chủ", "Dân chủ XHCN", "Nhà nước XHCN", "Pháp quyền XHCN"],
+      "exam_prep": {
+        "facts": ["Dân chủ là quyền lực thuộc về nhân dân; nhân dân là chủ nhân của nhà nước"],
+        "distinctions": ["Dân chủ (khái niệm) ≠ dân chủ XHCN (hình thức/động lực)"],
+        "traps": ["Đồng nhất dân chủ với bầu cử", "Coi Nhà nước XHCN không cần pháp luật"]
+      },
+      "sources": ["SRC001"]
+    },
+    {
+      "id": "CH05",
+      "title": "Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp trong thời kỳ quá độ",
+      "description": "Giai cấp và tầng lớp; cơ cấu xã hội - giai cấp; liên minh giai cấp, tầng lớp; trí thức; công hữu; động lực xã hội; bình đẳng.",
+      "objectives": [
+        "Phân biệt giai cấp và tầng lớp, giải thích cơ cấu xã hội - giai cấp",
+        "Phân tích liên minh giai cấp, tầng lớp và vai trò trí thức",
+        "Giải thích công hữu, động lực xã hội, bình đẳng",
+        "Liên hệ với thực tiễn Việt Nam"
+      ],
+      "topics": [
+        { "id": "T1", "title": "Giai cấp, tầng lớp và cơ cấu xã hội - giai cấp", "theory_file": "theory/CH05.json", "video_ids": ["VIDEO015", "VIDEO016"] },
+        { "id": "T2", "title": "Liên minh giai cấp, tầng lớp và trí thức", "theory_file": "theory/CH05.json", "video_ids": ["VIDEO017"] },
+        { "id": "T3", "title": "Công hữu, động lực xã hội, bình đẳng và cơ cấu ở Việt Nam", "theory_file": "theory/CH05.json", "video_ids": ["VIDEO018", "VIDEO020"] }
+      ],
+      "summary": "Giai cấp gắn với quan hệ sở hữu, quản lý, lao động về tư liệu sản xuất; tầng lớp gắn với vị trí, nghề nghiệp, thu nhập, tri thức. Liên minh rộng rãi là cơ sở của CNXH.",
+      "key_concepts": ["Giai cấp", "Tầng lớp", "Cơ cấu xã hội - giai cấp", "Liên minh giai cấp, tầng lớp"],
+      "exam_prep": {
+        "facts": ["Cơ cấu xã hội - giai cấp là loại hình cơ bản, có vị trí quyết định nhất"],
+        "distinctions": ["Giai cấp ≠ tầng lớp"],
+        "traps": ["Đồng nhất giai cấp với nghề nghiệp", "Khẳng định chỉ có công hữu hoặc chỉ có tư nhân"]
+      },
+      "sources": ["SRC001"]
+    },
+    {
+      "id": "CH06",
+      "title": "Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội",
+      "description": "Khái niệm dân tộc, cộng đồng các dân tộc, chính sách dân tộc; tôn giáo, tự do tín ngưỡng; đại đoàn kết và quan hệ dân tộc - tôn giáo ở Việt Nam.",
+      "objectives": [
+        "Trình bày khái niệm dân tộc, đặc trưng, cộng đồng các dân tộc",
+        "Giải thích chính sách dân tộc và đại đoàn kết",
+        "Phân tích tôn giáo, tự do tín ngưỡng, quan hệ với Nhà nước",
+        "Liên hệ thực tiễn Việt Nam"
+      ],
+      "topics": [
+        { "id": "T1", "title": "Dân tộc, cộng đồng các dân tộc và chính sách dân tộc", "theory_file": "theory/CH06.json", "video_ids": ["VIDEO021", "VIDEO022", "VIDEO023"] },
+        { "id": "T2", "title": "Tôn giáo, tự do tín ngưỡng và quan hệ với Nhà nước", "theory_file": "theory/CH06.json", "video_ids": [] },
+        { "id": "T3", "title": "Đại đoàn kết và vấn đề dân tộc - tôn giáo ở Việt Nam", "theory_file": "theory/CH06.json", "video_ids": ["VIDEO019"] }
+      ],
+      "summary": "Dân tộc là cộng đồng người có quan hệ thống nhất về lịch sử, ngôn ngữ, văn hoá, kinh tế và lãnh thổ. Nhà nước Việt Nam tôn trọng tự do tín ngưỡng, tôn giáo và bảo đảm bình đẳng giữa các dân tộc.",
+      "key_concepts": ["Dân tộc", "Cộng đồng các dân tộc", "Chính sách dân tộc", "Tôn giáo", "Tự do tín ngưỡng"],
+      "exam_prep": {
+        "facts": ["Việt Nam có 55 dân tộc anh em"],
+        "distinctions": ["Dân tộc (dân tộc lịch sử) ≠ tộc người (ethnies)"],
+        "traps": ["Coi chính sách dân tộc là ưu tiên một dân tộc", "Khẳng định Nhà nước tuyên thệ với một tôn giáo"]
+      },
+      "sources": ["SRC001"]
+    },
+    {
+      "id": "CH07",
+      "title": "Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội",
+      "description": "Khái niệm, chức năng, vai trò của gia đình; mô hình gia đình; quan hệ vợ chồng, cha mẹ - con cái; pháp luật; bạo lực gia đình.",
+      "objectives": [
+        "Trình bày khái niệm, chức năng, vai trò của gia đình",
+        "Phân tích mô hình gia đình và quan hệ trong gia đình",
+        "Nêu nguyên tắc pháp luật hôn nhân và gia đình",
+        "Xử lý tình huống: bạo lực gia đình, gia đình nhiều thế hệ"
+      ],
+      "topics": [
+        { "id": "T1", "title": "Khái niệm, chức năng và vai trò của gia đình", "theory_file": "theory/CH07.json", "video_ids": ["VIDEO024"] },
+        { "id": "T2", "title": "Mô hình gia đình, quan hệ vợ chồng - cha mẹ con và pháp luật", "theory_file": "theory/CH07.json", "video_ids": [] },
+        { "id": "T3", "title": "Thay đổi mô hình gia đình, bạo lực gia đình và xây dựng gia đình ở Việt Nam", "theory_file": "theory/CH07.json", "video_ids": [] }
+      ],
+      "summary": "Gia đình là tế bào cơ bản của xã hội, có chức năng sinh sản, nuôi dưỡng, giáo dục, bảo vệ. CNXH hướng tới gia đình bình đẳng, hạnh phúc, văn hoá, ngăn chặn bạo lực gia đình.",
+      "key_concepts": ["Gia đình", "Chức năng gia đình", "Mô hình gia đình", "Luật Hôn nhân và gia đình", "Bạo lực gia đình"],
+      "exam_prep": {
+        "facts": ["Gia đình có chức năng sinh sản, nuôi dưỡng, giáo dục, bảo vệ, tái tạo con người"],
+        "distinctions": ["Nhà ≠ gia đình", "Gia đình truyền thống ≠ gia đình hiện đại"],
+        "traps": ["Coi gia đình chỉ là việc sử dụng lao động", "Quy mọi tranh luận là bạo lực gia đình"]
+      },
+      "sources": ["SRC001"]
+    }
+  ],
+  "sources": [
+    { "id": "SRC001", "title": "Giáo trình Chủ nghĩa xã hội khoa học (Bộ GD&ĐT, 2019), 166 trang", "type": "textbook", "reliability": "HIGH" },
+    { "id": "SRC002", "title": "Playlist YouTube: CHỦ NGHĨA XÃ HỘI KHOA HỌC (Elevate Media / SCIENTIFIC SOCIALISM)", "type": "video", "reliability": "MEDIUM" },
+    { "id": "SRC003", "title": "Ngân hàng câu hỏi CNXHKH do người dùng xây dựng (74 câu, đã đối chiếu giáo trình 2019)", "type": "question_bank", "reliability": "MEDIUM" }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "cnxkh-platform",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CNXHKH — nền tảng học Chủ nghĩa xã hội khoa học",
+  "scripts": {
+    "check": "node --check assets/js/app.js && node --check assets/js/quiz.js && node --check assets/js/store.js && python3 tests/validate_data.py",
+    "test": "node --test tests/",
+    "verify": "npm run check && npm run test"
+  }
+}
