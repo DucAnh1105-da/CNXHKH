@@ -33,7 +33,7 @@
       "sections": [
         {
           "title": "Định nghĩa",
-          "content": "Gia đình là cộng đồng các người gắn bó bởi quan hệ hôn nhân, họ hàng, nuôi dưỡng và chia sẻ trách nhiệm trong sinh hoạt, nuôi dưỡng, giáo dục. ‘Nhà’ không nhất thiết là gia đình."
+          "content": "Gia đình là một hình thức cộng đồng xã hội đặc biệt, được hình thành và củng cố chủ yếu trên cơ sở hôn nhân, quan hệ huyết thống và quan hệ nuôi dưỡng, cùng với các quy định về quyền và nghĩa vụ giữa các thành viên. Gia đình không chỉ là nơi sinh sống mà còn thực hiện các chức năng xã hội cơ bản."
         },
         {
           "title": "Cơ sở lý luận",
@@ -49,11 +49,11 @@
         },
         {
           "title": "Phân loại",
-          "content": "Theo hình thức (đa thế hệ, mở, con độc), theo chức năng, theo mức độ bình đẳng."
+          "content": "Có thể phân loại gia đình theo số thế hệ cùng chung sống (gia đình hạt nhân, gia đình mở rộng/nhiều thế hệ) và theo những tiêu chí xã hội học phù hợp. Chỉ sử dụng thuật ngữ phân loại khi có định nghĩa rõ ràng; tránh các nhãn không được giải thích như 'gia đình mở/đóng' hoặc 'con độc'."
         },
         {
           "title": "Luận điểm quan trọng",
-          "content": "Gia đình là tế bào cơ bản, tái tạo con người, góp phần xây dựng xã hội."
+          "content": "Gia đình thực hiện bốn chức năng cơ bản: (1) tái sản xuất ra con người; (2) nuôi dưỡng, giáo dục; (3) kinh tế và tổ chức tiêu dùng; (4) thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm gia đình. Ngoài ra, gia đình còn có thể thực hiện các chức năng văn hóa, chính trị - xã hội khác."
         },
         {
           "title": "Quan hệ khái niệm",
@@ -73,9 +73,9 @@
         }
       ],
       "key_points": [
-        "Gia đình = quan hệ hôn nhân/họ hàng + trách nhiệm",
-        "Chức năng: sinh sản, nuôi dưỡng, giáo dục, bảo vệ",
-        "Tế bào cơ bản của xã hội"
+        "Bốn chức năng cơ bản: tái sản xuất con người; nuôi dưỡng và giáo dục; kinh tế và tổ chức tiêu dùng; thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm",
+        "Gia đình là cộng đồng xã hội đặc biệt, gắn với hôn nhân, huyết thống và nuôi dưỡng",
+        "Phân biệt chức năng cơ bản với các vai trò xã hội mở rộng"
       ],
       "common_mistakes": [
         "Nhà = gia đình",
@@ -198,15 +198,15 @@
       "exam_notes": "Hay hỏi thay đổi mô hình, bạo lực gia đình, xử lý tình huống."
     }
   ],
-  "chapter_summary": "Gia đình là tế bào cơ bản, có chức năng sinh sản, nuôi dưỡng, giáo dục, bảo vệ. CNXH hướng tới gia đình bình đẳng, văn hoá, hạnh phúc; bạo lực gia đình phải bị ngăn chặn và bảo vệ nạn nhân.",
+  "chapter_summary": "Gia đình là cộng đồng xã hội đặc biệt, hình thành chủ yếu từ hôn nhân, huyết thống và nuôi dưỡng. Bốn chức năng cơ bản gồm tái sản xuất con người; nuôi dưỡng, giáo dục; kinh tế và tổ chức tiêu dùng; thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm. Xây dựng gia đình bình đẳng, tiến bộ, hạnh phúc và phòng, chống bạo lực gia đình.",
   "key_concept_table": [
     {
       "term": "Gia đình",
-      "definition": "Cộng đồng gắn bó bởi hôn nhân, họ hàng, trách nhiệm nuôi dưỡng, giáo dục"
+      "definition": "Cộng đồng xã hội đặc biệt, hình thành và củng cố chủ yếu trên cơ sở hôn nhân, huyết thống, nuôi dưỡng, cùng các quyền và nghĩa vụ giữa thành viên."
     },
     {
       "term": "Chức năng gia đình",
-      "definition": "Sinh sản, nuôi dưỡng, giáo dục, bảo vệ, tái tạo con người"
+      "definition": "Bốn chức năng cơ bản: tái sản xuất con người; nuôi dưỡng, giáo dục; kinh tế và tổ chức tiêu dùng; thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm gia đình."
     },
     {
       "term": "Bạo lực gia đình",
