@@ -40,6 +40,12 @@ test("known academic and data-entry defects remain corrected", () => {
   assert.equal(q02Short.type, "SINGLE_CHOICE");
   assert.equal(q02Short.correct_answer.length, 1);
 
+  assert.match(byId.get("CNXHKH_CH01_0011").content, /sự ra đời và phát triển của chủ nghĩa tư bản/);
+  assert.match(byId.get("CNXHKH_CH02_0009").options[0].text, /vị trí cơ bản trong quan hệ sản xuất/);
+  assert.match(byId.get("CNXHKH_CH05_0008").content, /mâu thuẫn giữa/);
+  assert.deepEqual(byId.get("CNXHKH_CH05_0008").correct_answer, ["A"]);
+  assert.match(byId.get("CNXHKH_CH04_0008").options[0].text, /dân chủ đại diện/);
+
   const q04 = byId.get("CNXHKH_EXT_CH04_047");
   assert.match(q04.content, /Sau khi chế độ chiếm hữu nô lệ tan rã/);
   assert.deepEqual(q04.correct_answer, ["B"]);
