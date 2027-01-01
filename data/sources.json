@@ -153,6 +153,51 @@
       "url": "https://www.gso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/10/thong-cao-bao-chi-ket-qua-so-bo-tong-dieu-tra-dan-so-va-nha-o-nam-2019/",
       "reliability": "HIGH",
       "notes": "Nguồn thống kê chính thức: người dân tộc Kinh chiếm 85,3%, người thuộc các dân tộc khác chiếm 14,7% tổng dân số."
+    },
+    {
+      "id": "SRC018",
+      "title": "Critique of the Gotha Programme – Karl Marx",
+      "type": "primary_text",
+      "author": "Karl Marx",
+      "url": "https://www.marxists.org/archive/marx/works/1875/gotha/ch01.htm",
+      "reliability": "HIGH",
+      "notes": "Văn bản gốc về giai đoạn thấp/cao của xã hội cộng sản; nhấn mạnh sự phụ thuộc của quyền phân phối vào cơ cấu kinh tế và trình độ phát triển văn hóa, cũng như điều kiện lực lượng sản xuất ở giai đoạn cao."
+    },
+    {
+      "id": "SRC019",
+      "title": "Chủ tịch Hồ Chí Minh với sự nghiệp độc lập dân tộc và thống nhất Tổ quốc",
+      "type": "official_party_archive",
+      "author": "Cổng Tư liệu - Văn kiện Đảng Cộng sản Việt Nam",
+      "url": "https://tulieuvankien.dangcongsan.vn/c-mac-angghen-lenin-ho-chi-minh/ho-chi-minh/nghien-cuu-hoc-tap-tu-tuong/chu-tich-ho-chi-minh-voi-su-nghiep-doc-lap-dan-toc-dan-toc-va-thong-nhat-to-quoc-2548",
+      "reliability": "HIGH",
+      "notes": "Nguồn chính thức nêu Hồ Chí Minh bỏ phiếu tán thành Quốc tế III (Quốc tế Cộng sản) do V.I. Lenin sáng lập."
+    },
+    {
+      "id": "SRC020",
+      "title": "Our Revolution Cannot Sell Out Or Surrender – Fidel Castro, 26 July 1993",
+      "type": "speech_transcript",
+      "author": "Fidel Castro; Granma International transcript reproduced by Marxists Internet Archive",
+      "url": "https://www.marxists.org/history/etol/newspape/independent-politics/n04-fall-1993-indpol.pdf",
+      "reliability": "MEDIUM",
+      "notes": "Bài phát biểu có câu tiếng Anh “socialism or death”; dùng kết hợp với bản ghi hình AP Archive để đối chiếu cách diễn đạt và tác giả."
+    },
+    {
+      "id": "SRC021",
+      "title": "AP Archive – Fidel Castro says “Socialism or death”",
+      "type": "archival_video",
+      "author": "Associated Press Archive",
+      "url": "https://www.youtube.com/watch?v=ZJ3n8FvxY5U",
+      "reliability": "HIGH",
+      "notes": "Bản ghi hình có phát biểu tiếng Tây Ban Nha “Socialismo o muerte”; đối chiếu với bản dịch tiếng Anh trong bản ghi phát biểu."
+    },
+    {
+      "id": "SRC022",
+      "title": "Tư tưởng Hồ Chí Minh về bản chất nhà nước dân chủ của nhân dân, do nhân dân, vì nhân dân",
+      "type": "official_military_source",
+      "author": "Cổng thông tin điện tử Bộ Quốc phòng",
+      "url": "https://btllang.mod.gov.vn/tin-tuc/tin-tong-hop/11102-tu-tuong-ho-chi-minh-ve-ban-chat-nha-nuoc-dan-chu-cua-nhan-dan-do-nhan-dan-vi-nhan-dan.html?showall=1",
+      "reliability": "HIGH",
+      "notes": "Dẫn lại bài “Đạo đức công dân” của Hồ Chí Minh, có nguyên văn câu về quyền lợi làm chủ và nghĩa vụ làm tròn bổn phận công dân."
     }
   ]
 }
