@@ -52,3 +52,36 @@ test("recordAttempt prepends the new result without losing history", () => {
   assert.deepEqual(next.attempts.map((item) => item.id), ["new", "old"]);
   assert.equal(next.lastPractice, 2);
 });
+
+test("light and dark themes update native controls, state and the accessible toggle", () => {
+  assert.match(html, /id="theme-toggle"[^>]*data-action="toggle-theme"/);
+  assert.match(app, /document\.documentElement\.style\.colorScheme = activeTheme/);
+  assert.match(app, /case "toggle-theme"/);
+  assert.match(app, /t\.id === "set-theme"/);
+  assert.match(css, /:root\s*\{\s*color-scheme:\s*light/);
+  assert.match(css, /body\[data-theme="dark"\]\s*\{\s*color-scheme:\s*dark/);
+});
+
+test("lecture videos and theory topic references agree in both directions", () => {
+  const videos = JSON.parse(fs.readFileSync(new URL("../data/videos.json", import.meta.url), "utf8")).videos;
+  const curriculum = JSON.parse(fs.readFileSync(new URL("../data/curriculum.json", import.meta.url), "utf8"));
+  const theoryByChapter = new Map(curriculum.chapters.map((chapter) => [
+    chapter.id,
+    JSON.parse(fs.readFileSync(new URL(`../data/theory/${chapter.id}.json`, import.meta.url), "utf8")),
+  ]));
+  const videoById = new Map(videos.map((video) => [video.video_id, video]));
+  for (const video of videos.filter((item) => item.type !== "quiz")) {
+    const theory = theoryByChapter.get(video.chapter_id);
+    const topicId = video.topic_id?.replace(`${video.chapter_id}_`, "");
+    const topic = theory?.topics.find((item) => item.id === topicId);
+    assert.ok(topic, `${video.video_id}: topic exists in chapter theory`);
+    assert.ok(topic.video_ids.includes(video.video_id), `${video.video_id}: theory references this video`);
+  }
+  for (const theory of theoryByChapter.values()) {
+    for (const topic of theory.topics) {
+      for (const id of topic.video_ids || []) {
+        assert.equal(videoById.get(id)?.topic_id, `${theory.chapter_id}_${topic.id}`, `${id}: video metadata points back to the same topic`);
+      }
+    }
+  }
+});

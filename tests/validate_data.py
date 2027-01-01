@@ -129,6 +129,31 @@ for v in videos:
     check(bool(v.get("title")), f"{v['video_id']}: empty title")
     check(v.get("status") == "VERIFIED", f"{v['video_id']}: not verified")
 
+# Cross-check video metadata against the canonical theory-topic mapping.
+video_by_id = {v["video_id"]: v for v in videos}
+topic_by_key = {}
+for chapter_id, theory in theory_files.items():
+    for topic in theory.get("topics", []):
+        key = f"{chapter_id}_{topic.get('id')}"
+        topic_by_key[key] = (chapter_id, topic.get("id"))
+        refs = topic.get("video_ids", [])
+        check(len(refs) == len(set(refs)), f"{chapter_id}/{topic.get('id')}: duplicate video_ids")
+        for video_id in refs:
+            check(video_id in video_by_id, f"{chapter_id}/{topic.get('id')}: unknown video {video_id}")
+            if video_id in video_by_id:
+                check(video_by_id[video_id].get("chapter_id") == chapter_id, f"{video_id}: chapter differs from theory topic")
+                check(video_by_id[video_id].get("topic_id") == key, f"{video_id}: topic_id differs from theory topic {key}")
+
+for video in videos:
+    topic_key = video.get("topic_id")
+    check(topic_key in topic_by_key, f"{video['video_id']}: unknown topic_id {topic_key}")
+    if topic_key in topic_by_key:
+        check(topic_by_key[topic_key][0] == video.get("chapter_id"), f"{video['video_id']}: topic belongs to a different chapter")
+        theory = theory_files[video["chapter_id"]]
+        topic = next((t for t in theory.get("topics", []) if f"{video['chapter_id']}_{t.get('id')}" == topic_key), None)
+        if video.get("type") != "quiz":
+            check(topic is not None and video["video_id"] in topic.get("video_ids", []), f"{video['video_id']}: missing reciprocal video reference in theory")
+
 # Sources referenced
 used = {s for q in qs for s in q.get("source_refs", [])}
 check(used <= source_ids, f"missing sources: {used - source_ids}")

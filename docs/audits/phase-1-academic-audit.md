@@ -240,3 +240,18 @@ The repository's integration test was updated to assert that the 389 imported qu
 ### CI runner correction (2027-01-01)
 
 The first GitHub Actions run completed JavaScript syntax checks and data validation successfully, then exposed a Node.js 22 test-discovery issue with `node --test tests/`. The package test script was corrected to invoke `tests/quiz.test.js` and `tests/e2e-engine.test.js` explicitly. The CI workflow now uses that explicit test-file list.
+
+
+## Subsequent consolidated validation and UX corrections — 2027-01-01
+
+This addendum records the later state and supersedes the interim totals and open-review lists above. The earlier chapter-by-chapter entries are retained as historical snapshots of the audit process, not as the current bank status.
+
+- Current active bank: 464 questions — 427 `VERIFIED_TEXTBOOK`, 11 `VERIFIED_MULTI_SOURCE`, 26 `VERIFIED_OFFICIAL`, 0 `NEEDS_REVIEW`.
+- Chapter totals: CH01 45; CH02 72; CH03 47; CH04 58; CH05 59; CH06 115; CH07 68.
+- Main commit `a534dc5820f5e2fb76d59fe39b69c4b76ee0d89c`: GitHub Actions Verify and Pages deployment both completed successfully.
+- PR #8 adds reciprocal video/topic validation and corrects VIDEO002 to CH02_T1 and CH06 VIDEO019/021/022/023 to CH06_T1. The standalone VIDEO025 quiz remains excluded from lecture-topic reciprocity.
+- PR #8 workflow run #52 completed successfully. The validator and regression suite now verify the chapter/topic/video mapping in both directions.
+- The dashboard now distinguishes textbook verification from multi-source and official-source verification, avoiding a misleading textbook-only count.
+- README and test report were refreshed to reflect the current 464-question bank and to preserve the source-provenance caveat.
+
+The source caveat remains unchanged: SRC008 is a third-party K-2021 mirror and has not been confirmed byte-identical to the original Google Drive PDF. A successful CI run proves the automated checks passed; it does not establish that every answer was independently checked against the exact Drive binary or replace manual browser testing.
