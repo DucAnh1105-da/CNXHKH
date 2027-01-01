@@ -401,7 +401,7 @@ function practiceReviewHTML() {
     </div>
     <div class="row" style="margin-top:12px">
       <button class="btn primary" data-action="practice-again">Luyện lại</button>
-      <button class="btn" data-action="practice-review">Xem câu sai</button>
+      <a class="btn" href="#/mistakes">Xem danh sách câu sai</a>
       <a class="btn" href="#/bank">Về ngân hàng</a>
     </div>
     <h4 style="margin-top:16px">Câu cần xem lại (${reviewItems.length}) · ${unanswered} câu chưa trả lời</h4>
