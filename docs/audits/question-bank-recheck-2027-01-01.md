@@ -15,7 +15,7 @@ This recheck covers the active question bank in `data/questions/questions.json` 
 | CH07 | 68 |
 | **Total** | **464** |
 
-The source registry contains 31 entries. Current verification labels are 427 `VERIFIED_TEXTBOOK`, 11 `VERIFIED_MULTI_SOURCE`, and 26 `VERIFIED_OFFICIAL`. These labels describe the evidence recorded in the bank; they are not, by themselves, proof that the supplied Google Drive PDF is byte-identical to the third-party K-2021 mirror recorded as SRC008.
+The source registry contains 31 entries. Current verification labels are 427 `VERIFIED_TEXTBOOK`, 11 `VERIFIED_MULTI_SOURCE`, and 26 `VERIFIED_OFFICIAL`. SRC008 is referenced by 369 questions and is a third-party K-2021 mirror. SRC001 is referenced by 59 questions and now links to the UEH Digital Library record for the 2019 textbook; that record lists PDF parts covering pages 1–66 and 67–144. Neither record establishes byte identity with the Google Drive PDF supplied earlier.
 
 ## Defects found and corrected
 
