@@ -6,7 +6,7 @@
   "description": "CNXHKH — nền tảng học Chủ nghĩa xã hội khoa học",
   "scripts": {
     "check": "node --check assets/js/app.js && node --check assets/js/quiz.js && node --check assets/js/store.js && python3 tests/validate_data.py",
-    "test": "node --test tests/quiz.test.js tests/e2e-engine.test.js",
+    "test": "node --test tests/quiz.test.js tests/e2e-engine.test.js tests/question-bank-audit.test.js",
     "verify": "npm run check && npm run test"
   }
 }
