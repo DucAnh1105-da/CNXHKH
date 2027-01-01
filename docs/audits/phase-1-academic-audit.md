@@ -235,3 +235,8 @@ Chapter totals: CH01 45/45; CH02 72/72; CH03 47/47; CH04 58/58; CH05 59/59; CH06
 Source provenance remains important: SRC008 is a third-party online mirror of the K-2021 textbook and has not been confirmed byte-identical to the PDF supplied through Google Drive. External/official sources are separately registered in `data/sources.json` (SRC009 onward). This final count refers to questions with a supported answer and a recorded source, not to 464 questions all appearing verbatim in the textbook.
 
 The repository's integration test was updated to assert that the 389 imported questions from `nganhang_450.pdf` have completed source verification rather than expecting all of them to remain `NEEDS_REVIEW`. Structural validation was run against the live branch data; full `npm run verify` remains to be confirmed by an executable CI run.
+
+
+### CI runner correction (2027-01-01)
+
+The first GitHub Actions run completed JavaScript syntax checks and data validation successfully, then exposed a Node.js 22 test-discovery issue with `node --test tests/`. The package test script was corrected to invoke `tests/quiz.test.js` and `tests/e2e-engine.test.js` explicitly. The CI workflow now uses that explicit test-file list.
