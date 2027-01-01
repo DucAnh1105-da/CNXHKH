@@ -219,3 +219,19 @@ The CH07 theory file was restructured to align with the textbook chapter: (I) co
 Pending IDs: `CNXHKH_CH07_0003`, `CNXHKH_EXT_CH07_009`, `CNXHKH_EXT_CH07_010`, `CNXHKH_EXT_CH07_011`, `CNXHKH_EXT_CH07_012`, `CNXHKH_EXT_CH07_013`, `CNXHKH_EXT_CH07_014`, `CNXHKH_EXT_CH07_015`, `CNXHKH_EXT_CH07_016`, `CNXHKH_EXT_CH07_050`, `CNXHKH_EXT_CH07_051`, `CNXHKH_EXT_CH07_052`, `CNXHKH_EXT_CH07_053`, `CNXHKH_EXT_CH07_054`, `CNXHKH_EXT_CH07_055`, `CNXHKH_EXT_CH07_056`, `CNXHKH_EXT_CH07_057`, `CNXHKH_EXT_CH07_058`.
 
 After this pass, CH07 contains 68 questions: 50 verified and 18 pending. Global question bank: 464 total, 359 verified, 105 pending. SRC008 is a third-party online mirror, not a verified copy of the user's Drive PDF.
+
+
+## Consolidated verification result – 2027-01-01 (supersedes earlier interim counts)
+
+The active question bank now contains **464 questions**, all of which have a non-pending verification status and a registered source reference. Final distribution:
+
+- `VERIFIED_TEXTBOOK`: **427** questions directly supported by the K-2021 textbook mirror.
+- `VERIFIED_MULTI_SOURCE`: **11** questions checked against more than one independent historical/academic source.
+- `VERIFIED_OFFICIAL`: **26** questions checked against official legal documents, government statistics, government/Party publications or official research sources.
+- `NEEDS_REVIEW`: **0**.
+
+Chapter totals: CH01 45/45; CH02 72/72; CH03 47/47; CH04 58/58; CH05 59/59; CH06 115/115; CH07 68/68. The 37 items not classified as directly textbook-verified are explicitly labeled as multi-source or official-source verifications; they are not represented as direct quotations or direct textbook coverage. Several imported questions were rewritten to remove ambiguity, repair OCR corruption, or narrow claims to what the cited source actually establishes. The most consequential repairs include the 1825 crisis wording, the modern working-class origin question, the narrow-ethnic-group markers, the current Domestic Violence Prevention and Control Law (2022; effective 2023), the malformed CH07 item 016, and several CH07 questions recast to match the source text.
+
+Source provenance remains important: SRC008 is a third-party online mirror of the K-2021 textbook and has not been confirmed byte-identical to the PDF supplied through Google Drive. External/official sources are separately registered in `data/sources.json` (SRC009 onward). This final count refers to questions with a supported answer and a recorded source, not to 464 questions all appearing verbatim in the textbook.
+
+The repository's integration test was updated to assert that the 389 imported questions from `nganhang_450.pdf` have completed source verification rather than expecting all of them to remain `NEEDS_REVIEW`. Structural validation was run against the live branch data; full `npm run verify` remains to be confirmed by an executable CI run.
