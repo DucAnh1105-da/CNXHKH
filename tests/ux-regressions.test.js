@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import { topicStats, overallStats, recordAttempt } from "../assets/js/store.js";
+import { topicStats, overallStats, recordAttempt, defaultState, setLastTheory } from "../assets/js/store.js";
 
 const app = fs.readFileSync(new URL("../assets/js/app.js", import.meta.url), "utf8");
 const html = fs.readFileSync(new URL("../index.html", import.meta.url), "utf8");
@@ -51,4 +51,23 @@ test("recordAttempt prepends the new result without losing history", () => {
   const next = recordAttempt({ attempts: [previous] }, { id: "new", finishedAt: 2 });
   assert.deepEqual(next.attempts.map((item) => item.id), ["new", "old"]);
   assert.equal(next.lastPractice, 2);
+});
+
+test("theory reader exposes all chapter topics with previous/next navigation", () => {
+  assert.match(app, /const topicNav = ch\.topics\.map/);
+  assert.match(app, /topic-pager/);
+  assert.match(app, /topic=\$\{encodeURIComponent\(nextTopic\?\.id/);
+  assert.match(app, /topic=\$\{encodeURIComponent\(previousTopic\?\.id/);
+});
+
+test("last theory position is part of persisted learning state", () => {
+  const initial = defaultState();
+  assert.equal(initial.lastTheory, null);
+  const next = setLastTheory(initial, "CH03", "T2");
+  assert.deepEqual(
+    { chapterId: next.lastTheory.chapterId, topicId: next.lastTheory.topicId },
+    { chapterId: "CH03", topicId: "T2" },
+  );
+  assert.equal(initial.lastTheory, null);
+  assert.match(app, /state\.lastTheory\?\.chapterId === c\.id/);
 });
