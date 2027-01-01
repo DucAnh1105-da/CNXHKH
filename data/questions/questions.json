@@ -446,11 +446,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Không định nghĩa giai cấp công nhân bằng cụm từ sai nghĩa 'giai cấp lớn lao động'. Cần xét cả vị trí kinh tế - xã hội trong nền đại công nghiệp và những đặc điểm chính trị - xã hội; không giản lược mọi người làm công ăn lương thành giai cấp công nhân theo cùng một nghĩa.",
+      "explanation": "Giáo trình xác định giai cấp công nhân trên hai phương diện: kinh tế - xã hội (lao động trong nền đại công nghiệp, vận hành công cụ sản xuất công nghiệp hiện đại, xã hội hóa cao) và chính trị - xã hội (trong chủ nghĩa tư bản, không sở hữu tư liệu sản xuất chủ yếu, phải bán sức lao động và bị bóc lột giá trị thặng dư). Không nên đồng nhất máy móc mọi người làm công ăn lương với giai cấp công nhân theo nghĩa lý luận này (Giáo trình 2021, tr. 44–46).",
       "source_refs": [
-        "SRC001"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "giai cấp công nhân",
         "khái niệm"
@@ -4687,11 +4687,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 1): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Sứ mệnh lịch sử thế giới của giai cấp công nhân được giáo trình xác định là phạm trù trung tâm, nguyên lý xuất phát của chủ nghĩa xã hội khoa học (Giáo trình 2021, tr. 43).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -4736,11 +4736,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 2): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Giai cấp công nhân là sản phẩm của bản thân nền đại công nghiệp tư bản chủ nghĩa (Giáo trình 2021, tr. 44–45).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -4785,11 +4785,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 3): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Sự hình thành và phát triển của giai cấp công nhân hiện đại gắn với nền đại công nghiệp tư bản chủ nghĩa; công nhân công nghiệp công xưởng là bộ phận tiêu biểu của giai cấp công nhân hiện đại (Giáo trình 2021, tr. 44–45).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -4833,11 +4833,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 4): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Sứ mệnh lịch sử tổng quát của giai cấp công nhân là thông qua chính đảng tiên phong, tổ chức và lãnh đạo nhân dân lao động xóa bỏ chế độ người bóc lột người, xóa bỏ chủ nghĩa tư bản, giải phóng người lao động và xây dựng xã hội cộng sản chủ nghĩa văn minh (Giáo trình 2021, tr. 47–48).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -4881,11 +4881,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 5): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Giai cấp công nhân đại biểu cho lực lượng sản xuất tiên tiến và phương thức sản xuất hiện đại trong xã hội tư bản chủ nghĩa (Giáo trình 2021, tr. 44, 47).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -4923,17 +4923,17 @@
         },
         {
           "id": "D",
-          "text": "5 12"
+          "text": "5"
         }
       ],
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 6): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Giáo trình phân tích khái niệm giai cấp công nhân theo hai phương diện cơ bản: kinh tế - xã hội và chính trị - xã hội (Giáo trình 2021, tr. 44–46).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -4977,11 +4977,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 7): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Định nghĩa này mô tả phương thức lao động công nghiệp: người lao động trực tiếp hoặc gián tiếp vận hành công cụ sản xuất có tính chất công nghiệp ngày càng hiện đại và xã hội hóa cao (Giáo trình 2021, tr. 44).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -5025,11 +5025,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 8): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Trong quan hệ sản xuất tư bản chủ nghĩa, công nhân là người lao động làm thuê, không có sở hữu tư liệu sản xuất chủ yếu và buộc phải bán sức lao động để sống (Giáo trình 2021, tr. 45–46).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -5073,11 +5073,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 10): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Trong các phương án đã cho, công nhân là nhóm người lao động làm thuê không sở hữu tư liệu sản xuất chủ yếu, phải bán sức lao động và bị bóc lột giá trị thặng dư. Cần hiểu câu hỏi trong phạm vi quan hệ sản xuất tư bản chủ nghĩa, không khái quát mọi cá nhân thuộc các nhóm nghề nghiệp khác (Giáo trình 2021, tr. 45–46).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -5100,15 +5100,15 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Một số thuật ngữ khác nhau được",
+      "content": "Thuật ngữ nào sau đây KHÔNG phải là thuật ngữ được Mác và Ăngghen sử dụng để chỉ giai cấp công nhân?",
       "options": [
         {
           "id": "A",
-          "text": "Mác và Ph. Ănghen sử dụng có nghĩa tương đồng với khái niệm giai cấp công nhân là [...]."
+          "text": "Giai cấp vô sản"
         },
         {
           "id": "B",
-          "text": "Giai cấp vô sản"
+          "text": "Giai cấp vô sản hiện đại"
         },
         {
           "id": "C",
@@ -5116,17 +5116,17 @@
         },
         {
           "id": "D",
-          "text": "Giai cấp công nhân đại công nghiệp D. Cả A, B, C"
+          "text": "Giai cấp tư sản"
         }
       ],
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 11): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Mác và Ăngghen dùng các thuật ngữ như giai cấp vô sản, giai cấp vô sản hiện đại, giai cấp công nhân hiện đại và giai cấp công nhân đại công nghiệp. “Giai cấp tư sản” là giai cấp đối lập, không phải tên gọi đồng nghĩa với giai cấp công nhân (Giáo trình 2021, tr. 44–46).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -5165,17 +5165,17 @@
         },
         {
           "id": "D",
-          "text": "Cả A, B, C 13"
+          "text": "Cả A, B, C"
         }
       ],
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 12): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Giai cấp công nhân gắn với việc vận hành các công cụ sản xuất có tính chất công nghiệp ngày càng hiện đại và xã hội hóa cao (Giáo trình 2021, tr. 44).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -5267,11 +5267,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 15): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Trong quan hệ sản xuất tư bản chủ nghĩa, công nhân làm thuê không sở hữu tư liệu sản xuất chủ yếu, phải bán sức lao động và bị nhà tư bản bóc lột giá trị thặng dư (Giáo trình 2021, tr. 45–46).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -5316,11 +5316,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 17): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Mô tả này gắn với người lao động làm thuê: họ phải tìm việc làm và sức lao động chỉ được thuê khi phục vụ quá trình làm tăng tư bản (Giáo trình 2021, tr. 45–46).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -5343,7 +5343,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Lực lượng nào dưới đây buộc phải tự bán mình đế kiếm ăn từng bữa, là một hàng hoá, tức là một món hàng đem bán như bất cứ món hàng nào khác, vì thế, họ phải chịu hết mọi sự may rủi của cạnh tranh, mọi sự lên xuống của thị trường?",
+      "content": "Lực lượng nào dưới đây buộc phải tự bán mình để kiếm ăn từng bữa, là một hàng hoá, tức là một món hàng đem bán như bất cứ món hàng nào khác, vì thế, họ phải chịu hết mọi sự may rủi của cạnh tranh, mọi sự lên xuống của thị trường?",
       "options": [
         {
           "id": "A",
@@ -5351,7 +5351,7 @@
         },
         {
           "id": "B",
-          "text": "Người làm nghề tự do 14"
+          "text": "Người làm nghề tự do"
         },
         {
           "id": "C",
@@ -5365,11 +5365,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 18): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đoạn mô tả trong câu hỏi được giáo trình trích dẫn để nói về công nhân làm thuê: người công nhân phải bán sức lao động để kiếm sống và chịu tác động của cạnh tranh, biến động thị trường (Giáo trình 2021, tr. 45).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -5408,17 +5408,17 @@
         },
         {
           "id": "D",
-          "text": "Kinh tế thị tnrờng"
+          "text": "Kinh tế thị trường"
         }
       ],
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 19): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Giáo trình nêu lao động sống của công nhân là nguồn gốc của giá trị thặng dư; sự giàu có của giai cấp tư sản trong quan hệ sản xuất tư bản chủ nghĩa gắn với việc chiếm đoạt giá trị thặng dư (Giáo trình 2021, tr. 46).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -5463,11 +5463,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 20): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đặc điểm nổi bật của phương thức lao động công nghiệp là sử dụng máy móc, tạo năng suất lao động cao và quá trình lao động có tính xã hội hóa (Giáo trình 2021, tr. 47).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -5511,11 +5511,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 21): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Giai cấp công nhân là sản phẩm của bản thân nền đại công nghiệp và là chủ thể của quá trình sản xuất vật chất hiện đại (Giáo trình 2021, tr. 47).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -5538,7 +5538,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Lực lượng nào dưới đây là đại biểu cho lực lượng sản xuất tiên tiên, cho phương thức sản xuất tiên tiến, quyết định sự tồn tại và phát tnên của xã hội hiện đại?",
+      "content": "Lực lượng nào dưới đây là đại biểu cho lực lượng sản xuất tiên tiến, cho phương thức sản xuất tiên tiến, quyết định sự tồn tại và phát triển của xã hội hiện đại?",
       "options": [
         {
           "id": "A",
@@ -5560,11 +5560,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 22): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Giáo trình khẳng định giai cấp công nhân đại biểu cho lực lượng sản xuất tiên tiến, phương thức sản xuất tiên tiến và có vai trò quan trọng đối với sự tồn tại, phát triển của xã hội hiện đại (Giáo trình 2021, tr. 47).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -5609,11 +5609,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 23): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Mâu thuẫn cơ bản của phương thức sản xuất tư bản chủ nghĩa biểu hiện về mặt xã hội thành mâu thuẫn lợi ích giữa giai cấp công nhân và giai cấp tư sản; đây là mâu thuẫn đối kháng trực tiếp (Giáo trình 2021, tr. 46).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -5639,7 +5639,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Không có tư liệu sản xuất 15"
+          "text": "Không có tư liệu sản xuất"
         },
         {
           "id": "B",
@@ -5657,11 +5657,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 24): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Ba nội dung trong phương án D phản ánh các mặt liên quan của địa vị giai cấp công nhân trong quan hệ sản xuất tư bản chủ nghĩa: không sở hữu tư liệu sản xuất chủ yếu, phải bán sức lao động và bị bóc lột giá trị thặng dư (Giáo trình 2021, tr. 45–46).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -5705,11 +5705,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 25): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Giáo trình nêu rằng ở các nước tư bản chủ nghĩa hiện nay, công nhân vẫn bị bóc lột giá trị thặng dư; sở hữu tư nhân tư bản chủ nghĩa về tư liệu sản xuất vẫn là cơ sở của quan hệ bóc lột đó (Giáo trình 2021, tr. 55–56).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -5753,11 +5753,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 26): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Một đặc điểm chính trị - xã hội của giai cấp công nhân là tính cách mạng và tinh thần cách mạng triệt để; giáo trình gắn đặc điểm này với địa vị kinh tế - xã hội và phẩm chất được rèn luyện trong nền đại công nghiệp (Giáo trình 2021, tr. 47, 51–52).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -5779,33 +5779,33 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Chọn phương án đúng nhất: Tìm ý đúng cho luận điểm sau: Cùng với sự phát triển của khoa học và công nghệ, giai cấp công nhân [...].",
+      "content": "Theo giáo trình, sự phát triển của giai cấp công nhân hiện đại cần gắn với sự phát triển về [...].",
       "options": [
         {
           "id": "A",
-          "text": "Giảm về số lượng và nâng cao về chất lượng"
+          "text": "Số lượng בלבד"
         },
         {
           "id": "B",
-          "text": "Tăng về số lượng và nâng cao về chất lượng"
+          "text": "Cả số lượng và chất lượng"
         },
         {
           "id": "C",
-          "text": "Giảm về số lượng và giảm về chất lượng"
+          "text": "Chỉ chất lượng, không cần số lượng"
         },
         {
           "id": "D",
-          "text": "Cả A, B, C đều sai"
+          "text": "Không cần thay đổi về số lượng hoặc chất lượng"
         }
       ],
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 28): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Giáo trình nêu sự phát triển về số lượng phải gắn liền với sự phát triển về chất lượng của giai cấp công nhân hiện đại; chất lượng còn thể hiện ở ý thức chính trị và năng lực làm chủ khoa học - công nghệ (Giáo trình 2021, tr. 52–53).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -5843,17 +5843,17 @@
         },
         {
           "id": "D",
-          "text": "tâm lí lao động tự do 16"
+          "text": "tâm lí lao động tự do"
         }
       ],
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 29): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Nền sản xuất đại công nghiệp rèn luyện cho công nhân tính tổ chức, kỷ luật lao động, tinh thần hợp tác và tâm lý lao động công nghiệp (Giáo trình 2021, tr. 47).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -5897,11 +5897,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 30): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Mâu thuẫn giữa lực lượng sản xuất ngày càng xã hội hóa với quan hệ sản xuất dựa trên chế độ tư hữu tư bản chủ nghĩa về tư liệu sản xuất là mâu thuẫn cơ bản của phương thức sản xuất tư bản chủ nghĩa (Giáo trình 2021, tr. 46).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -5946,11 +5946,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 31): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Giáo trình xác định biểu hiện xã hội của mâu thuẫn cơ bản trong phương thức sản xuất tư bản chủ nghĩa là mâu thuẫn về lợi ích giữa giai cấp công nhân và giai cấp tư sản (Giáo trình 2021, tr. 46).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -5995,11 +5995,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 32): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Trong quan hệ sản xuất tư bản chủ nghĩa, công nhân không sở hữu tư liệu sản xuất chủ yếu, phải bán sức lao động và bị bóc lột giá trị thặng dư; phương án tổng hợp D bao quát ba ý này (Giáo trình 2021, tr. 45–46).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -6021,33 +6021,33 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Chọn phương án đúng nhất: Trong chế độ tư bản chủ nghĩa, giai cấp công nhân là giai cấp bị giai cấp tư sản bóc lột […].",
+      "content": "Trong quan hệ sản xuất tư bản chủ nghĩa, giai cấp công nhân bị bóc lột chủ yếu thông qua việc chiếm đoạt [...].",
       "options": [
         {
           "id": "A",
-          "text": "Trực tiếp"
+          "text": "Giá trị thặng dư do lao động làm thuê tạo ra"
         },
         {
           "id": "B",
-          "text": "Gián tiếp"
+          "text": "Địa tô từ quyền sở hữu ruộng đất"
         },
         {
           "id": "C",
-          "text": "Trực tiếp và gián tiếp"
+          "text": "Lợi nhuận do trao đổi ngang giá thuần túy tạo ra"
         },
         {
           "id": "D",
-          "text": "Cả A, B, C đều sai"
+          "text": "Thuế thu nhập cá nhân"
         }
       ],
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 33): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Giáo trình nêu lao động sống của công nhân là nguồn gốc của giá trị thặng dư; trong quan hệ sản xuất tư bản chủ nghĩa, nhà tư bản chiếm đoạt giá trị thặng dư do lao động làm thuê tạo ra (Giáo trình 2021, tr. 46).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -6085,17 +6085,17 @@
         },
         {
           "id": "D",
-          "text": "Cả A, B, C 17"
+          "text": "Cả A, B, C"
         }
       ],
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 35): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Giáo trình xác định công nhân là người lao động trực tiếp hoặc gián tiếp vận hành công cụ sản xuất công nghiệp hiện đại, là chủ thể của sản xuất vật chất hiện đại và tạo ra của cải vật chất cho xã hội (Giáo trình 2021, tr. 44, 51).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -6139,11 +6139,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 36): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Giáo trình nêu giai cấp công nhân là một giai cấp cách mạng, có tinh thần cách mạng triệt để; đặc điểm này gắn với địa vị và vai trò của họ trong sản xuất hiện đại (Giáo trình 2021, tr. 47, 51–52).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -6187,11 +6187,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 38): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Mâu thuẫn giữa công nhân và tư sản là mâu thuẫn đối kháng trực tiếp về lợi ích trong phương thức sản xuất tư bản chủ nghĩa (Giáo trình 2021, tr. 46, 51).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -6235,11 +6235,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 39): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Lợi ích cơ bản của công nhân thống nhất với lợi ích cơ bản của đa số nhân dân lao động, trong đó có nông dân; không có nghĩa mọi lợi ích cụ thể của các giai cấp hoàn toàn đồng nhất (Giáo trình 2021, tr. 51–52).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -6283,11 +6283,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 41): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Trong chủ nghĩa tư bản, lợi ích cơ bản của giai cấp công nhân đối lập trực tiếp với lợi ích cơ bản của giai cấp tư sản (Giáo trình 2021, tr. 45–46, 51).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -6331,11 +6331,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 44): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Giáo trình nêu hai điều kiện khách quan quy định sứ mệnh lịch sử của giai cấp công nhân: địa vị kinh tế và địa vị chính trị - xã hội của giai cấp công nhân (Giáo trình 2021, tr. 50–52).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -6379,11 +6379,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 45): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Phương án B sai vì giáo trình khẳng định giai cấp công nhân đại biểu cho lực lượng sản xuất tiên tiến và phương thức sản xuất tiên tiến (Giáo trình 2021, tr. 47).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -6427,11 +6427,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 47): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Một điều kiện khách quan quy định sứ mệnh lịch sử của giai cấp công nhân là địa vị kinh tế - xã hội của giai cấp này trong nền sản xuất đại công nghiệp (Giáo trình 2021, tr. 50–52).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -6453,19 +6453,19 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Chọn phương án đúng nhất: Trong chế độ tư bản chủ nghĩa, giai cấp công nhân là giai cấp tiên phong cách mạng vì họ là giai cấp […].",
+      "content": "Theo giáo trình, cơ sở kinh tế - xã hội làm cho giai cấp công nhân trở thành lực lượng cách mạng tiên tiến là vì họ [...].",
       "options": [
         {
           "id": "A",
-          "text": "Đại biểu cho phương thức sản xuất tiên tiến"
+          "text": "Đại biểu cho lực lượng sản xuất và phương thức sản xuất tiên tiến"
         },
         {
           "id": "B",
-          "text": "Được trang bị lý luận khoa học cách mạng"
+          "text": "Có địa vị kinh tế - xã hội gắn với nền đại công nghiệp và lợi ích cơ bản đối lập với giai cấp tư sản"
         },
         {
           "id": "C",
-          "text": "Luôn đi đầu trong mọi phong trào cách mạng"
+          "text": "Có tính tổ chức, kỷ luật và tinh thần đoàn kết được rèn luyện trong sản xuất công nghiệp"
         },
         {
           "id": "D",
@@ -6475,11 +6475,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 50): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Giáo trình giải thích tính cách mạng của giai cấp công nhân từ địa vị trong nền sản xuất hiện đại, lợi ích cơ bản đối lập với giai cấp tư sản và những phẩm chất như tổ chức, kỷ luật, tự giác, đoàn kết (Giáo trình 2021, tr. 47, 51–52).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -6523,11 +6523,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 51): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Sứ mệnh lịch sử của giai cấp công nhân không chỉ nhằm giải phóng riêng giai cấp mình mà còn giải phóng nhân dân lao động và toàn thể nhân loại khỏi áp bức, bóc lột; vì vậy phương án C không phù hợp (Giáo trình 2021, tr. 47–49).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -6571,11 +6571,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 52): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Sứ mệnh lịch sử hướng tới xóa bỏ chế độ người bóc lột người và giải phóng giai cấp công nhân, nhân dân lao động; không phải giải phóng giai cấp tư sản khỏi vị trí bóc lột (Giáo trình 2021, tr. 47–48).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -6619,11 +6619,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 53): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Mục tiêu tổng quát của sứ mệnh lịch sử là xóa bỏ các chế độ người bóc lột người, giải phóng người lao động và xây dựng xã hội cộng sản chủ nghĩa văn minh (Giáo trình 2021, tr. 47–48).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -6649,7 +6649,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Xoá bỏ cả quan hệ sản xuất bóc lột và lực lượng sản xuất trong chủ nghĩa tư bản 20"
+          "text": "Xoá bỏ cả quan hệ sản xuất bóc lột và lực lượng sản xuất trong chủ nghĩa tư bản"
         },
         {
           "id": "B",
@@ -6667,11 +6667,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 54): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Cách mạng xã hội chủ nghĩa xóa bỏ quan hệ sản xuất tư bản chủ nghĩa mang tính bóc lột, đồng thời kế thừa và phát triển lực lượng sản xuất, thành tựu vật chất - kỹ thuật đã được tạo ra; không phá bỏ toàn bộ lực lượng sản xuất (Giáo trình 2021, tr. 48–49, 51).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -6716,11 +6716,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 55): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Vì lợi ích cơ bản của công nhân đối lập với quan hệ tư hữu tư bản chủ nghĩa về tư liệu sản xuất, giai cấp công nhân có lợi ích gắn với việc xóa bỏ chế độ người bóc lột người và xây dựng quan hệ sản xuất mới (Giáo trình 2021, tr. 46–48).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -6764,11 +6764,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 56): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Tính thống nhất về địa vị kinh tế - xã hội, điều kiện lao động và những lợi ích cơ bản tạo cơ sở cho sự đoàn kết trong nội bộ giai cấp công nhân (Giáo trình 2021, tr. 45–46, 51–52).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -6812,11 +6812,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 57): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Lợi ích cơ bản của công nhân thống nhất với lợi ích cơ bản của đa số nhân dân lao động; đây là cơ sở để xây dựng liên minh với nông dân và các tầng lớp lao động khác (Giáo trình 2021, tr. 51–53).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -6838,33 +6838,33 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Trong chế độ tư bản chủ nghĩa, giai cấp công nhân có bao nhiêu đặc điểm chính trị - xã hội?",
+      "content": "Theo cách trình bày trong giáo trình, giai cấp công nhân có bao nhiêu đặc điểm chủ yếu được liệt kê tại mục “Đặc điểm của giai cấp công nhân”?",
       "options": [
         {
           "id": "A",
-          "text": "4"
+          "text": "2"
         },
         {
           "id": "B",
-          "text": "5"
+          "text": "3"
         },
         {
           "id": "C",
-          "text": "6"
+          "text": "4"
         },
         {
           "id": "D",
-          "text": "7"
+          "text": "5"
         }
       ],
       "correct_answer": [
-        "A"
+        "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 58): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Tại mục “Đặc điểm của giai cấp công nhân”, giáo trình liệt kê ba đặc điểm chủ yếu: lao động bằng phương thức công nghiệp; là sản phẩm và chủ thể của nền đại công nghiệp, đại biểu cho lực lượng sản xuất tiên tiến; có tính tổ chức, kỷ luật, hợp tác và tinh thần cách mạng (Giáo trình 2021, tr. 47).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -6908,11 +6908,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 59): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Mục tiêu cách mạng của giai cấp công nhân là xóa bỏ quan hệ sản xuất dựa trên chế độ tư hữu tư bản chủ nghĩa về tư liệu sản xuất chủ yếu, xây dựng quan hệ sản xuất mới phù hợp với lực lượng sản xuất xã hội hóa cao (Giáo trình 2021, tr. 48–49).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -6935,7 +6935,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Muốn thực hiện sứ mệnh lịch sử thế giới của mình, giai cấp công nhân phải […]. 21",
+      "content": "Muốn thực hiện sứ mệnh lịch sử thế giới của mình, giai cấp công nhân phải […].",
       "options": [
         {
           "id": "A",
@@ -6957,11 +6957,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 60): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Sứ mệnh lịch sử được thực hiện thông qua cách mạng chính trị do giai cấp công nhân và nhân dân lao động tiến hành dưới sự lãnh đạo của Đảng Cộng sản, giành chính quyền, thiết lập nhà nước kiểu mới, cải tạo xã hội cũ và xây dựng xã hội mới (Giáo trình 2021, tr. 48–49).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -7053,11 +7053,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 62): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Nội dung kinh tế của sứ mệnh lịch sử bao gồm xóa bỏ quan hệ sản xuất tư bản chủ nghĩa dựa trên tư hữu tư bản chủ nghĩa về tư liệu sản xuất chủ yếu và xây dựng quan hệ sản xuất mới phù hợp với lực lượng sản xuất xã hội hóa cao (Giáo trình 2021, tr. 48–49).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -7101,11 +7101,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 63): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Trong chế độ tư bản chủ nghĩa, giai cấp tư sản là giai cấp sở hữu/chiếm hữu tư liệu sản xuất chủ yếu, còn công nhân phải bán sức lao động để sống (Giáo trình 2021, tr. 45–46).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -7150,11 +7150,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 64): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Giai cấp công nhân là đại biểu cho lực lượng sản xuất tiên tiến và phương thức sản xuất tiên tiến trong xã hội hiện đại (Giáo trình 2021, tr. 47).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -7181,7 +7181,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Giai cấp công nhân 22"
+          "text": "Giai cấp công nhân"
         },
         {
           "id": "B",
@@ -7199,11 +7199,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 65): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Giai cấp tư sản đại biểu cho quan hệ sản xuất dựa trên chế độ chiếm hữu tư nhân tư bản chủ nghĩa về tư liệu sản xuất; giai cấp công nhân có lợi ích đối lập với quan hệ này (Giáo trình 2021, tr. 45–46).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -7248,11 +7248,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 66): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Quy luật chung, phổ biến cho sự ra đời của Đảng Cộng sản là sự kết hợp giữa chủ nghĩa xã hội khoa học (chủ nghĩa Mác - Lênin) với phong trào công nhân. Ở Việt Nam, giáo trình nêu thêm yếu tố phong trào yêu nước (Giáo trình 2021, tr. 53).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -7297,11 +7297,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 67): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đảng Cộng sản là đội tiên phong của giai cấp công nhân và là nhân tố chủ quan quan trọng nhất để giai cấp công nhân thực hiện thắng lợi sứ mệnh lịch sử (Giáo trình 2021, tr. 53).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -7345,11 +7345,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 68): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Giáo trình nhấn mạnh vai trò lãnh đạo của Đảng Cộng sản; sự ra đời và đảm nhận vai trò lãnh đạo cách mạng của Đảng là dấu hiệu trưởng thành của giai cấp công nhân (Giáo trình 2021, tr. 53).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -7393,11 +7393,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 69): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đẩy mạnh công nghiệp hóa, hiện đại hóa, phát triển kinh tế tri thức và bảo vệ tài nguyên, môi trường thuộc nội dung kinh tế của sứ mệnh lịch sử (Giáo trình 2021, tr. 48–49).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -7427,11 +7427,11 @@
         },
         {
           "id": "B",
-          "text": "kinh tế 23"
+          "text": "kinh tế"
         },
         {
           "id": "C",
-          "text": "văn hoá 24"
+          "text": "văn hoá"
         },
         {
           "id": "D",
@@ -7441,11 +7441,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 70): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Giành quyền lực về tay giai cấp công nhân và nhân dân lao động, thiết lập nhà nước kiểu mới, xây dựng nền dân chủ xã hội chủ nghĩa và thực hiện quyền làm chủ của nhân dân thuộc nội dung chính trị - xã hội (Giáo trình 2021, tr. 48–49).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -7489,11 +7489,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 71): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Sử dụng nhà nước do nhân dân lao động làm chủ để cải tạo xã hội cũ và tổ chức xây dựng xã hội mới là nội dung chính trị - xã hội của sứ mệnh lịch sử (Giáo trình 2021, tr. 49).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -7537,11 +7537,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 72): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Thông qua sự lãnh đạo của Đảng Cộng sản, giai cấp công nhân được giác ngộ về vị trí, vai trò, con đường và biện pháp đấu tranh, đồng thời tập hợp quần chúng lao động (Giáo trình 2021, tr. 52–53).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -7585,11 +7585,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 73): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đảng Cộng sản là đội tiên phong, người lãnh đạo chính trị và bộ tham mưu chiến đấu của giai cấp công nhân; phương án tổng hợp D bao gồm các vai trò này (Giáo trình 2021, tr. 53).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -7611,7 +7611,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Xây dựng hệ giá trị mới: lao động; công bằng; dân chủ; bình đăng và tự do là nhiệm vụ của giai cấp công nhân trên lĩnh vực […].",
+      "content": "Xây dựng hệ giá trị mới: lao động; công bằng; dân chủ; bình đẳng và tự do là nhiệm vụ của giai cấp công nhân trên lĩnh vực […].",
       "options": [
         {
           "id": "A",
@@ -7627,17 +7627,17 @@
         },
         {
           "id": "D",
-          "text": "văn hoá, tư tưởng 25 ĐÁP ÁN"
+          "text": "văn hoá, tư tưởng"
         }
       ],
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 75): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Xây dựng hệ giá trị mới gồm lao động, công bằng, dân chủ, bình đẳng và tự do là nội dung văn hóa, tư tưởng của sứ mệnh lịch sử (Giáo trình 2021, tr. 48–49).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
