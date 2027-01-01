@@ -25,6 +25,7 @@ Lưu ý: 427 câu được gắn nhãn đối chiếu giáo trình K-2021 mirror
 - Workflow `Verify` chạy trên `main` tại commit `a534dc5820f5e2fb76d59fe39b69c4b76ee0d89c`: **completed / success**.
 - GitHub Pages build/deployment cùng commit: **completed / success**.
 - Workflow xác minh chạy `npm run verify`; chi tiết test thuộc log của run tương ứng.
+- Pull request #8, commit `b795b7dac8162c69f7008145de42c20414dffaad`: workflow run #52 **completed / success** sau khi bổ sung kiểm tra liên kết video hai chiều.
 
 ## 3. Các sửa lỗi UX đã có trên main
 
@@ -38,7 +39,7 @@ Lưu ý: 427 câu được gắn nhãn đối chiếu giáo trình K-2021 mirror
 
 Các mục dưới đây là tiêu chí CI, không tuyên bố đã được kiểm thử trình duyệt thủ công trong phiên cập nhật này:
 
-- Đối chiếu video với đúng chủ đề trong lý thuyết theo hai chiều.
+- Đối chiếu video với đúng chủ đề trong lý thuyết theo hai chiều: đã bổ sung validator và regression test; CI PR #8 thành công.
 - Kiểm tra từng video nhúng thực tế trên trình duyệt và khả năng phát theo vùng/mạng.
 - Kiểm tra thao tác sáng/tối trên mobile và desktop, bao gồm tải lại trang.
 - Kiểm tra luồng luyện tập/thi, localStorage và xuất/nhập tiến độ trên trình duyệt thực.
