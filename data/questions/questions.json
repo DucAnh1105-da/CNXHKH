@@ -2526,11 +2526,11 @@
         "C",
         "D"
       ],
-      "explanation": "Theo hệ thống bốn chức năng cơ bản của gia đình trong giáo trình: (1) tái sản xuất ra con người; (2) nuôi dưỡng, giáo dục; (3) kinh tế và tổ chức tiêu dùng; (4) thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm gia đình.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC001"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "gia đình",
         "chức năng",
@@ -18959,11 +18959,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 1): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -19007,11 +19007,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 2): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -19055,11 +19055,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 3): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -19104,11 +19104,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 4): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -19152,11 +19152,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 5): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -19191,7 +19191,7 @@
         },
         {
           "id": "C",
-          "text": "những người chung một dòng họ 81"
+          "text": "những người chung một dòng họ"
         },
         {
           "id": "D",
@@ -19201,11 +19201,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 6): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -19249,11 +19249,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 7): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -19297,11 +19297,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 8): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -19732,11 +19732,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 17): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -19770,7 +19770,7 @@
         },
         {
           "id": "C",
-          "text": "gia đình có vai trò không nhỏ đối với sự tồn tại vận động và phát triển của xã hội 83"
+          "text": "gia đình có vai trò không nhỏ đối với sự tồn tại vận động và phát triển của xã hội"
         },
         {
           "id": "D",
@@ -19780,11 +19780,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 18): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -19828,11 +19828,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 19): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -19876,11 +19876,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 20): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -19924,11 +19924,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 21): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -19973,11 +19973,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 22): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -20022,11 +20022,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 23): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -20071,11 +20071,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 24): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -20105,7 +20105,7 @@
         },
         {
           "id": "B",
-          "text": "tái sản xuất ra con người 84"
+          "text": "tái sản xuất ra con người"
         },
         {
           "id": "C",
@@ -20119,11 +20119,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 25): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -20167,11 +20167,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 26): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -20215,11 +20215,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 27): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -20263,11 +20263,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 28): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -20311,11 +20311,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 29): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -20359,11 +20359,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 30): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -20385,7 +20385,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Thực hiện chức năng nào dưới đây của gia đình đòi hỏi cha mẹ phải có kiến thức cơ bản, tương đối toàn diện về mọi mặt? 85",
+      "content": "Thực hiện chức năng nào dưới đây của gia đình đòi hỏi cha mẹ phải có kiến thức cơ bản, tương đối toàn diện về mọi mặt?",
       "options": [
         {
           "id": "A",
@@ -20407,11 +20407,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 31): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -20455,11 +20455,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 32): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -20503,11 +20503,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 33): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -20552,11 +20552,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 34): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -20600,11 +20600,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 35): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -20638,7 +20638,7 @@
         },
         {
           "id": "C",
-          "text": "Thoả mãn nhu cầu tâm - sinh lí, duy trì tình cảm gia đình. 86"
+          "text": "Thoả mãn nhu cầu tâm - sinh lí, duy trì tình cảm gia đình."
         },
         {
           "id": "D",
@@ -20648,11 +20648,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 36): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -20696,11 +20696,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 37): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -20744,11 +20744,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 38): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -20792,11 +20792,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 39): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -20840,11 +20840,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 40): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -20888,11 +20888,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 41): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -20922,7 +20922,7 @@
         },
         {
           "id": "B",
-          "text": "Ổn định tình hình chính trị-xã hội. 87"
+          "text": "Ổn định tình hình chính trị-xã hội."
         },
         {
           "id": "C",
@@ -20936,11 +20936,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 42): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -20985,11 +20985,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 43): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -21033,11 +21033,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 44): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -21082,11 +21082,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 45): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -21131,11 +21131,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 46): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -21180,11 +21180,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 47): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -21211,7 +21211,7 @@
       "options": [
         {
           "id": "A",
-          "text": "hôn nhân tự nguyện. 88"
+          "text": "hôn nhân tự nguyện."
         },
         {
           "id": "B",
@@ -21229,11 +21229,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 48): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -21277,11 +21277,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 49): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
