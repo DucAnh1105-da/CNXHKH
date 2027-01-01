@@ -4541,11 +4541,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án A trong ngân hàng nhập ban đầu không đúng: Đồng minh những người cộng sản gắn với C. Mác và Ph. Ăngghen; V.I. Lênin gắn với việc thành lập Quốc tế III (Quốc tế Cộng sản). Đã sửa đáp án sang D nhưng vẫn giữ NEEDS_REVIEW cho đến khi bổ sung được nguồn sơ cấp/nguồn lịch sử trực tiếp.",
+      "explanation": "Đối chiếu tư liệu chính thức của Đảng: Quốc tế III (Quốc tế Cộng sản) do V.I. Lênin sáng lập.",
       "source_refs": [
-        "SRC004"
+        "SRC019"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_OFFICIAL",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -7729,11 +7729,12 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "C. Mác phân biệt hai giai đoạn dựa trên trình độ phát triển của xã hội cộng sản và những điều kiện kinh tế - vật chất tương ứng; không lấy riêng trình độ quản lý nhà nước làm tiêu chí.",
+      "explanation": "Đối chiếu giáo trình K-2021 và văn bản gốc của Marx: sự khác biệt giữa giai đoạn thấp và cao gắn với trình độ phát triển lực lượng sản xuất, cơ cấu kinh tế và điều kiện vật chất - văn hóa.",
       "source_refs": [
-        "SRC004"
+        "SRC008",
+        "SRC018"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_MULTI_SOURCE",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -9374,11 +9375,12 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Câu nói “Chủ nghĩa xã hội hay là chết” thường được gắn với Fidel Castro; cần có nguồn trích dẫn trực tiếp nếu muốn xác minh nguyên văn và ngữ cảnh phát biểu.",
+      "explanation": "Đối chiếu bản ghi phát biểu và tư liệu video lưu trữ: khẩu hiệu “Socialism or death” (Chủ nghĩa xã hội hay là chết) gắn với Fidel Castro.",
       "source_refs": [
-        "SRC004"
+        "SRC020",
+        "SRC021"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_MULTI_SOURCE",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -10454,11 +10456,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 24): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối chiếu bài “Đạo đức công dân” của Hồ Chí Minh: “Nhân dân có quyền lợi làm chủ, thì phải có nghĩa vụ làm tròn bổn phận công dân”; đáp án B.",
       "source_refs": [
-        "SRC004"
+        "SRC022"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_OFFICIAL",
       "tags": [
         "external",
         "nguồn:nganhang_450",
