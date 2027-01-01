@@ -5,91 +5,241 @@
     "objectives": [
       "Trình bày khái niệm, đặc điểm, vai trò của giai cấp công nhân",
       "Phân tích sứ mệnh lịch sử và điều kiện quy định sứ mệnh",
-      "Giải thích liên minh công - nông - trí thức",
-      "Phân tích giai cấp công nhân hiện nay"
+      "Phân tích giai cấp công nhân hiện nay",
+      "Phân tích đặc điểm giai cấp công nhân Việt Nam hiện nay"
     ],
-    "main_concepts": ["Giai cấp công nhân", "Sứ mệnh lịch sử", "Đấu tranh giai cấp", "Liên minh công - nông - trí thức"],
-    "arguments": ["Sứ mệnh lịch sử CCP là phạm trù trung tâm của chủ nghĩa Mác - Lênin", "CCP là hạt nhân nhưng cần khối liên minh rộng rãi"],
-    "prerequisites": ["Chương 1: CNXH khoa học, duy vật lịch sử"]
+    "main_concepts": [
+      "Giai cấp công nhân",
+      "Sứ mệnh lịch sử",
+      "Đấu tranh giai cấp"
+    ],
+    "arguments": [
+      "Sứ mệnh lịch sử CCP là phạm trù trung tâm của chủ nghĩa Mác - Lênin",
+      "Sứ mệnh lịch sử của giai cấp công nhân gắn với vai trò lãnh đạo của Đảng và điều kiện lịch sử cụ thể"
+    ],
+    "prerequisites": [
+      "Chương 1: CNXH khoa học, duy vật lịch sử"
+    ]
   },
   "topics": [
     {
       "id": "T1",
       "title": "Khái niệm, đặc điểm, vai trò của giai cấp công nhân",
-      "video_ids": ["VIDEO001", "VIDEO002"],
-      "sections": [
-        { "title": "Định nghĩa", "content": "Giai cấp công nhân là giai cấp lớn lao động, không sở hữu tư liệu sản xuất, phải bán sức lao động để sống, là đại biểu cho lực lượng sản xuất tiên tiến." },
-        { "title": "Cơ sở lý luận", "content": "Quan điểm giai cấp của chủ nghĩa Mác - Lênin gắn với quan hệ sản xuất - sở hữu về tư liệu sản xuất." },
-        { "title": "Bối cảnh lịch sử", "content": "Sự ra đời của CCP gắn với CNTB và cách mạng công nghiệp; CCP hình thành trong các nhà máy, xí nghiệp." },
-        { "title": "Đặc điểm", "content": "Lao động chân chính, đông đảo, có tính tổ chức - kỷ luật, có tính chất tiên phong, đại diện lợi ích của giai cấp nhân dân." },
-        { "title": "Phân loại", "content": "Có thể phân theo ngành, nghề và giai đoạn phát triển; trong lý luận còn dùng các khái niệm như CCP đại công nghiệp, công nhân tri thức." },
-        { "title": "Luận điểm quan trọng", "content": "CCP không chỉ là ‘nhóm lao động’ mà là giai cấp có tính chất chính trị - xã hội, có sứ mệnh lịch sử." },
-        { "title": "Quan hệ khái niệm", "content": "CCP gắn với giai cấp vô sản, giai cấp lao động; cần phân biệt với tầng lớp và các nhóm xã hội." },
-        { "title": "Ý nghĩa thực tiễn", "content": "Xác định chủ thể của phong trào XHCN và đội tiên phong của Đảng." },
-        { "title": "Ví dụ, ứng dụng", "content": "Công nhân nhà máy, công nhân nông nghiệp, công nhân tri thức, công nhân áo trắng." },
-        { "title": "Lỗi thường gặp", "content": "Định nghĩa CCP chỉ theo nghề nghiệp; bỏ qua tính chất tiên phong." }
+      "video_ids": [
+        "VIDEO001",
+        "VIDEO002"
       ],
-      "key_points": ["Không sở hữu tư liệu sản xuất, bán sức lao động", "Đại biểu lực lượng sản xuất tiên tiến", "Tính chất tiên phong, tổ chức - kỷ luật"],
-      "common_mistakes": ["Coi CCP chỉ là công nhân nhà máy", "Nhầm giai cấp với tầng lớp"],
+      "sections": [
+        {
+          "title": "Định nghĩa",
+          "content": "Theo phương diện kinh tế - xã hội, giai cấp công nhân là sản phẩm của nền đại công nghiệp, gắn với phương thức lao động công nghiệp và đại diện cho lực lượng sản xuất tiên tiến. Trong chủ nghĩa tư bản, họ cơ bản không sở hữu tư liệu sản xuất chủ yếu, phải bán sức lao động và bị chiếm đoạt giá trị thặng dư. Theo phương diện chính trị - xã hội, giai cấp công nhân có tính tổ chức, kỷ luật, tinh thần cách mạng và sứ mệnh lịch sử gắn với việc xóa bỏ chế độ tư bản chủ nghĩa, xây dựng xã hội mới. Không giản lược định nghĩa thành mọi người làm công ăn lương."
+        },
+        {
+          "title": "Cơ sở lý luận",
+          "content": "Quan điểm giai cấp của chủ nghĩa Mác - Lênin gắn với quan hệ sản xuất - sở hữu về tư liệu sản xuất."
+        },
+        {
+          "title": "Bối cảnh lịch sử",
+          "content": "Sự ra đời của CCP gắn với CNTB và cách mạng công nghiệp; CCP hình thành trong các nhà máy, xí nghiệp."
+        },
+        {
+          "title": "Đặc điểm",
+          "content": "Những đặc điểm thường được nhấn mạnh gồm: gắn với nền sản xuất công nghiệp hiện đại và lực lượng sản xuất tiên tiến; có tính tổ chức, kỷ luật của lao động công nghiệp; có tinh thần cách mạng triệt để và tính quốc tế. Biểu hiện cụ thể thay đổi theo trình độ phát triển của công nghiệp và cơ cấu lao động."
+        },
+        {
+          "title": "Phân loại",
+          "content": "Có thể phân theo ngành, nghề và giai đoạn phát triển; trong lý luận còn dùng các khái niệm như CCP đại công nghiệp, công nhân tri thức."
+        },
+        {
+          "title": "Luận điểm quan trọng",
+          "content": "CCP không chỉ là ‘nhóm lao động’ mà là giai cấp có tính chất chính trị - xã hội, có sứ mệnh lịch sử."
+        },
+        {
+          "title": "Quan hệ khái niệm",
+          "content": "CCP gắn với giai cấp vô sản, giai cấp lao động; cần phân biệt với tầng lớp và các nhóm xã hội."
+        },
+        {
+          "title": "Ý nghĩa thực tiễn",
+          "content": "Xác định chủ thể của phong trào XHCN và đội tiên phong của Đảng."
+        },
+        {
+          "title": "Ví dụ, ứng dụng",
+          "content": "Công nhân nhà máy, công nhân nông nghiệp, công nhân tri thức, công nhân áo trắng."
+        },
+        {
+          "title": "Lỗi thường gặp",
+          "content": "Định nghĩa CCP chỉ theo nghề nghiệp; bỏ qua tính chất tiên phong."
+        }
+      ],
+      "key_points": [
+        "Gắn với nền đại công nghiệp và phương thức lao động công nghiệp",
+        "Đại diện cho lực lượng sản xuất tiên tiến",
+        "Phân tích đồng thời phương diện kinh tế - xã hội và chính trị - xã hội"
+      ],
+      "common_mistakes": [
+        "Coi CCP chỉ là công nhân nhà máy",
+        "Nhầm giai cấp với tầng lớp"
+      ],
       "exam_notes": "Hay hỏi khái niệm, đặc điểm, vai trò; phân biệt CCP với giai cấp tư sản."
     },
     {
       "id": "T2",
       "title": "Sứ mệnh lịch sử của giai cấp công nhân",
-      "video_ids": ["VIDEO003", "VIDEO004", "VIDEO005"],
-      "sections": [
-        { "title": "Định nghĩa", "content": "Sứ mệnh lịch sử của CCP là sự nghiệp giải phóng giai cấp công nhân và toàn xã hội, xây dựng CNXH, hướng tới CNCS." },
-        { "title": "Cơ sở lý luận", "content": "Sứ mệnh gắn với quan hệ sản xuất, sự phát triển của lực lượng sản xuất và quy luật lịch sử; do C. Mác - Ph. Ăngghen khái quát." },
-        { "title": "Bối cảnh lịch sử", "content": "CNTB ra đời và phát triển, CCP xuất hiện như lực lượng chính trị; phong trào công nhân hình thành." },
-        { "title": "Đặc điểm", "content": "Là sứ mệnh lịch sử (không chỉ nhiệm vụ ngắn hạn), có tính tất yếu, cần lý luận và thực tiễn." },
-        { "title": "Phân loại", "content": "Có thể xem theo phạm vi: giải phóng giai cấp, giải phóng xã hội, xây dựng CNXH/CNCS." },
-        { "title": "Luận điểm quan trọng", "content": "CNXH khoa học chỉ ra con đường tất yếu, giúp CCP hiểu bản chất và phương pháp thực hiện sứ mệnh." },
-        { "title": "Quan hệ khái niệm", "content": "Sứ mệnh gắn với vai trò, vị trí của CCP và với sự lãnh đạo của Đảng." },
-        { "title": "Ý nghĩa thực tiễn", "content": "Định hướng hoạt động của Đảng, Nhà nước, tổ chức quần chúng." },
-        { "title": "Ví dụ, ứng dụng", "content": "Cách mạng Thế giới lần đầu, xây dựng CNXH ở Việt Nam, sự nghiệp đổi mới." },
-        { "title": "Lỗi thường gặp", "content": "Coi sứ mệnh chỉ là giành chính quyền cho CCP; thiếu vai trò giải phóng xã hội." }
+      "video_ids": [
+        "VIDEO003",
+        "VIDEO004",
+        "VIDEO005"
       ],
-      "key_points": ["Giải phóng giai cấp và toàn xã hội", "Xây dựng CNXH, hướng tới CNCS", "CNXH khoa học chỉ ra con đường"],
-      "common_mistakes": ["Nhầm sứ mệnh với lợi ích cá nhân", "Chỉ nói giành chính quyền"],
+      "sections": [
+        {
+          "title": "Định nghĩa",
+          "content": "Sứ mệnh lịch sử của CCP là sự nghiệp giải phóng giai cấp công nhân và toàn xã hội, xây dựng CNXH, hướng tới CNCS."
+        },
+        {
+          "title": "Cơ sở lý luận",
+          "content": "Sứ mệnh gắn với quan hệ sản xuất, sự phát triển của lực lượng sản xuất và quy luật lịch sử; do C. Mác - Ph. Ăngghen khái quát."
+        },
+        {
+          "title": "Bối cảnh lịch sử",
+          "content": "CNTB ra đời và phát triển, CCP xuất hiện như lực lượng chính trị; phong trào công nhân hình thành."
+        },
+        {
+          "title": "Đặc điểm",
+          "content": "Là sứ mệnh lịch sử (không chỉ nhiệm vụ ngắn hạn), có tính tất yếu, cần lý luận và thực tiễn."
+        },
+        {
+          "title": "Phân loại",
+          "content": "Có thể xem theo phạm vi: giải phóng giai cấp, giải phóng xã hội, xây dựng CNXH/CNCS."
+        },
+        {
+          "title": "Luận điểm quan trọng",
+          "content": "CNXH khoa học chỉ ra con đường tất yếu, giúp CCP hiểu bản chất và phương pháp thực hiện sứ mệnh."
+        },
+        {
+          "title": "Quan hệ khái niệm",
+          "content": "Sứ mệnh gắn với vai trò, vị trí của CCP và với sự lãnh đạo của Đảng."
+        },
+        {
+          "title": "Ý nghĩa thực tiễn",
+          "content": "Định hướng hoạt động của Đảng, Nhà nước, tổ chức quần chúng."
+        },
+        {
+          "title": "Ví dụ, ứng dụng",
+          "content": "Cách mạng Thế giới lần đầu, xây dựng CNXH ở Việt Nam, sự nghiệp đổi mới."
+        },
+        {
+          "title": "Lỗi thường gặp",
+          "content": "Coi sứ mệnh chỉ là giành chính quyền cho CCP; thiếu vai trò giải phóng xã hội."
+        }
+      ],
+      "key_points": [
+        "Giải phóng giai cấp và toàn xã hội",
+        "Xây dựng CNXH, hướng tới CNCS",
+        "CNXH khoa học chỉ ra con đường"
+      ],
+      "common_mistakes": [
+        "Nhầm sứ mệnh với lợi ích cá nhân",
+        "Chỉ nói giành chính quyền"
+      ],
       "exam_notes": "Hay hỏi nội dung, điều kiện quy định sứ mệnh, vai trò CNXH khoa học."
     },
     {
       "id": "T3",
-      "title": "Liên minh công - nông - trí thức và giai cấp công nhân hiện nay",
+      "title": "Giai cấp công nhân hiện nay và sứ mệnh lịch sử ở Việt Nam",
       "video_ids": [],
       "sections": [
-        { "title": "Định nghĩa", "content": "Liên minh công - nông - trí thức là liên minh giữa giai cấp công nhân, nông dân và các tầng lớp lao động khác với trí thức làm nền tảng chính trị, kinh tế, văn hóa của CNXH." },
-        { "title": "Cơ sở lý luận", "content": "Duy vật lịch sử và quan điểm về liên minh giai cấp; lợi ích thống nhất và khác biệt." },
-        { "title": "Bối cảnh lịch sử", "content": "Công nghiệp hóa, nông nghiệp hóa, phát triển dịch vụ và kinh tế tri thức đòi hỏi liên minh rộng rãi." },
-        { "title": "Đặc điểm", "content": "Linh hoạt, rộng rãi, gắn lợi ích thiết thực, có tính nhân dân." },
-        { "title": "Phân loại", "content": "Có thể theo lĩnh vực (chính trị, kinh tế, văn hóa) và theo quy mô (cơ sở, quốc gia)." },
-        { "title": "Luận điểm quan trọng", "content": "CCP là hạt nhân nhưng không loại bỏ các giai cấp, tầng lớp khác." },
-        { "title": "Quan hệ khái niệm", "content": "Liên minh gắn với khối giai cấp - tầng lớp - dân tộc và với Nhà nước XHCN." },
-        { "title": "Ý nghĩa thực tiễn", "content": "Tăng cường đồng thuận, nguồn lực, sức mạnh tổng hợp cho phát triển." },
-        { "title": "Ví dụ, ứng dụng", "content": "Liên minh công - nông - trí thức ở Việt Nam, tổ chức hợp tác, phát triển nông nghiệp, đào tạo." },
-        { "title": "Lỗi thường gặp", "content": "Coi liên minh chỉ là công nhân - nông dân, bỏ trí thức; hoặc tuyệt đối hóa vai trò CCP." }
+        {
+          "title": "Định nghĩa",
+          "content": "Giai cấp công nhân hiện nay có cơ cấu ngành nghề và trình độ đa dạng hơn, bao gồm công nhân trong công nghiệp truyền thống, công nghiệp công nghệ cao và các lĩnh vực sản xuất hiện đại. Khi phân tích ở Việt Nam cần làm rõ đặc điểm, thuận lợi, khó khăn và nội dung sứ mệnh lịch sử trong bối cảnh công nghiệp hóa, hiện đại hóa và hội nhập."
+        },
+        {
+          "title": "Cơ sở lý luận",
+          "content": "Vận dụng lý luận về sứ mệnh lịch sử của giai cấp công nhân vào điều kiện phát triển kinh tế - xã hội, cơ cấu lao động và vai trò lãnh đạo của Đảng ở Việt Nam."
+        },
+        {
+          "title": "Bối cảnh lịch sử",
+          "content": "Công nghiệp hóa, nông nghiệp hóa, phát triển dịch vụ và kinh tế tri thức đòi hỏi liên minh rộng rãi."
+        },
+        {
+          "title": "Đặc điểm",
+          "content": "Linh hoạt, rộng rãi, gắn lợi ích thiết thực, có tính nhân dân."
+        },
+        {
+          "title": "Phân loại",
+          "content": "Có thể theo lĩnh vực (chính trị, kinh tế, văn hóa) và theo quy mô (cơ sở, quốc gia)."
+        },
+        {
+          "title": "Luận điểm quan trọng",
+          "content": "Không đồng nhất giai cấp công nhân hiện nay với công nhân nhà máy theo nghĩa hẹp; cần xem xét sự biến đổi về ngành nghề, trình độ, cơ cấu và điều kiện lao động, đồng thời phân tích vai trò lịch sử trong bối cảnh mới."
+        },
+        {
+          "title": "Quan hệ khái niệm",
+          "content": "Liên minh gắn với khối giai cấp - tầng lớp - dân tộc và với Nhà nước XHCN."
+        },
+        {
+          "title": "Ý nghĩa thực tiễn",
+          "content": "Tăng cường đồng thuận, nguồn lực, sức mạnh tổng hợp cho phát triển."
+        },
+        {
+          "title": "Lỗi thường gặp",
+          "content": "Coi liên minh chỉ là công nhân - nông dân, bỏ trí thức; hoặc tuyệt đối hóa vai trò CCP."
+        }
       ],
-      "key_points": ["CCP là hạt nhân", "Liên minh rộng rãi, gắn lợi ích", "Nền tảng chính trị - kinh tế - văn hóa"],
-      "common_mistakes": ["Tuyệt đối hóa hạt nhân", "Bỏ qua trí thức"],
+      "key_points": [
+        "Cơ cấu công nhân biến đổi cùng công nghiệp hóa và kinh tế tri thức",
+        "Phân tích thuận lợi, khó khăn và nội dung sứ mệnh trong bối cảnh Việt Nam"
+      ],
+      "common_mistakes": [
+        "Tuyệt đối hóa hạt nhân",
+        "Bỏ qua trí thức"
+      ],
       "exam_notes": "Hay hỏi vai trò liên minh, quan hệ với CCP và giai cấp công nhân hiện nay."
     }
   ],
-  "chapter_summary": "CCP là giai cấp lớn lao động, không sở hữu tư liệu sản xuất, có tính chất tiên phong. Sứ mệnh lịch sử của CCP là giải phóng giai cấp và toàn xã hội, xây dựng CNXH. Liên minh công - nông - trí thức là nền tảng rộng rãi.",
+  "chapter_summary": "Giai cấp công nhân gắn với nền đại công nghiệp và lực lượng sản xuất tiên tiến; cần phân tích đồng thời phương diện kinh tế - xã hội và chính trị - xã hội. Sứ mệnh lịch sử là giải phóng giai cấp và xã hội, xây dựng CNXH, hướng tới CNCS. Ở Việt Nam, giai cấp công nhân biến đổi cùng công nghiệp hóa, hiện đại hóa và hội nhập.",
   "key_concept_table": [
-    { "term": "Giai cấp công nhân", "definition": "Giai cấp lớn lao động, không sở hữu TLSX, bán sức lao động, tính chất tiên phong" },
-    { "term": "Sứ mệnh lịch sử", "definition": "Sự nghiệp giải phóng giai cấp và xã hội, xây dựng CNXH" },
-    { "term": "Liên minh công - nông - trí thức", "definition": "Liên minh nền tảng, gắn lợi ích của các tầng lớp lao động" }
+    {
+      "term": "Giai cấp công nhân",
+      "definition": "Giai cấp gắn với nền đại công nghiệp, phương thức lao động công nghiệp và vị trí đại diện cho lực lượng sản xuất tiên tiến; trong CNTB cơ bản không sở hữu tư liệu sản xuất chủ yếu và phải bán sức lao động."
+    },
+    {
+      "term": "Sứ mệnh lịch sử",
+      "definition": "Sự nghiệp giải phóng giai cấp và xã hội, xây dựng CNXH"
+    }
   ],
   "timeline": [
-    { "year": "1848", "event": "Tuyên ngôn của Đảng Cộng sản - sứ mệnh lịch sử được khái quát" },
-    { "year": "1917", "event": "Cách mạng Tháng Mười Nga - thực hiện sứ mệnh" },
-    { "year": "1945", "event": "Cách mạng Tháng Tám ở Việt Nam" },
-    { "year": "1986", "event": "Đổi mới - phát triển kinh tế thị trường định hướng XHCN" }
+    {
+      "year": "1848",
+      "event": "Tuyên ngôn của Đảng Cộng sản - sứ mệnh lịch sử được khái quát"
+    },
+    {
+      "year": "1917",
+      "event": "Cách mạng Tháng Mười Nga - thực hiện sứ mệnh"
+    },
+    {
+      "year": "1945",
+      "event": "Cách mạng Tháng Tám ở Việt Nam"
+    },
+    {
+      "year": "1986",
+      "event": "Đổi mới - phát triển kinh tế thị trường định hướng XHCN"
+    }
   ],
   "exam_prep": {
-    "facts": ["CCP không sở hữu TLSX, bán sức lao động", "Sứ mệnh: giải phóng giai cấp và xã hội"],
-    "distinctions": ["Giai cấp ≠ tầng lớp", "Sứ mệnh lịch sử ≠ nhiệm vụ ngắn hạn"],
-    "traps": ["Chỉ nói giành chính quyền", "Tuyệt đối hóa vai trò CCP, bỏ liên minh"]
+    "facts": [
+      "CCP không sở hữu TLSX, bán sức lao động",
+      "Sứ mệnh: giải phóng giai cấp và xã hội"
+    ],
+    "distinctions": [
+      "Giai cấp ≠ tầng lớp",
+      "Sứ mệnh lịch sử ≠ nhiệm vụ ngắn hạn"
+    ],
+    "traps": [
+      "Chỉ nói giành chính quyền",
+      "Tuyệt đối hóa vai trò CCP, bỏ liên minh"
+    ]
   },
-  "sources": ["SRC001"]
+  "sources": [
+    "SRC001"
+  ]
 }
