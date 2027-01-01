@@ -2076,7 +2076,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Theo nghĩa rộng, dân tộc (Nation) là cộng đồng ổn định làm thành nhân dân một nước, có lãnh thổ riêng, nền kinh tế thống nhất, ngôn ngữ chung, ý thức thống nhất và nhà nước độc lập; các đặc trưng gắn bó trong lịch sử (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -2158,7 +2158,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Chính sách dân tộc của Đảng và Nhà nước dựa trên các nguyên tắc bình đẳng, đoàn kết, tương trợ, giúp nhau cùng phát triển; không phân biệt đối xử và tôn trọng quyền, lợi ích hợp pháp của các dân tộc (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -14706,7 +14706,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Dân tộc là gì?",
+      "content": "Theo nghĩa hẹp (Ethnie), dân tộc được hiểu là gì?",
       "options": [
         {
           "id": "A",
@@ -14718,7 +14718,7 @@
         },
         {
           "id": "C",
-          "text": "Là hình thức cộng đồng người ra đời trên cơ sở quan hệ lãnh thổ, kinh tế, văn hóa, chính trị"
+          "text": "Cộng đồng tộc người có chung ý thức tự giác tộc người, ngôn ngữ và văn hóa."
         },
         {
           "id": "D",
@@ -14728,7 +14728,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Theo nghĩa hẹp, dân tộc (Ethnie) là cộng đồng tộc người hình thành trong lịch sử, có mối liên hệ bền vững và chung ý thức tự giác tộc người, ngôn ngữ, văn hóa. Không đồng nhất khái niệm này với dân tộc theo nghĩa rộng (Nation) (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -14810,7 +14810,7 @@
         },
         {
           "id": "B",
-          "text": "Quyền làm chủ của mỗi dân tộc"
+          "text": "Quyền tự quyết định con đường phát triển và chế độ chính trị của dân tộc mình."
         },
         {
           "id": "C",
@@ -14824,7 +14824,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Quyền dân tộc tự quyết là quyền tự quyết định con đường phát triển và chế độ chính trị của dân tộc mình; quyền này phải được xem xét trên lập trường giai cấp công nhân và không được lợi dụng để can thiệp, chia rẽ (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -15478,7 +15478,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Từ sự bất lực của con người trước những lực lượng tự nhiên và xã hội"
+          "text": "Từ sự bất lực, sợ hãi của con người trước các sức mạnh tự nhiên chưa được nhận thức và chế ngự."
         },
         {
           "id": "B",
@@ -15496,7 +15496,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Nguồn gốc tự nhiên của tôn giáo gắn với sự bất lực, sợ hãi của con người trước các sức mạnh tự nhiên mà họ chưa nhận thức và chế ngự được. Cần phân biệt nguồn gốc này với nguồn gốc kinh tế - xã hội, nhận thức và tâm lý (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -15779,13 +15779,13 @@
         },
         {
           "id": "D",
-          "text": "Kinh tế"
+          "text": "Kinh tế - xã hội."
         }
       ],
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Sự khác biệt về lợi ích kinh tế giữa các giai cấp, tầng lớp trong nền kinh tế nhiều thành phần thuộc nguồn gốc kinh tế - xã hội của sự tồn tại tôn giáo (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -16196,7 +16196,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Chính sách tôn giáo của Đảng và Nhà nước ta nhằm mục đích...",
+      "content": "Nguyên tắc nào yêu cầu Nhà nước tôn trọng lựa chọn theo, đổi hoặc không theo tôn giáo của mỗi người?",
       "options": [
         {
           "id": "A",
@@ -16218,7 +16218,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Nguyên tắc tôn trọng, bảo đảm quyền tự do tín ngưỡng và không tín ngưỡng yêu cầu mỗi người được tự do theo đạo, đổi đạo hoặc không theo đạo; không cá nhân hay tổ chức nào được cưỡng ép hoặc ngăn cản lựa chọn đó (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -16252,7 +16252,7 @@
         },
         {
           "id": "B",
-          "text": "Sự tín ngưỡng trong tôn giáo"
+          "text": "Sự khác biệt về niềm tin giữa người có tín ngưỡng, người không theo tôn giáo và giữa những người theo các tôn giáo khác nhau."
         },
         {
           "id": "C",
@@ -16266,7 +16266,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Mặt tư tưởng phản ánh sự khác biệt về niềm tin, mức độ tin giữa người có tín ngưỡng, người không theo tôn giáo và giữa những người theo các tôn giáo khác nhau; đây là mâu thuẫn không mang tính đối kháng (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
