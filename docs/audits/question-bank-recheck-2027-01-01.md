@@ -55,6 +55,6 @@ A data-level scan after the edits found:
 
 ## Important limitation
 
-This is a comprehensive data-integrity and targeted academic recheck, but it should not be misrepresented as independent page-by-page re-verification of every one of the 464 answers against the exact Google Drive PDF. SRC008 is a third-party mirror of the K-2021 textbook, and the supplied Drive PDF has not been confirmed byte-identical to that mirror. A final source audit should preserve a per-question textbook page/paragraph locator and separately classify questions whose wording comes from the external 450-question bank rather than the textbook itself.
+This is a comprehensive data-integrity and targeted academic recheck, but it should not be misrepresented as independent page-by-page re-verification of every one of the 464 answers against the exact Google Drive PDF. SRC008 is a third-party mirror of the K-2021 textbook, while SRC001 is a UEH library record for the 2019 edition. Neither has been confirmed byte-identical to the supplied Drive PDF, and the exact Drive file itself was not accessible for inspection in this audit. A final source audit should preserve a per-question textbook page/paragraph locator and separately classify questions whose wording comes from the external 450-question bank rather than the textbook itself.
 
 PR #6 was merged into `main` as commit `5ce1e4596b9e996799e37639f1e36110f0e88da4`. The pull-request verification run and the post-merge `main` verification run both completed successfully, including the new question-bank audit tests.
