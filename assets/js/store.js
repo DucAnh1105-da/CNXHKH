@@ -6,6 +6,7 @@ export const defaultState = () => ({
   version: DATA_VERSION,
   settings: { theme: "light", immediateFeedback: true, shuffleOptions: true, timerMin: 20, examSize: 20 },
   completedTopics: [],       // ["CH01:T1"]
+  lastTheory: null,           // { chapterId, topicId, updatedAt }
   completedVideos: [],       // ["VIDEO001"]
   bookmarks: [],             // question ids
   attempts: [],              // {id, mode, startedAt, finishedAt, meta, items:[{questionId, selected, correct, flagged}]}
@@ -27,6 +28,7 @@ export function loadState() {
       ...parsed,
       settings: { ...base.settings, ...(isObj(parsed.settings) ? parsed.settings : {}) },
       completedTopics: Array.isArray(parsed.completedTopics) ? parsed.completedTopics : [],
+      lastTheory: isObj(parsed.lastTheory) && typeof parsed.lastTheory.chapterId === "string" && typeof parsed.lastTheory.topicId === "string" ? parsed.lastTheory : null,
       completedVideos: Array.isArray(parsed.completedVideos) ? parsed.completedVideos : [],
       bookmarks: Array.isArray(parsed.bookmarks) ? parsed.bookmarks : [],
       attempts: Array.isArray(parsed.attempts) ? parsed.attempts : [],
@@ -65,6 +67,10 @@ export function toggleItem(list, id) {
 
 export function setCompletedTopic(state, key, done) {
   return { ...state, completedTopics: done ? toggleItem(state.completedTopics, key) : state.completedTopics.filter((x) => x !== key) };
+}
+
+export function setLastTheory(state, chapterId, topicId) {
+  return { ...state, lastTheory: { chapterId, topicId, updatedAt: Date.now() } };
 }
 
 export function setCompletedVideo(state, id, done) {
