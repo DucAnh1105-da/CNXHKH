@@ -8,89 +8,254 @@
       "Phân tích tôn giáo, tự do tín ngưỡng, quan hệ với Nhà nước",
       "Liên hệ thực tiễn Việt Nam"
     ],
-    "main_concepts": ["Dân tộc", "Cộng đồng các dân tộc", "Chính sách dân tộc", "Tôn giáo", "Tự do tín ngưỡng"],
-    "arguments": ["Dân tộc là cộng đồng có quan hệ thống nhất", "Nhà nước tôn trọng tự do tín ngưỡng, không tuyên thệ với tôn giáo nào"],
-    "prerequisites": ["Chương 1, Chương 3"]
+    "main_concepts": [
+      "Dân tộc",
+      "Cộng đồng các dân tộc",
+      "Chính sách dân tộc",
+      "Tôn giáo",
+      "Tự do tín ngưỡng"
+    ],
+    "arguments": [
+      "Dân tộc là cộng đồng có quan hệ thống nhất",
+      "Nhà nước tôn trọng và bảo hộ quyền tự do tín ngưỡng, tôn giáo; các tôn giáo bình đẳng trước pháp luật."
+    ],
+    "prerequisites": [
+      "Chương 1, Chương 3"
+    ]
   },
   "topics": [
     {
       "id": "T1",
       "title": "Dân tộc, cộng đồng các dân tộc và chính sách dân tộc",
-      "video_ids": ["VIDEO021", "VIDEO022", "VIDEO023"],
-      "sections": [
-        { "title": "Định nghĩa", "content": "Dân tộc là cộng đồng người được hình thành lâu dài trong lịch sử, có quan hệ thống nhất về lịch sử, ngôn ngữ, văn hoá, kinh tế, lãnh thổ và thường có nhà nước - dân tộc độc lập. Tộc người (ethnies) là cộng đồng theo ngôn ngữ, văn hoá, ý thức tộc người." },
-        { "title": "Cơ sở lý luận", "content": "Quan điểm về dân tộc, giai cấp, nhà nước; lịch sử hình thành các dân tộc." },
-        { "title": "Bối cảnh lịch sử", "content": "Các dân tộc ở Việt Nam, quá trình hợp lưu, hình thành cộng đồng các dân tộc anh em." },
-        { "title": "Đặc điểm", "content": "Dân tộc có lãnh thổ, ngôn ngữ, văn hoá, kinh tế, nhà nước; tộc người linh hoạt hơn về ngôn ngữ." },
-        { "title": "Phân loại", "content": "Dân tộc (dân tộc lịch sử) và tộc người (ethnies); 55 dân tộc anh em ở Việt Nam." },
-        { "title": "Luận điểm quan trọng", "content": "Cộng đồng các dân tộc Việt Nam gắn bó, bình đẳng, đoàn kết, tương trợ." },
-        { "title": "Quan hệ khái niệm", "content": "Dân tộc gắn với quốc gia, chủ quyền, văn hoá, chính sách dân tộc." },
-        { "title": "Ý nghĩa thực tiễn", "content": "Xây dựng khối đại đoàn kết, bảo vệ chủ quyền, phát triển vùng khó khăn." },
-        { "title": "Ví dụ, ứng dụng", "content": "Các dân tộc thiểu số, vùng biên giới, chính sách ưu đãi, hỗ trợ." },
-        { "title": "Lỗi thường gặp", "content": "Nhầm dân tộc với tộc người; coi chính sách là phân biệt đối xử." }
+      "video_ids": [
+        "VIDEO021",
+        "VIDEO022",
+        "VIDEO023"
       ],
-      "key_points": ["Dân tộc: lịch sử, ngôn ngữ, văn hoá, kinh tế, lãnh thổ", "55 dân tộc anh em", "Bình đẳng, đoàn kết, tương trợ"],
-      "common_mistakes": ["Dân tộc = tộc người", "Chính sách dân tộc = ưu tiên một dân tộc"],
-      "exam_notes": "Hay hỏi khái niệm, đặc trưng, chính sách dân tộc, 55 dân tộc."
+      "sections": [
+        {
+          "title": "Định nghĩa",
+          "content": "Dân tộc là cộng đồng người được hình thành lâu dài trong lịch sử, có quan hệ thống nhất về lịch sử, ngôn ngữ, văn hoá, kinh tế, lãnh thổ và thường có nhà nước - dân tộc độc lập. Tộc người (ethnies) là cộng đồng theo ngôn ngữ, văn hoá, ý thức tộc người."
+        },
+        {
+          "title": "Cơ sở lý luận",
+          "content": "Quan điểm về dân tộc, giai cấp, nhà nước; lịch sử hình thành các dân tộc."
+        },
+        {
+          "title": "Bối cảnh lịch sử",
+          "content": "Các dân tộc ở Việt Nam, quá trình hợp lưu, hình thành cộng đồng các dân tộc anh em."
+        },
+        {
+          "title": "Đặc điểm",
+          "content": "Dân tộc có lãnh thổ, ngôn ngữ, văn hoá, kinh tế, nhà nước; tộc người linh hoạt hơn về ngôn ngữ."
+        },
+        {
+          "title": "Phân loại",
+          "content": "Dân tộc (dân tộc lịch sử) và tộc người (ethnies); 54 dân tộc ở Việt Nam."
+        },
+        {
+          "title": "Luận điểm quan trọng",
+          "content": "Cộng đồng các dân tộc Việt Nam gắn bó, bình đẳng, đoàn kết, tương trợ."
+        },
+        {
+          "title": "Quan hệ khái niệm",
+          "content": "Dân tộc gắn với quốc gia, chủ quyền, văn hoá, chính sách dân tộc."
+        },
+        {
+          "title": "Ý nghĩa thực tiễn",
+          "content": "Xây dựng khối đại đoàn kết, bảo vệ chủ quyền, phát triển vùng khó khăn."
+        },
+        {
+          "title": "Ví dụ, ứng dụng",
+          "content": "Các dân tộc thiểu số, vùng biên giới, chính sách ưu đãi, hỗ trợ."
+        },
+        {
+          "title": "Lỗi thường gặp",
+          "content": "Nhầm dân tộc với tộc người; coi chính sách là phân biệt đối xử."
+        }
+      ],
+      "key_points": [
+        "Dân tộc: lịch sử, ngôn ngữ, văn hoá, kinh tế, lãnh thổ",
+        "54 dân tộc",
+        "Bình đẳng, đoàn kết, tương trợ"
+      ],
+      "common_mistakes": [
+        "Dân tộc = tộc người",
+        "Chính sách dân tộc = ưu tiên một dân tộc"
+      ],
+      "exam_notes": "Hay hỏi khái niệm, đặc trưng, chính sách dân tộc, 54 dân tộc."
     },
     {
       "id": "T2",
       "title": "Tôn giáo, tự do tín ngưỡng và quan hệ với Nhà nước",
       "video_ids": [],
       "sections": [
-        { "title": "Định nghĩa", "content": "Tôn giáo là hệ thống niềm tin, quan niệm về siêu nhiên, lễ nghi, truyền thống và tổ chức. Tự do tín ngưỡng, tôn giáo là quyền của công dân." },
-        { "title": "Cơ sở lý luận", "content": "Quan điểm về tôn giáo, quyền con người, Nhà nước, pháp luật." },
-        { "title": "Bối cảnh lịch sử", "content": "Quan hệ tôn giáo - xã hội qua các thời kỳ; pháp luật tín ngưỡng, tôn giáo (2016)." },
-        { "title": "Đặc điểm", "content": "Tôn giáo có niềm tin, lễ nghi, cộng đồng; tự do tín ngưỡng có giới hạn bởi pháp luật và trật tự công cộng." },
-        { "title": "Phân loại", "content": "Tôn giáo, tín ngưỡng; theo giáo lý, tập thức, cộng đồng." },
-        { "title": "Luận điểm quan trọng", "content": "Nhà nước không tuyên thệ với tôn giáo nào, không cưỡng bức, không phân biệt." },
-        { "title": "Quan hệ khái niệm", "content": "Tôn giáo gắn với văn hoá, xã hội, quyền con người, pháp luật." },
-        { "title": "Ý nghĩa thực tiễn", "content": "Tôn trọng quyền dân, bảo đảm trật tự, văn hoá, an ninh." },
-        { "title": "Ví dụ, ứng dụng", "content": "Điều hành tín ngưỡng, không gian tín ngưỡng, đối thoại, xử lý tranh chấp." },
-        { "title": "Lỗi thường gặp", "content": "Coi Nhà nước ủng hộ một tôn giáo; đồng nhất tôn giáo với tín ngưỡng." }
+        {
+          "title": "Định nghĩa",
+          "content": "Tôn giáo là hệ thống niềm tin, quan niệm về siêu nhiên, lễ nghi, truyền thống và tổ chức. Tự do tín ngưỡng, tôn giáo là quyền của công dân."
+        },
+        {
+          "title": "Cơ sở lý luận",
+          "content": "Quan điểm về tôn giáo, quyền con người, Nhà nước, pháp luật."
+        },
+        {
+          "title": "Bối cảnh lịch sử",
+          "content": "Quan hệ tôn giáo - xã hội qua các thời kỳ; pháp luật tín ngưỡng, tôn giáo (2016)."
+        },
+        {
+          "title": "Đặc điểm",
+          "content": "Tôn giáo có niềm tin, lễ nghi, cộng đồng; tự do tín ngưỡng có giới hạn bởi pháp luật và trật tự công cộng."
+        },
+        {
+          "title": "Phân loại",
+          "content": "Tôn giáo, tín ngưỡng; theo giáo lý, tập thức, cộng đồng."
+        },
+        {
+          "title": "Luận điểm quan trọng",
+          "content": "Điều 24 Hiến pháp năm 2013 quy định mọi người có quyền tự do tín ngưỡng, tôn giáo, theo hoặc không theo một tôn giáo nào; các tôn giáo bình đẳng trước pháp luật; Nhà nước tôn trọng và bảo hộ quyền này."
+        },
+        {
+          "title": "Quan hệ khái niệm",
+          "content": "Tôn giáo gắn với văn hoá, xã hội, quyền con người, pháp luật."
+        },
+        {
+          "title": "Ý nghĩa thực tiễn",
+          "content": "Tôn trọng quyền dân, bảo đảm trật tự, văn hoá, an ninh."
+        },
+        {
+          "title": "Ví dụ, ứng dụng",
+          "content": "Điều hành tín ngưỡng, không gian tín ngưỡng, đối thoại, xử lý tranh chấp."
+        },
+        {
+          "title": "Lỗi thường gặp",
+          "content": "Coi Nhà nước ủng hộ một tôn giáo; đồng nhất tôn giáo với tín ngưỡng."
+        }
       ],
-      "key_points": ["Tôn giáo = niềm tin, lễ nghi, cộng đồng", "Tự do tín ngưỡng là quyền của công dân", "Nhà nước không tuyên thệ, không cưỡng bức"],
-      "common_mistakes": ["Nhà nước ủng hộ một tôn giáo", "Tôn giáo = tín ngưỡng"],
+      "key_points": [
+        "Tôn giáo = niềm tin, lễ nghi, cộng đồng",
+        "Tự do tín ngưỡng là quyền của công dân",
+        "Nhà nước tôn trọng, bảo hộ quyền tự do tín ngưỡng, tôn giáo"
+      ],
+      "common_mistakes": [
+        "Đồng nhất quyền tự do tín ngưỡng với việc Nhà nước thiên vị một tôn giáo",
+        "Tôn giáo = tín ngưỡng"
+      ],
       "exam_notes": "Hay hỏi khái niệm tôn giáo, tự do tín ngưỡng, quan hệ với Nhà nước."
     },
     {
       "id": "T3",
       "title": "Đại đoàn kết và vấn đề dân tộc - tôn giáo ở Việt Nam",
-      "video_ids": ["VIDEO019"],
-      "sections": [
-        { "title": "Định nghĩa", "content": "Đại đoàn kết dân tộc là sự gắn kết các đồng bào các dân tộc, tôn giáo theo lợi ích chung. Vấn đề dân tộc - tôn giáo là quan hệ giữa các dân tộc, các tôn giáo và Nhà nước." },
-        { "title": "Cơ sở lý luận", "content": "Quan điểm về đại đoàn kết, dân tộc, tôn giáo, nhân quyền, an ninh." },
-        { "title": "Bối cảnh lịch sử", "content": "Đấu tranh giải phóng, xây dựng và bảo vệ Tổ quốc, hội nhập; lợi dụng dân tộc - tôn giáo chính trị." },
-        { "title": "Đặc điểm", "content": "Nhạy cảm, đa chiều, gắn chủ quyền, an ninh, trật tự, văn hoá." },
-        { "title": "Phân loại", "content": "Theo lĩnh vực (chính trị, văn hoá, kinh tế, an ninh), theo đối tượng." },
-        { "title": "Luận điểm quan trọng", "content": "Đại đoàn kết là nhân tố quan trọng; chống lợi dụng dân tộc - tôn giáo." },
-        { "title": "Quan hệ khái niệm", "content": "Đại đoàn kết gắn với chủ quyền, an ninh, dân chủ, pháp luật." },
-        { "title": "Ý nghĩa thực tiễn", "content": "Bảo vệ Tổ quốc, ổn định xã hội, phát triển văn hoá." },
-        { "title": "Ví dụ, ứng dụng", "content": "Phối hợp các lực lượng, không gian tín ngưỡng, xử lý tranh chấp, tuyên truyền." },
-        { "title": "Lỗi thường gặp", "content": "Coi đại đoàn kết là duyệt chính trị; bỏ qua tôn trọng quyền." }
+      "video_ids": [
+        "VIDEO019"
       ],
-      "key_points": ["Đại đoàn kết là nhân tố quan trọng", "Chống lợi dụng dân tộc - tôn giáo", "Kết hợp an ninh - nhân quyền"],
-      "common_mistakes": ["Duyệt chính trị", "Bỏ qua tôn trọng quyền"],
+      "sections": [
+        {
+          "title": "Định nghĩa",
+          "content": "Đại đoàn kết dân tộc là sự gắn kết các đồng bào các dân tộc, tôn giáo theo lợi ích chung. Vấn đề dân tộc - tôn giáo là quan hệ giữa các dân tộc, các tôn giáo và Nhà nước."
+        },
+        {
+          "title": "Cơ sở lý luận",
+          "content": "Quan điểm về đại đoàn kết, dân tộc, tôn giáo, nhân quyền, an ninh."
+        },
+        {
+          "title": "Bối cảnh lịch sử",
+          "content": "Đấu tranh giải phóng, xây dựng và bảo vệ Tổ quốc, hội nhập; lợi dụng dân tộc - tôn giáo chính trị."
+        },
+        {
+          "title": "Đặc điểm",
+          "content": "Nhạy cảm, đa chiều, gắn chủ quyền, an ninh, trật tự, văn hoá."
+        },
+        {
+          "title": "Phân loại",
+          "content": "Theo lĩnh vực (chính trị, văn hoá, kinh tế, an ninh), theo đối tượng."
+        },
+        {
+          "title": "Luận điểm quan trọng",
+          "content": "Đại đoàn kết là nhân tố quan trọng; chống lợi dụng dân tộc - tôn giáo."
+        },
+        {
+          "title": "Quan hệ khái niệm",
+          "content": "Đại đoàn kết gắn với chủ quyền, an ninh, dân chủ, pháp luật."
+        },
+        {
+          "title": "Ý nghĩa thực tiễn",
+          "content": "Bảo vệ Tổ quốc, ổn định xã hội, phát triển văn hoá."
+        },
+        {
+          "title": "Ví dụ, ứng dụng",
+          "content": "Phối hợp các lực lượng, không gian tín ngưỡng, xử lý tranh chấp, tuyên truyền."
+        },
+        {
+          "title": "Lỗi thường gặp",
+          "content": "Coi đại đoàn kết là duyệt chính trị; bỏ qua tôn trọng quyền."
+        }
+      ],
+      "key_points": [
+        "Đại đoàn kết là nhân tố quan trọng",
+        "Chống lợi dụng dân tộc - tôn giáo",
+        "Kết hợp an ninh - nhân quyền"
+      ],
+      "common_mistakes": [
+        "Duyệt chính trị",
+        "Bỏ qua tôn trọng quyền"
+      ],
       "exam_notes": "Hay hỏi đại đoàn kết, quan hệ dân tộc - tôn giáo, chống lợi dụng."
     }
   ],
-  "chapter_summary": "Dân tộc là cộng đồng có quan hệ thống nhất; Việt Nam có 55 dân tộc anh em. Chính sách dân tộc hướng tới bình đẳng, đoàn kết, tương trợ. Nhà nước tôn trọng tự do tín ngưỡng, tôn giáo; không tuyên thệ với tôn giáo nào.",
+  "chapter_summary": "Dân tộc là cộng đồng có quan hệ thống nhất; Việt Nam có 54 dân tộc. Chính sách dân tộc hướng tới bình đẳng, đoàn kết, tương trợ. Nhà nước tôn trọng và bảo hộ quyền tự do tín ngưỡng, tôn giáo; các tôn giáo bình đẳng trước pháp luật.",
   "key_concept_table": [
-    { "term": "Dân tộc", "definition": "Cộng đồng người thống nhất về lịch sử, ngôn ngữ, văn hoá, kinh tế, lãnh thổ" },
-    { "term": "Tộc người", "definition": "Cộng đồng theo ngôn ngữ, văn hoá, ý thức tộc người" },
-    { "term": "Tôn giáo", "definition": "Hệ thống niềm tin, lễ nghi, truyền thống, tổ chức" },
-    { "term": "Tự do tín ngưỡng", "definition": "Quyền tự do chọn, thực hiện, không cưỡng bức, không phân biệt" }
+    {
+      "term": "Dân tộc",
+      "definition": "Cộng đồng người thống nhất về lịch sử, ngôn ngữ, văn hoá, kinh tế, lãnh thổ"
+    },
+    {
+      "term": "Tộc người",
+      "definition": "Cộng đồng theo ngôn ngữ, văn hoá, ý thức tộc người"
+    },
+    {
+      "term": "Tôn giáo",
+      "definition": "Hệ thống niềm tin, lễ nghi, truyền thống, tổ chức"
+    },
+    {
+      "term": "Tự do tín ngưỡng",
+      "definition": "Quyền tự do chọn, thực hiện, không cưỡng bức, không phân biệt"
+    }
   ],
   "timeline": [
-    { "year": "1945", "event": "Cách mạng Tháng Tám, xây dựng khối đại đoàn kết" },
-    { "year": "1975", "event": "Thống nhất đất nước" },
-    { "year": "2013", "event": "Hiến pháp, tôn trọng quyền con người" },
-    { "year": "2016", "event": "Luật Tín ngưỡng, tôn giáo" }
+    {
+      "year": "1945",
+      "event": "Cách mạng Tháng Tám, xây dựng khối đại đoàn kết"
+    },
+    {
+      "year": "1975",
+      "event": "Thống nhất đất nước"
+    },
+    {
+      "year": "2013",
+      "event": "Hiến pháp, tôn trọng quyền con người"
+    },
+    {
+      "year": "2016",
+      "event": "Luật Tín ngưỡng, tôn giáo"
+    }
   ],
   "exam_prep": {
-    "facts": ["55 dân tộc anh em", "Luật Tín ngưỡng, tôn giáo 2016"],
-    "distinctions": ["Dân tộc ≠ tộc người", "Tôn giáo ≠ tín ngưỡng"],
-    "traps": ["Chính sách dân tộc là phân biệt", "Nhà nước tuyên thệ với tôn giáo"]
+    "facts": [
+      "54 dân tộc",
+      "Luật Tín ngưỡng, tôn giáo 2016"
+    ],
+    "distinctions": [
+      "Dân tộc ≠ tộc người",
+      "Tôn giáo ≠ tín ngưỡng"
+    ],
+    "traps": [
+      "Chính sách dân tộc là phân biệt",
+      "Nhà nước không tôn trọng quyền tự do tín ngưỡng"
+    ]
   },
-  "sources": ["SRC001"]
+  "sources": [
+    "SRC001",
+    "SRC006",
+    "SRC007"
+  ]
 }
