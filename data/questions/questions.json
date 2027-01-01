@@ -9422,11 +9422,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 1): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án C. Giáo trình xác định dân chủ xã hội chủ nghĩa vừa mang bản chất giai cấp công nhân, vừa có tính nhân dân rộng rãi; đây vẫn là nền dân chủ mang tính giai cấp, không phải nền dân chủ phi giai cấp hay cho mọi giai cấp như nhau (Giáo trình 2021, tr. 113–115).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -9470,11 +9470,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 2): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Nội dung cốt lõi là mở rộng việc thực hiện quyền lực và quyền làm chủ của nhân dân, đặc biệt là quần chúng lao động; không phải sự thống trị hay quản lý thay cho quyền làm chủ (Giáo trình 2021, tr. 111–114).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -9518,11 +9518,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 3): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án C. Nhà nước xã hội chủ nghĩa là thiết chế gắn với nền dân chủ xã hội chủ nghĩa, tổ chức thực hiện quyền lực của nhân dân và quản lý đời sống xã hội (Giáo trình 2021, tr. 118–123).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -9566,11 +9566,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 4): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án D. Giáo trình mô tả nhà nước xã hội chủ nghĩa là kiểu nhà nước mới; về phương diện kinh tế, nhà nước này không còn là nhà nước theo đúng nghĩa cũ mà chỉ là “nửa nhà nước” (Giáo trình 2021, tr. 119).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -9614,11 +9614,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 5): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án B. Bản chất chính trị của nền dân chủ xã hội chủ nghĩa là sự lãnh đạo chính trị của giai cấp công nhân thông qua Đảng Cộng sản; quyền lực hướng tới lợi ích của toàn thể nhân dân (Giáo trình 2021, tr. 113–115).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -9654,11 +9654,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 6): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án B (Sai). Giáo trình mô tả thời kỳ phong kiến gắn với nhà nước chuyên chế và chế độ độc tài chuyên chế phong kiến; nền dân chủ chủ nô trước đó đã bị xóa bỏ (Giáo trình 2021, tr. 109).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -9694,11 +9694,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 7): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án B (Sai). Giáo trình nêu rõ dân chủ vô sản không phải là chế độ dân chủ cho tất cả mọi người, mà hướng tới quần chúng lao động và bị bóc lột, vì lợi ích của đa số (Giáo trình 2021, tr. 113).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -9728,7 +9728,7 @@
         },
         {
           "id": "B",
-          "text": "Là quyền lực thuộc về nhân dân và thực thi quyền làm chủ của nhân dân 37"
+          "text": "Là quyền lực thuộc về nhân dân và thực thi quyền làm chủ của nhân dân"
         },
         {
           "id": "C",
@@ -9742,11 +9742,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 8): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án B. Theo quan niệm được trình bày trong giáo trình, dân chủ trên phương diện quyền lực được hiểu là quyền lực thuộc về nhân dân; cần loại bỏ số trang OCR bị dính vào phương án B (Giáo trình 2021, tr. 107–108).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -9790,11 +9790,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 9): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Cơ sở kinh tế của nền dân chủ xã hội chủ nghĩa gắn với sở hữu xã hội đối với những tư liệu sản xuất chủ yếu và sự phát triển của lực lượng sản xuất trên nền tảng khoa học – công nghệ hiện đại (Giáo trình 2021, tr. 115–116).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -9838,11 +9838,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 10): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án C. Nhà nước xã hội chủ nghĩa mang bản chất chính trị của giai cấp công nhân, đồng thời đại biểu cho ý chí chung và lợi ích của đông đảo nhân dân lao động; phương án C là phương án phù hợp nhất trong các lựa chọn (Giáo trình 2021, tr. 119–120).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -9886,11 +9886,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 11): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án D. Giáo trình dẫn luận điểm nhà nước xã hội chủ nghĩa trong giai đoạn quá độ không còn là nhà nước theo đúng nghĩa cũ mà chỉ là “nửa nhà nước” (Giáo trình 2021, tr. 119–121).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -9934,11 +9934,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 12): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Dân chủ với tư cách một giá trị xã hội/giá trị nhân loại chung có tính bền vững; cần phân biệt phương diện giá trị này với dân chủ với tư cách hình thái nhà nước, chế độ chính trị có tính lịch sử (Giáo trình 2021, tr. 107–110).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -9982,11 +9982,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 14): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Dân chủ xã hội chủ nghĩa được phôi thai từ phong trào đấu tranh giai cấp ở Pháp và Công xã Pari năm 1871, nhưng chỉ chính thức được xác lập sau thắng lợi Cách mạng Tháng Mười Nga năm 1917, gắn với nhà nước xã hội chủ nghĩa đầu tiên (Giáo trình 2021, tr. 110–111).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -10008,7 +10008,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Dân chủ xã hội chủ nghĩa mang bản chất của giai cấp nào? 38",
+      "content": "Dân chủ xã hội chủ nghĩa mang bản chất của giai cấp nào?",
       "options": [
         {
           "id": "A",
@@ -10030,11 +10030,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 15): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Xét về bản chất chính trị, dân chủ xã hội chủ nghĩa mang bản chất giai cấp công nhân, đồng thời có tính nhân dân rộng rãi và tính dân tộc sâu sắc (Giáo trình 2021, tr. 114–115).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -10078,11 +10078,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 16): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án C. Nền dân chủ xã hội chủ nghĩa chính thức được xác lập khi Cách mạng Tháng Mười Nga thắng lợi năm 1917 và nhà nước xã hội chủ nghĩa đầu tiên ra đời (Giáo trình 2021, tr. 110–111).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -10126,11 +10126,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 17): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án C. Nhà nước xã hội chủ nghĩa vừa thực hiện chức năng xã hội (tổ chức, xây dựng), vừa thực hiện chức năng giai cấp (trấn áp lực lượng bóc lột và chống đối để bảo vệ thành quả cách mạng); nội dung xây dựng và quản lý kinh tế giữ vai trò then chốt (Giáo trình 2021, tr. 120–122).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -10174,11 +10174,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 18): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Nhà nước là thiết chế có chức năng trực tiếp nhất trong việc thể chế hóa và tổ chức thực hiện yêu cầu dân chủ; giáo trình xem nhà nước là công cụ chủ yếu để nhân dân thực hiện quyền làm chủ (Giáo trình 2021, tr. 122–123).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -10222,11 +10222,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 19): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Nhà nước xã hội chủ nghĩa ra đời là kết quả của cuộc cách mạng do giai cấp vô sản và nhân dân lao động tiến hành dưới sự lãnh đạo của Đảng Cộng sản (Giáo trình 2021, tr. 118).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -10262,11 +10262,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 20): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A (Đúng). Giáo trình khẳng định dân chủ xã hội chủ nghĩa khác về chất so với dân chủ tư sản, trước hết ở bản chất giai cấp, cơ chế chính trị và bản chất nhà nước (Giáo trình 2021, tr. 114–115).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -10310,11 +10310,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 21): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án C. Công thức trong giáo trình nêu dân chủ xã hội chủ nghĩa vừa mang bản chất giai cấp công nhân, vừa có tính nhân dân rộng rãi, tính dân tộc sâu sắc (Giáo trình 2021, tr. 115).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -10340,7 +10340,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Kế hoạch 39"
+          "text": "Kế hoạch"
         },
         {
           "id": "B",
@@ -10358,11 +10358,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 22): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án C. Nhà nước pháp quyền quản lý xã hội bằng pháp luật; Hiến pháp và pháp luật giữ vị trí tối thượng, mọi cơ quan, tổ chức và công dân có nghĩa vụ chấp hành (Giáo trình 2021, tr. 154–155).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -10406,11 +10406,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 23): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Đặc điểm cơ bản của nhà nước pháp quyền xã hội chủ nghĩa Việt Nam là tổ chức, hoạt động trên cơ sở Hiến pháp và pháp luật; nhà nước quản lý xã hội bằng pháp luật (Giáo trình 2021, tr. 154–156).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -10502,11 +10502,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 25): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án D. Giáo trình mô tả dân chủ xã hội chủ nghĩa là chế độ dân chủ của đại đa số, của những người lao động; không phải nền dân chủ phi giai cấp hay nền dân chủ chỉ dành riêng cho công nhân (Giáo trình 2021, tr. 113–115).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -10542,11 +10542,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 26): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A (Đúng). Giáo trình ghi nhận chế độ dân chủ nhân dân ở Việt Nam được xác lập sau thắng lợi Cách mạng Tháng Tám năm 1945 (Giáo trình 2021, tr. 149–150).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -10590,11 +10590,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 27): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Một trong các chức năng giai cấp của nhà nước xã hội chủ nghĩa là trấn áp lực lượng bóc lột đã bị lật đổ và phần tử chống đối nhằm bảo vệ thành quả cách mạng, an ninh chính trị (Giáo trình 2021, tr. 120–121).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -10632,17 +10632,17 @@
         },
         {
           "id": "D",
-          "text": "Công đoàn 40"
+          "text": "Công đoàn"
         }
       ],
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 28): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án B. Chức năng trấn áp là chức năng của nhà nước xã hội chủ nghĩa; giáo trình mô tả nhà nước là bộ máy do giai cấp công nhân và nhân dân lao động tổ chức ra để thực hiện chức năng này trong thời kỳ quá độ (Giáo trình 2021, tr. 120–121).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -10686,11 +10686,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 29): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án B. Cần hiểu câu hỏi theo nghĩa dân chủ với tư cách một hình thái nhà nước/chế độ chính trị: hình thức nhà nước dân chủ đầu tiên trong các phương án là dân chủ chủ nô, gắn với chế độ chiếm hữu nô lệ. Dân chủ nguyên thủy là hình thức manh nha trước khi nhà nước xuất hiện (Giáo trình 2021, tr. 108–110).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -10734,11 +10734,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 30): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án C. Dân chủ đại diện được thực hiện khi nhân dân trao quyền lực của mình cho các cơ quan dân cử/người đại diện; cần phân biệt với dân chủ trực tiếp, trong đó nhân dân trực tiếp tham gia quyết định (Giáo trình 2021, tr. 110, 122–123).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -10782,11 +10782,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 32): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án D. Thuật ngữ dân chủ bắt nguồn từ demos (nhân dân) và kratos (cai trị/quyền lực), do đó được hiểu là quyền lực thuộc về nhân dân (Giáo trình 2021, tr. 107).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -10830,11 +10830,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 33): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án B. Dân chủ không đồng nghĩa với tự do tuyệt đối, không giới hạn; giáo trình nhấn mạnh dân chủ phải được thể chế hóa bằng pháp luật và gắn với kỷ luật, kỷ cương (Giáo trình 2021, tr. 108).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -10878,11 +10878,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 34): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Giáo trình trình bày dân chủ vừa là một giá trị xã hội phản ánh những quyền cơ bản của con người, vừa là hình thức tổ chức nhà nước của giai cấp cầm quyền (Giáo trình 2021, tr. 108).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -10912,7 +10912,7 @@
         },
         {
           "id": "B",
-          "text": "Bình đẳng, 41"
+          "text": "Bình đẳng,"
         },
         {
           "id": "C",
@@ -10926,11 +10926,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 35): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Nội dung “quyền lực thuộc về nhân dân, nhân dân tự tổ chức và thực hiện...” mô tả dân chủ trên phương diện quyền lực (Giáo trình 2021, tr. 107–108).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -10952,7 +10952,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Nền dân chủ xuất hiện khi…",
+      "content": "Với tư cách một hình thái nhà nước, một chế độ chính trị, nền dân chủ xuất hiện khi…",
       "options": [
         {
           "id": "A",
@@ -10974,11 +10974,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 36): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án C sau khi giới hạn rõ phạm vi câu hỏi: dân chủ với tư cách một hình thái nhà nước/chế độ chính trị gắn với sự xuất hiện của nhà nước. Không được đánh đồng với hình thức dân chủ nguyên thủy manh nha trong cộng đồng thị tộc, bộ lạc trước khi có nhà nước (Giáo trình 2021, tr. 108–110).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -11022,11 +11022,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 37): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án B. Mức độ và phạm vi tham gia thực chất của nhân dân vào quản lý nhà nước, xã hội là một căn cứ phản ánh trình độ phát triển của nền dân chủ (Giáo trình 2021, tr. 110, 114).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -11070,11 +11070,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 38): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án C. Dân chủ với tư cách hình thái nhà nước/chế độ chính trị có quá trình ra đời, tồn tại và phát triển trong lịch sử; cần phân biệt với dân chủ như một giá trị xã hội có tính nhân loại chung (Giáo trình 2021, tr. 107–110).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -11118,11 +11118,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 39): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Xét trên phương diện quyền lực, dân chủ là quyền lực thuộc về nhân dân (Giáo trình 2021, tr. 107–108).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -11166,11 +11166,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 40): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án B. Xét trên phương diện chế độ xã hội và lĩnh vực chính trị, dân chủ là một hình thức hay hình thái nhà nước (Giáo trình 2021, tr. 108).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -11214,11 +11214,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 41): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án D. Xét trên phương diện tư tưởng, dân chủ là quan niệm về dân chủ và tinh thần dân chủ (Giáo trình 2021, tr. 107–108).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -11240,7 +11240,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Trên phương diện tổ chức và quản lí xã hội, dân chủ là… 42",
+      "content": "Trên phương diện tổ chức và quản lí xã hội, dân chủ là…",
       "options": [
         {
           "id": "A",
@@ -11262,11 +11262,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 42): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án C. Xét trên phương diện tổ chức và quản lý xã hội, dân chủ là một nguyên tắc tổ chức và hoạt động (Giáo trình 2021, tr. 107–108).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -11310,11 +11310,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 43): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Giáo trình dẫn lời Hồ Chí Minh: “Chế độ ta là chế độ dân chủ, tức là nhân dân là người chủ, mà Chính phủ là người đầy tớ trung thành của nhân dân” (Giáo trình 2021, tr. 107).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -11358,11 +11358,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 44): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án B. Giáo trình trích chủ trương của Đảng phải quán triệt tư tưởng “lấy dân làm gốc”, xây dựng và phát huy quyền làm chủ của nhân dân lao động (Giáo trình 2021, tr. 108).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -11392,7 +11392,7 @@
         },
         {
           "id": "B",
-          "text": "dân chủ nguyên thuỷ."
+          "text": "dân chủ nguyên thủy (còn gọi là dân chủ quân sự)."
         },
         {
           "id": "C",
@@ -11404,13 +11404,13 @@
         }
       ],
       "correct_answer": [
-        "C"
+        "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 45): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án B sau khi sửa phương án. Ph. Ăngghen gọi hình thức dân chủ manh nha trong cộng đồng thị tộc, bộ lạc là “dân chủ nguyên thủy”, còn gọi là “dân chủ quân sự”; phương án C “dân chủ sơ khai” không phải thuật ngữ được giáo trình sử dụng (Giáo trình 2021, tr. 108–109).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -11454,11 +11454,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 46): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án B. Với tư cách hình thái nhà nước/chế độ chính trị, giáo trình nêu ba nền dân chủ: dân chủ chủ nô, dân chủ tư sản và dân chủ xã hội chủ nghĩa (Giáo trình 2021, tr. 110).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -11502,11 +11502,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 47): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án B. Trong phần lịch sử phát triển dân chủ, giáo trình mô tả chế độ phong kiến là chế độ độc tài chuyên chế; dân chủ chủ nô đã bị xóa bỏ, chưa có một nền dân chủ phong kiến với tư cách chế độ chính trị (Giáo trình 2021, tr. 109).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -11528,7 +11528,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Nền dân chủ nào dưới đây là nền dân chủ rộng rãi nhất trong lịch sử? 43",
+      "content": "Nền dân chủ nào dưới đây là nền dân chủ rộng rãi nhất trong lịch sử?",
       "options": [
         {
           "id": "A",
@@ -11550,11 +11550,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 48): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án D. Giáo trình trình bày dân chủ xã hội chủ nghĩa là bước phát triển mới về chất, thực hiện quyền lực của đại đa số nhân dân; đây là nền dân chủ rộng rãi nhất trong các phương án được nêu (Giáo trình 2021, tr. 110–114).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -11598,11 +11598,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 49): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Bản chất chính trị của dân chủ xã hội chủ nghĩa là sự lãnh đạo chính trị của giai cấp công nhân thông qua Đảng Cộng sản, đồng thời hướng tới quyền lực và lợi ích của toàn thể nhân dân (Giáo trình 2021, tr. 113–115).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -11640,17 +11640,17 @@
         },
         {
           "id": "D",
-          "text": "Đảng của trí thức lãnh đạo. 44 ĐÁP ÁN"
+          "text": "Đảng của trí thức lãnh đạo."
         }
       ],
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH04, câu 50): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Giáo trình xác định nền dân chủ xã hội chủ nghĩa được đặt dưới sự lãnh đạo của Đảng Cộng sản, là đảng của giai cấp công nhân; cần loại bỏ phần OCR “44 ĐÁP ÁN” bị dính vào phương án D (Giáo trình 2021, tr. 111–117).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
