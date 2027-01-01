@@ -4907,7 +4907,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Trong chủ nghĩa tư bản, giai cấp công nhân có mấy đặc trưng cơ bản?",
+      "content": "Theo giáo trình, giai cấp công nhân được xác định trên mấy phương diện cơ bản?",
       "options": [
         {
           "id": "A",
@@ -17349,7 +17349,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Sự thống nhất những lợi ích về kinh tế, chính trị, văn hoá, xã hội... là nguyên nhân dẫn tới xu hướng hình thành....",
+      "content": "Sự thống nhất những lợi ích về kinh tế, chính trị, văn hóa và xã hội là nguyên nhân dẫn tới xu hướng hình thành cộng đồng nào?",
       "options": [
         {
           "id": "A",
@@ -17446,7 +17446,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "REMEMBER",
-      "content": "Điền từ ngữ thích hợp vào chỗ trống: Bàn về hai xu hướng khách quan của sự phát triển dân tộc, V.I. Lênin đã viết: “Trong quá trình phát triển của .... có hai xu hướng......trong vấn đề..... Cả hai xu hướng đó là quy luật của chủ nghĩatư bản”. .......",
+      "content": "Điền các cụm từ còn thiếu trong luận điểm của V.I. Lênin về hai xu hướng khách quan của sự phát triển dân tộc: “Trong quá trình phát triển của ______ có hai xu hướng ______ trong vấn đề ______. Cả hai xu hướng đó là quy luật ______ của chủ nghĩa tư bản.”",
       "options": [
         {
           "id": "A",
@@ -17468,7 +17468,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6, tr. 202–203. Câu điền khuyết phản ánh hai xu hướng khách quan trong quá trình phát triển của chủ nghĩa tư bản về vấn đề dân tộc.",
+      "explanation": "Giáo trình trình bày hai xu hướng khách quan trong sự phát triển dân tộc dưới chủ nghĩa tư bản là xu hướng tách ra thành dân tộc độc lập và xu hướng liên hiệp dân tộc; câu trích dẫn điền lần lượt “chủ nghĩa tư bản, lịch sử, dân tộc, phổ biến” (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
