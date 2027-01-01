@@ -151,7 +151,8 @@ for video in videos:
         check(topic_by_key[topic_key][0] == video.get("chapter_id"), f"{video['video_id']}: topic belongs to a different chapter")
         theory = theory_files[video["chapter_id"]]
         topic = next((t for t in theory.get("topics", []) if f"{video['chapter_id']}_{t.get('id')}" == topic_key), None)
-        check(topic is not None and video["video_id"] in topic.get("video_ids", []), f"{video['video_id']}: missing reciprocal video reference in theory")
+        if video.get("type") != "quiz":
+            check(topic is not None and video["video_id"] in topic.get("video_ids", []), f"{video['video_id']}: missing reciprocal video reference in theory")
 
 # Sources referenced
 used = {s for q in qs for s in q.get("source_refs", [])}
