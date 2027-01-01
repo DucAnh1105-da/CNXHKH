@@ -1,0 +1,572 @@
+{
+ "schema_version": "1.0",
+ "source": "SRC004",
+ "file": "nganhang_450.pdf",
+ "note": "Câu hỏi bị lỗi khi trích xuất (điền trống phương án/nội dung); chưa tích hợp vào ngân hàng hoạt động, cần chỉnh sửa thủ công từ PDF.",
+ "questions": [
+  {
+   "id": "CNXHKH_EXT_CH01_009",
+   "chapter_id": "CH01",
+   "content": "Những nhà chủ nghĩa xã hội không tưởng nào đã KHÔNG luận chứng được một cách khoa học về bản chất và quy luật phát triển của chủ nghĩa tư bản?",
+   "options": [
+    {
+     "id": "A",
+     "text": ""
+    },
+    {
+     "id": "B",
+     "text": "Xmit và Đ. Ricácđô"
+    },
+    {
+     "id": "C",
+     "text": "H.Xanh Ximông, S. Phuriê và R. Ôoen"
+    },
+    {
+     "id": "D",
+     "text": "C. Mác và Ph. Ăngghen D. V.I. Lênin"
+    }
+   ],
+   "correct_answer": [
+    "B"
+   ],
+   "source_meta": {
+    "file": "nganhang_450.pdf",
+    "chapter": "CH01",
+    "question_no": 9,
+    "answer_key": true
+   },
+   "reasons": [
+    "empty option 0"
+   ]
+  },
+  {
+   "id": "CNXHKH_EXT_CH01_044",
+   "chapter_id": "CH01",
+   "content": "Chọn phương án đúng nhất: Giai đoạn hình thành và phát triển chủ nghĩa Mác do ai thực hiện?",
+   "options": [
+    {
+     "id": "A",
+     "text": ""
+    },
+    {
+     "id": "B",
+     "text": "Mác"
+    },
+    {
+     "id": "C",
+     "text": ""
+    },
+    {
+     "id": "D",
+     "text": "Mác và Ph. Ăngghen C. V.I. Lênin D. C. Mác, Ph. Ăngghen và V.I. Lênin"
+    }
+   ],
+   "correct_answer": [
+    "B"
+   ],
+   "source_meta": {
+    "file": "nganhang_450.pdf",
+    "chapter": "CH01",
+    "question_no": 44,
+    "answer_key": true
+   },
+   "reasons": [
+    "empty option 0",
+    "empty option 2"
+   ]
+  },
+  {
+   "id": "CNXHKH_EXT_CH01_045",
+   "chapter_id": "CH01",
+   "content": "Chọn phương án đúng nhất: Giai đoạn bảo vệ và phát triển chủ nghĩa Mác thành chủ nghĩa Mác - Lênin do ai thực hiện?",
+   "options": [
+    {
+     "id": "A",
+     "text": ""
+    },
+    {
+     "id": "B",
+     "text": "Mác"
+    },
+    {
+     "id": "C",
+     "text": ""
+    },
+    {
+     "id": "D",
+     "text": "Mác và Ph. Ăngghen C. V.I. Lênin D. C. Mác, Ph. Ăngghen và V.I. Lênin"
+    }
+   ],
+   "correct_answer": [
+    "C"
+   ],
+   "source_meta": {
+    "file": "nganhang_450.pdf",
+    "chapter": "CH01",
+    "question_no": 45,
+    "answer_key": true
+   },
+   "reasons": [
+    "empty option 0",
+    "empty option 2"
+   ]
+  },
+  {
+   "id": "CNXHKH_EXT_CH02_009",
+   "chapter_id": "CH02",
+   "content": "“Các giai cấp khác đều suy tàn và tiêu vong cùng với sự phát triển của đại công nghiệp, còn giai cấp vô sản là sản phẩm của bản thân nền đại công nghiệp” là luận điểm của […].",
+   "options": [
+    {
+     "id": "A",
+     "text": ""
+    },
+    {
+     "id": "B",
+     "text": "Mác và Ph.Ăngghen"
+    },
+    {
+     "id": "C",
+     "text": ""
+    },
+    {
+     "id": "D",
+     "text": "Mác C. Ph. Ăngghen D. V.I. Lênin"
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "source_meta": {
+    "file": "nganhang_450.pdf",
+    "chapter": "CH02",
+    "question_no": 9,
+    "answer_key": true
+   },
+   "reasons": [
+    "empty option 0",
+    "empty option 2"
+   ]
+  },
+  {
+   "id": "CNXHKH_EXT_CH02_013",
+   "chapter_id": "CH02",
+   "content": "",
+   "options": [
+    {
+     "id": "A",
+     "text": "Mác đã khẳng định: “... trong công xưởng thì người công nhân phải phục vụ máy móc” là muốn đề cập đến giai cấp nào?"
+    },
+    {
+     "id": "B",
+     "text": "Giai cấp công nhân hiện đại"
+    },
+    {
+     "id": "C",
+     "text": "Giai cấp nông dân"
+    },
+    {
+     "id": "D",
+     "text": "Giai cấp tư sản D. Tầng lớp trí thức"
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "source_meta": {
+    "file": "nganhang_450.pdf",
+    "chapter": "CH02",
+    "question_no": 13,
+    "answer_key": true
+   },
+   "reasons": [
+    "empty content"
+   ]
+  },
+  {
+   "id": "CNXHKH_EXT_CH02_027",
+   "chapter_id": "CH02",
+   "content": "Ai đã khẳng định: “Lực lượng sản xuất hàng đầu của toàn nhân loại là công nhân, là người lao động”?",
+   "options": [
+    {
+     "id": "A",
+     "text": ""
+    },
+    {
+     "id": "B",
+     "text": "Mác"
+    },
+    {
+     "id": "C",
+     "text": "Ph. Ănghen"
+    },
+    {
+     "id": "D",
+     "text": "Hồ Chí Minh D. V. I. Lênin"
+    }
+   ],
+   "correct_answer": [
+    "D"
+   ],
+   "source_meta": {
+    "file": "nganhang_450.pdf",
+    "chapter": "CH02",
+    "question_no": 27,
+    "answer_key": true
+   },
+   "reasons": [
+    "empty option 0"
+   ]
+  },
+  {
+   "id": "CNXHKH_EXT_CH03_029",
+   "chapter_id": "CH03",
+   "content": "",
+   "options": [
+    {
+     "id": "A",
+     "text": "Mác đã dựa vào nhân tố nào trong sự vận động của chủ nghĩa tư bản để kết luận rằng xã hội tư bản sẽ chuyển sang xã hội xã hội chủ nghĩa?"
+    },
+    {
+     "id": "B",
+     "text": ""
+    },
+    {
+     "id": "C",
+     "text": "Mác đã phân tích những áp bức về tinh thần trong xã hội tư bản"
+    },
+    {
+     "id": "D",
+     "text": "C. Mác đã phân tích sự phân hóa giàu nghèo trong xã hội tư bản C. C. Mác đã phân tích những tiến bộ trong chủ nghĩa tư bản D. C. Mác đã phân tích những quy luật kinh tế trong chủ nghĩa tư bản"
+    }
+   ],
+   "correct_answer": [
+    "C"
+   ],
+   "source_meta": {
+    "file": "nganhang_450.pdf",
+    "chapter": "CH03",
+    "question_no": 29,
+    "answer_key": true
+   },
+   "reasons": [
+    "empty content",
+    "empty option 1"
+   ]
+  },
+  {
+   "id": "CNXHKH_EXT_CH03_032",
+   "chapter_id": "CH03",
+   "content": "Tác phẩm Phê phán cương lĩnh Gôta là của….",
+   "options": [
+    {
+     "id": "A",
+     "text": ""
+    },
+    {
+     "id": "B",
+     "text": "Mác"
+    },
+    {
+     "id": "C",
+     "text": "Ph. Ăngghen"
+    },
+    {
+     "id": "D",
+     "text": "C. Mác và Ph. Ăngghen D. V.I. Lênin"
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "source_meta": {
+    "file": "nganhang_450.pdf",
+    "chapter": "CH03",
+    "question_no": 32,
+    "answer_key": true
+   },
+   "reasons": [
+    "empty option 0"
+   ]
+  },
+  {
+   "id": "CNXHKH_EXT_CH03_042",
+   "chapter_id": "CH03",
+   "content": "Khi phân tích về thời kì quá độ lên chủ nghĩa xã hội, người đầu tiên đặt vấn đề phải học tập các kinh nghiệm tổ chức, quản lí kinh tế của chủ nghĩa tư bản để cải tạo nền kinh tế tiểu nông lạc hậu là …",
+   "options": [
+    {
+     "id": "A",
+     "text": ""
+    },
+    {
+     "id": "B",
+     "text": "Mác."
+    },
+    {
+     "id": "C",
+     "text": "Ph. Ăngghen."
+    },
+    {
+     "id": "D",
+     "text": "V.I. Lênin. D. Hồ Chí Minh."
+    }
+   ],
+   "correct_answer": [
+    "C"
+   ],
+   "source_meta": {
+    "file": "nganhang_450.pdf",
+    "chapter": "CH03",
+    "question_no": 42,
+    "answer_key": true
+   },
+   "reasons": [
+    "empty option 0"
+   ]
+  },
+  {
+   "id": "CNXHKH_EXT_CH03_043",
+   "chapter_id": "CH03",
+   "content": "Ai là người đưa ra quan điểm: “Trong một nước tiểu nông, trước hết các đồng chí phải bắc những chiếc cầu nhỏ vững chắc, đi xuyên qua chủ nghĩa tư bản nhà nước, tiến lên chủ nghĩa xã hội”?",
+   "options": [
+    {
+     "id": "A",
+     "text": ""
+    },
+    {
+     "id": "B",
+     "text": "Mác."
+    },
+    {
+     "id": "C",
+     "text": "Ph. Ăngghen."
+    },
+    {
+     "id": "D",
+     "text": "V.I. Lênin. D. Hồ Chí Minh."
+    }
+   ],
+   "correct_answer": [
+    "C"
+   ],
+   "source_meta": {
+    "file": "nganhang_450.pdf",
+    "chapter": "CH03",
+    "question_no": 43,
+    "answer_key": true
+   },
+   "reasons": [
+    "empty option 0"
+   ]
+  },
+  {
+   "id": "CNXHKH_EXT_CH03_044",
+   "chapter_id": "CH03",
+   "content": "Ai cho rằng: “Dùng cả hai tay mà lấy những cái tốt của nước ngoài: Chính quyền Xô viết + trật tự ở đường sắt Phổ + kĩ thuật và cách tổ chức các tơ-rớt ở Mỹ + ngành giáo dục quốc dân Mỹ etc. etc.++ = (tổng số) = chủ nghĩa xã hội”?",
+   "options": [
+    {
+     "id": "A",
+     "text": ""
+    },
+    {
+     "id": "B",
+     "text": "Mác."
+    },
+    {
+     "id": "C",
+     "text": "Ph. Ăngghen. 34"
+    },
+    {
+     "id": "D",
+     "text": "V.L Lênin. D. Hồ Chí Minh."
+    }
+   ],
+   "correct_answer": [
+    "C"
+   ],
+   "source_meta": {
+    "file": "nganhang_450.pdf",
+    "chapter": "CH03",
+    "question_no": 44,
+    "answer_key": true
+   },
+   "reasons": [
+    "empty option 0"
+   ]
+  },
+  {
+   "id": "CNXHKH_EXT_CH03_047",
+   "chapter_id": "CH03",
+   "content": "“Người ta chỉ có thể trở thành người cộng sản khi biết làm giàu trí óc của mình bằng sự hiểu biết tất cả những kho tàng tri thức mà nhân loại đã tạo ra” là câu nói của…",
+   "options": [
+    {
+     "id": "A",
+     "text": ""
+    },
+    {
+     "id": "B",
+     "text": "Mác."
+    },
+    {
+     "id": "C",
+     "text": "Ph. Ăngghen."
+    },
+    {
+     "id": "D",
+     "text": "V.I. Lênin. D. Hồ Chí Minh."
+    }
+   ],
+   "correct_answer": [
+    "C"
+   ],
+   "source_meta": {
+    "file": "nganhang_450.pdf",
+    "chapter": "CH03",
+    "question_no": 47,
+    "answer_key": true
+   },
+   "reasons": [
+    "empty option 0"
+   ]
+  },
+  {
+   "id": "CNXHKH_EXT_CH03_048",
+   "chapter_id": "CH03",
+   "content": "Người đầu tiên đưa chủ nghĩa xã hội từ lí thuyết thành thực tiễn sinh động là…",
+   "options": [
+    {
+     "id": "A",
+     "text": ""
+    },
+    {
+     "id": "B",
+     "text": "Mác."
+    },
+    {
+     "id": "C",
+     "text": "V.I. Lênin."
+    },
+    {
+     "id": "D",
+     "text": "I.V. Stalin. D. Hồ Chí Minh."
+    }
+   ],
+   "correct_answer": [
+    "B"
+   ],
+   "source_meta": {
+    "file": "nganhang_450.pdf",
+    "chapter": "CH03",
+    "question_no": 48,
+    "answer_key": true
+   },
+   "reasons": [
+    "empty option 0"
+   ]
+  },
+  {
+   "id": "CNXHKH_EXT_CH04_031",
+   "chapter_id": "CH04",
+   "content": "“Dân chủ là dân là chủ và dân làm chủ” là quan điểm của…",
+   "options": [
+    {
+     "id": "A",
+     "text": ""
+    },
+    {
+     "id": "B",
+     "text": "Mác."
+    },
+    {
+     "id": "C",
+     "text": "Ph. Ăngghen."
+    },
+    {
+     "id": "D",
+     "text": "V.I. Lênin. D. Hồ Chí Minh"
+    }
+   ],
+   "correct_answer": [
+    "D"
+   ],
+   "source_meta": {
+    "file": "nganhang_450.pdf",
+    "chapter": "CH04",
+    "question_no": 31,
+    "answer_key": true
+   },
+   "reasons": [
+    "empty option 0"
+   ]
+  },
+  {
+   "id": "CNXHKH_EXT_CH05_046",
+   "chapter_id": "CH05",
+   "content": "“Trong thời đại chuyên chính vô sản, các giai cấp vẫn tồn tại, nhưng bộ mặt của mỗi một giai cấp đều có thay đổi, quan hệ qua lại giữa các giai cấp cũng biến đổi. Cuộc đấu tranh giai cấp chưa chấm dứt dưới thời chuyên chính vô sản, nó chỉ diễn biến ra dưới những hình thức khác mà thôi” là câu nói của…",
+   "options": [
+    {
+     "id": "A",
+     "text": ""
+    },
+    {
+     "id": "B",
+     "text": "Mác."
+    },
+    {
+     "id": "C",
+     "text": "Ph. Ăngghen."
+    },
+    {
+     "id": "D",
+     "text": "V.I. Lênin. D. Hồ Chí Minh."
+    }
+   ],
+   "correct_answer": [
+    "C"
+   ],
+   "source_meta": {
+    "file": "nganhang_450.pdf",
+    "chapter": "CH05",
+    "question_no": 46,
+    "answer_key": true
+   },
+   "reasons": [
+    "empty option 0"
+   ]
+  },
+  {
+   "id": "CNXHKH_EXT_CH05_048",
+   "chapter_id": "CH05",
+   "content": "“Nếu không liên minh với nông dân thì không thể có được chính quyền của giai cấp vô sản, không thể nghĩ được đến việc duy trì chính quyền đó...” là câu nói của ai?",
+   "options": [
+    {
+     "id": "A",
+     "text": ""
+    },
+    {
+     "id": "B",
+     "text": "Mác."
+    },
+    {
+     "id": "C",
+     "text": "Ph. Ăngghen."
+    },
+    {
+     "id": "D",
+     "text": "V.I.Lênin. D. Hồ Chí Minh."
+    }
+   ],
+   "correct_answer": [
+    "C"
+   ],
+   "source_meta": {
+    "file": "nganhang_450.pdf",
+    "chapter": "CH05",
+    "question_no": 48,
+    "answer_key": true
+   },
+   "reasons": [
+    "empty option 0"
+   ]
+  }
+ ]
+}

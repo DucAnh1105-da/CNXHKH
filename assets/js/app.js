@@ -390,7 +390,7 @@ function viewExam(params) {
   return `<div class="card" style="max-width:720px"><h4>Thi thử</h4>
     <p class="small muted">Cấu hình bài thi: câu hỏi ngẫu nhiên, đồng hồ, đánh dấu để xem lại, tự động nộp khi hết giờ. Đáp án chỉ hiện sau khi nộp.</p>
     <div class="grid" style="gap:10px;margin-top:12px">
-      <label class="field">Số câu<input id="e-size" class="input" type="number" min="5" max="74" value="${state.settings.examSize || 20}" /></label>
+      <label class="field">Số câu<input id="e-size" class="input" type="number" min="5" max="${data.questions.length}" value="${state.settings.examSize || 20}" /></label>
       <label class="field">Thời gian (phút)<input id="e-timer" class="input" type="number" min="1" value="${state.settings.timerMin || 20}" /></label>
       <label class="field">Chương (không chọn = tất cả)<select id="e-chapter"><option value="">Tất cả</option>${data.curriculum.chapters.map((c) => `<option value="${c.id}">${esc(c.title)}</option>`).join("")}</select></label>
     </div>
@@ -512,7 +512,7 @@ function viewSettings() {
         <label class="small"><input type="checkbox" id="set-immediate" ${state.settings.immediateFeedback ? "checked" : ""} /> Phản hồi ngay (luyện tập)</label>
         <label class="small"><input type="checkbox" id="set-shuffle" ${state.settings.shuffleOptions ? "checked" : ""} /> Mặc định trộn phương án</label>
         <label class="field">Thời gian thi (phút)<input id="set-timer" class="input" type="number" min="1" value="${state.settings.timerMin || 20}" /></label>
-        <label class="field">Số câu thi mặc định<input id="set-size" class="input" type="number" min="5" max="74" value="${state.settings.examSize || 20}" /></label>
+        <label class="field">Số câu thi mặc định<input id="set-size" class="input" type="number" min="5" max="${data.questions.length}" value="${state.settings.examSize || 20}" /></label>
       </div>
       <div class="row" style="margin-top:12px">
         <button class="btn primary small" data-action="save-settings">Lưu cài đặt</button>
@@ -523,7 +523,7 @@ function viewSettings() {
     </div>
     <div class="card"><h4>Về ứng dụng</h4>
       <p class="small">CNXHKH — nền tảng học Chủ nghĩa xã hội khoa học. Dữ liệu lý thuyết và câu hỏi nằm trong <code>data/</code>; tiến độ lưu trong localStorage của trình duyệt.</p>
-      <p class="small">Nguồn: Giáo trình CNXH khoa học (Bộ GD&ĐT, 2019), playlist YouTube được cung cấp, ngân hàng câu hỏi 74 câu.</p>
+      <p class="small">Nguồn: Giáo trình CNXH khoa học (Bộ GD&ĐT, 2019), playlist YouTube được cung cấp, ngân hàng câu hỏi CNXHKH (${data.questions.length} câu).</p>
       <p class="small muted">Không dùng Google Sheets làm nguồn công khai; có thể đồng bộ sau này bằng Apps Script tách riêng.</p>
     </div>
   </div>`;

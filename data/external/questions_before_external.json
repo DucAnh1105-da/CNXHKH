@@ -1,0 +1,3010 @@
+{
+ "schema_version": "1.0",
+ "subject": {
+  "subject_id": "CNXHKH",
+  "name": "Chủ nghĩa xã hội khoa học"
+ },
+ "questions": [
+  {
+   "id": "CNXHKH_CH01_0001",
+   "chapter_id": "CH01",
+   "topic": "Khái niệm Chủ nghĩa xã hội khoa học",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "EASY",
+   "cognitive_level": "REMEMBER",
+   "content": "Chủ nghĩa xã hội khoa học là gì?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Là hệ thống lý luận khoa học về nền xã hội chủ nghĩa, về sự ra đời, mục đích, nhiệm vụ, đường lối và phương pháp xây dựng xã hội chủ nghĩa."
+    },
+    {
+     "id": "B",
+     "text": "Là một học thuyết chủ quan về sự vật, hiện tượng trong tự nhiên."
+    },
+    {
+     "id": "C",
+     "text": "Là quan điểm duy tâm về sự tồn tại của thần linh và thế giới tâm linh."
+    },
+    {
+     "id": "D",
+     "text": "Là tập hợp những quan điểm chính trị của một đảng cụ thể nhằm giành chính quyền."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Chủ nghĩa xã hội khoa học là hệ thống lý luận khoa học (dựa trên phép thử thực tiễn) về nền xã hội chủ nghĩa: sự ra đời, mục đích, nhiệm vụ, đường lối, phương pháp và thực tiễn xây dựng xã hội chủ nghĩa. Nó không là triết học duy tâm hay tư tưởng của một đảng cụ thể.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "khái niệm",
+    "nhập môn",
+    "cơ bản"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH01_0002",
+   "chapter_id": "CH01",
+   "topic": "Đối tượng, chức năng của CNXH khoa học",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "REMEMBER",
+   "content": "Đối tượng nghiên cứu của chủ nghĩa xã hội khoa học là gì?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Những quy luật và tính quy luật chính trị - xã hội của quá trình phát sinh, hình thành và phát triển hình thái kinh tế - xã hội cộng sản chủ nghĩa."
+    },
+    {
+     "id": "B",
+     "text": "Những quy luật hình thành, phát triển và hoàn thiện của mọi hình thái kinh tế - xã hội nói chung."
+    },
+    {
+     "id": "C",
+     "text": "Chỉ những quy luật của nền kinh tế thị trường và của nhà nước tư bản."
+    },
+    {
+     "id": "D",
+     "text": "Chỉ những quan điểm chính trị của giai cấp công nhân ở một thời gian nhất định."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Đối tượng nghiên cứu là những quy luật và tính quy luật chính trị - xã hội của quá trình phát sinh, hình thành và phát triển hình thái kinh tế - xã hội cộng sản chủ nghĩa (nền xã hội chủ nghĩa). Đây là đối tượng hẹp hơn của luận cứ về mọi hình thái kinh tế - xã hội.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "đối tượng nghiên cứu",
+    "nhập môn"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH01_0003",
+   "chapter_id": "CH01",
+   "topic": "Chức năng, nhiệm vụ của CNXH khoa học",
+   "type": "MULTIPLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Chức năng và nhiệm vụ chủ yếu của chủ nghĩa xã hội khoa học gồm những gì?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Trang bị tri thức khoa học về quá trình tất yếu lịch sử dẫn đến hình thành, phát triển xã hội chủ nghĩa, góp phần giải phóng xã hội và giải phóng con người."
+    },
+    {
+     "id": "B",
+     "text": "Giáo dục, trang bị lập trường tư tưởng - chính trị cho giai cấp công nhân, Đảng Cộng sản và nhân dân lao động."
+    },
+    {
+     "id": "C",
+     "text": "Định hướng chính trị - xã hội cho các hoạt động của giai cấp công nhân, Đảng, nhà nước và nhân dân lao động trên mọi lĩnh vực."
+    },
+    {
+     "id": "D",
+     "text": "Chỉ nghiên cứu lý thuyết, không có chức năng giáo dục và định hướng hoạt động thực tiễn."
+    }
+   ],
+   "correct_answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "explanation": "Chủ nghĩa xã hội khoa học vừa có chức năng khoa học (trang bị tri thức, luận giải quy luật), vừa có chức năng giáo dục - tư tưởng và định hướng hoạt động. Phương án D phủ định chức năng thực tiễn nên sai.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "chức năng",
+    "nhiệm vụ",
+    "đa lựa chọn"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH01_0004",
+   "chapter_id": "CH01",
+   "topic": "Tư tưởng xã hội chủ nghĩa",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "EASY",
+   "cognitive_level": "REMEMBER",
+   "content": "Tư tưởng xã hội chủ nghĩa là gì?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Là một hệ thống những quan niệm phản ánh nhu cầu, ước mơ, nguyện vọng của các giai cấp lao động về một xã hội không có áp bức, bóc lột, mọi người bình đẳng và có cuộc sống ấm no, hạnh phúc."
+    },
+    {
+     "id": "B",
+     "text": "Là những thành tựu vật chất mà con người đạt được trong quá trình đấu tranh giải phóng giai cấp."
+    },
+    {
+     "id": "C",
+     "text": "Là chế độ xã hội hoàn toàn không có áp bức, bóc lột và mọi người đều tự do, bình đẳng."
+    },
+    {
+     "id": "D",
+     "text": "Là hệ thống luật pháp quy định quyền và nghĩa vụ của công dân trong nhà nước xã hội chủ nghĩa."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Tư tưởng xã hội chủ nghĩa là hệ thống quan niệm (ước mơ, nguyện vọng) của các giai cấp lao động về một xã hội không áp bức, bóc lột. Đây là khái niệm rộng hơn và đi trước hệ thống lý luận khoa học về xã hội chủ nghĩa.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "tư tưởng",
+    "khái niệm"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH01_0005",
+   "chapter_id": "CH01",
+   "topic": "Tư tưởng xã hội chủ nghĩa",
+   "type": "MULTIPLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Những biểu hiện cơ bản của tư tưởng xã hội chủ nghĩa gồm:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Ước mơ, nguyện vọng về một chế độ xã hội mà ai cũng có việc làm, ai cũng được lao động và được đền đáp xứng đáng."
+    },
+    {
+     "id": "B",
+     "text": "Quan niệm về một xã hội mà tư liệu sản xuất thuộc về tất cả thành viên xã hội."
+    },
+    {
+     "id": "C",
+     "text": "Những tư tưởng về một xã hội bình đẳng, ấm no, tự do, hạnh phúc, không áp bức và bóc lột."
+    },
+    {
+     "id": "D",
+     "text": "Chỉ là những mong muốn cá nhân của một số người, không phản ánh nguyện vọng của giai cấp lao động."
+    }
+   ],
+   "correct_answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "explanation": "Tư tưởng xã hội chủ nghĩa biểu hiện ở cả mong muốn công bằng xã hội, quan điểm về sở hữu tư liệu sản xuất và hình ảnh một xã hội bình đẳng, ấm no. Phương án D bác bỏ tính đại diện giai cấp của tư tưởng, nên sai.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "tư tưởng",
+    "đa lựa chọn"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH01_0006",
+   "chapter_id": "CH01",
+   "topic": "Nguồn cội và sự ra đời",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Ba nguồn cội chủ yếu của chủ nghĩa xã hội khoa học gồm:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Quan điểm duy vật biện chứng và duy vật lịch sử; lý luận triết học về giá trị - kinh tế chính trị; tư tưởng chính trị - xã hội của C. Mác và Ph. Ăngghen."
+    },
+    {
+     "id": "B",
+     "text": "Triết học duy tâm, thần bí học và thánh thần học thời cổ đại."
+    },
+    {
+     "id": "C",
+     "text": "Kinh tế học chu kỳ, kỹ thuật số và quản trị doanh nghiệp."
+    },
+    {
+     "id": "D",
+     "text": "Các đạo diễn triết học thời Phục hưng và các trường phái tâm lý học hiện đại."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "CNXH khoa học ra đời trên cơ sở ba nguồn: (1) quan điểm duy vật biện chứng và duy vật lịch sử; (2) lý luận kinh tế - triết học về giá trị, tiền bạc, tư bản của C. Mác và Ph. Ăngghen; (3) tư tưởng chính trị - xã hội về sự ra đời và mục đích của chủ nghĩa xã hội.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "nguồn cội",
+    "sự ra đời",
+    "lịch sử tư tưởng"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH01_0007",
+   "chapter_id": "CH01",
+   "topic": "Nguồn cội và sự ra đời",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "EASY",
+   "cognitive_level": "REMEMBER",
+   "content": "Tác phẩm nào do C. Mác và Ph. Ăngghen cùng công bố năm 1848, được coi là dấu mốc khai sinh chủ nghĩa xã hội khoa học?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Tuyên ngôn của Đảng Cộng sản."
+    },
+    {
+     "id": "B",
+     "text": "Tưởng tượng về xã hội cộng sản."
+    },
+    {
+     "id": "C",
+     "text": "Sơ thảo những dòng chính của chủ nghĩa duy vật."
+    },
+    {
+     "id": "D",
+     "text": "Chính trị và đạo đức."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Năm 1848, C. Mác và Ph. Ăngghen công bố “Tuyên ngôn của Đảng Cộng sản”, trình bày quan điểm duy vật lịch sử về lịch sử giai cấp và con đường xây dựng xã hội cộng sản. Đây là dấu mốc chính thức của chủ nghĩa xã hội khoa học.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "sự ra đời",
+    "Mác",
+    "Ăngghen",
+    "1848"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH01_0008",
+   "chapter_id": "CH01",
+   "topic": "Lịch sử tư tưởng xã hội chủ nghĩa",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "EASY",
+   "cognitive_level": "REMEMBER",
+   "content": "Ai là nhà tư tưởng viết tác phẩm “Utopia” (thành phố tưởng tượng), mở đầu những ý tưởng xã hội chủ nghĩa không tưởng?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Tômát Morơ (Thomas More)."
+    },
+    {
+     "id": "B",
+     "text": "Tômađô Campanella."
+    },
+    {
+     "id": "C",
+     "text": "Giăng Mêliê."
+    },
+    {
+     "id": "D",
+     "text": "Grácô Báb."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "“Utopia” của Tômát Morơ (năm 1516) mô tả một xã hội không thuộc tư hữu, công bằng và có tổ chức lao động, được coi là một trong những tác phẩm mở đầu tư tưởng xã hội chủ nghĩa không tưởng.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "lịch sử tư tưởng",
+    "Tômát Morơ",
+    "không tưởng"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH01_0009",
+   "chapter_id": "CH01",
+   "topic": "Lịch sử tư tưởng xã hội chủ nghĩa",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Ai đã nêu chủ trương “chuyên chính cách mạng của những người lao động”?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Grácô Báb (G. Babeuf)."
+    },
+    {
+     "id": "B",
+     "text": "Tômát Morơ."
+    },
+    {
+     "id": "C",
+     "text": "Rôbớt Ôoen."
+    },
+    {
+     "id": "D",
+     "text": "C. Mác."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Grácô Báb (nhà cách mạng Pháp đầu thế kỷ XIX) đề xuất chế độ “chuyên chính cách mạng của những người lao động”, coi trọng vai trò lãnh đạo của người lao động đang gian nan. Đây là một trong những ý tưởng tiên phong của chủ nghĩa xã hội khoa học về quyền lực.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "lịch sử tư tưởng",
+    "Babeuf",
+    "chuyên chính"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH01_0010",
+   "chapter_id": "CH01",
+   "topic": "Lịch sử tư tưởng xã hội chủ nghĩa",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "HARD",
+   "cognitive_level": "ANALYZE",
+   "content": "Hạn chế cơ bản nhất của chủ nghĩa xã hội không tưởng trước Mác là gì?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Chủ quan, trừu tượng, thiếu cơ sở khoa học và thực tiễn, chưa xác định đúng vai trò của giai cấp công nhân."
+    },
+    {
+     "id": "B",
+     "text": "Hoàn toàn không có quan điểm về xã hội tương lai."
+    },
+    {
+     "id": "C",
+     "text": "Không đề cao giá trị của con người và tự do cá nhân."
+    },
+    {
+     "id": "D",
+     "text": "Không có bất kỳ tác phẩm nào được viết ra."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Các nhà tư tưởng không tưởng tuy đặt nền móng tư tưởng nhưng chủ quan, trừu tượng, thiếu cơ sở khoa học về quan hệ sản xuất và vai trò giai cấp công nhân. C. Mác - Ăngghen bổ sung bằng phép thử thực tiễn và lý luận duy vật.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "lịch sử tư tưởng",
+    "không tưởng",
+    "hạn chế"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH02_0001",
+   "chapter_id": "CH02",
+   "topic": "Khái niệm giai cấp công nhân",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "EASY",
+   "cognitive_level": "REMEMBER",
+   "content": "Giai cấp công nhân được hiểu là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Giai cấp lớn lao động, không sở hữu tư liệu sản xuất, phải bán sức lao động để sống, có tính chất tiên phong, tổ chức - kỷ luật và là hạt nhân của phong trào xã hội chủ nghĩa."
+    },
+    {
+     "id": "B",
+     "text": "Giai cấp sở hữu tư liệu sản xuất và quản lý người lao động."
+    },
+    {
+     "id": "C",
+     "text": "Giai cấp nông dân nhỏ lô, tự tay sản xuất để sống."
+    },
+    {
+     "id": "D",
+     "text": "Giai cấp trí thức làm việc trong lĩnh vực nghiên cứu, giáo dục."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Giai cấp công nhân là giai cấp lớn lao động, không sở hữu tư liệu sản xuất, bán sức lao động để tồn tại. Tính chất tiên phong, tổ chức và kỷ luật là những đặc điểm chính trị - xã hội quan trọng, không phải đặc điểm sinh học hay nghề nghiệp.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "giai cấp công nhân",
+    "khái niệm"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH02_0002",
+   "chapter_id": "CH02",
+   "topic": "Sứ mệnh lịch sử",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Sứ mệnh lịch sử của giai cấp công nhân chủ yếu là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Thực hiện sự nghiệp giải phóng giai cấp công nhân và toàn xã hội, xây dựng xã hội chủ nghĩa, hướng tới chủ nghĩa cộng sản."
+    },
+    {
+     "id": "B",
+     "text": "Chỉ giành chính quyền cho giai cấp công nhân để tham gia sở hữu tư liệu sản xuất."
+    },
+    {
+     "id": "C",
+     "text": "Duy trì trật tự hiện tại và tăng thu nhập cho người lao động."
+    },
+    {
+     "id": "D",
+     "text": "Chỉ thực hiện các hoạt động văn hóa, giáo dục cho nhân dân."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Sứ mệnh lịch sử của giai cấp công nhân gắn với sự ra đời của CNTB và chủ nghĩa xã hội khoa học: giải phóng giai cấp công nhân, rồi giải phóng toàn xã hội, xây dựng CNXH và đi tới chủ nghĩa cộng sản.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "sứ mệnh lịch sử",
+    "giai cấp công nhân"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH02_0003",
+   "chapter_id": "CH02",
+   "topic": "Vai trò, vị trí",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Vai trò của giai cấp công nhân trong lịch sử là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Là chủ thể của sự nghiệp giải phóng xã hội và lực lượng chính trị - xã hội của phong trào xã hội chủ nghĩa."
+    },
+    {
+     "id": "B",
+     "text": "Là giai cấp duy nhất không có lợi ích riêng."
+    },
+    {
+     "id": "C",
+     "text": "Là giai cấp chỉ sản xuất vật chất, không tham gia quản lý xã hội."
+    },
+    {
+     "id": "D",
+     "text": "Là giai cấp thay thế hoàn toàn giai cấp tư sản trong mọi lĩnh vực."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Giai cấp công nhân là chủ thể của sự nghiệp giải phóng, có lực lượng đông đảo, tính tổ chức cao và đại diện lợi ích của giai cấp nhân dân. Vai trò này gắn với sứ mệnh lịch sử và với sự lãnh đạo của Đảng Cộng sản.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "vai trò",
+    "giai cấp công nhân"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH02_0004",
+   "chapter_id": "CH02",
+   "topic": "Đặc điểm của giai cấp công nhân",
+   "type": "MULTIPLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Những đặc điểm nào sau đây thể hiện bản chất của giai cấp công nhân?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Là giai cấp lớn lao động, không sở hữu tư liệu sản xuất."
+    },
+    {
+     "id": "B",
+     "text": "Phải bán sức lao động để sinh tồn, thường làm việc trong các ngành công nghiệp, xây dựng, kinh tế - xã hội."
+    },
+    {
+     "id": "C",
+     "text": "Có tính chất tiên phong, đoàn kết, kỷ luật, ham học hỏi và phấn đấu cho mục đích chung."
+    },
+    {
+     "id": "D",
+     "text": "Chỉ lao động trong ngành công nghiệp thép và không có mặt ở nông nghiệp."
+    }
+   ],
+   "correct_answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "explanation": "Bản chất giai cấp công nhân gắn với quan hệ lao động - tư liệu sản xuất (không sở hữu TLSX, bán sức lao động) và với tính chất chính trị - xã hội (tiên phong, tổ chức). Phương án D là phiến diện, không đúng.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "giai cấp công nhân",
+    "đa lựa chọn"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH02_0005",
+   "chapter_id": "CH02",
+   "topic": "Sứ mệnh lịch sử",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "HARD",
+   "cognitive_level": "ANALYZE",
+   "content": "Vì sao sứ mệnh lịch sử của giai cấp công nhân gắn với sự ra đời của chủ nghĩa xã hội khoa học?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Vì chủ nghĩa xã hội khoa học chỉ ra con đường tất yếu của CNTB dẫn đến CNXH, giúp giai cấp công nhân hiểu bản chất và phương pháp thực hiện sứ mệnh."
+    },
+    {
+     "id": "B",
+     "text": "Vì giai cấp công nhân tự nó đã đủ tri thức để xây dựng CNXH mà không cần lý luận."
+    },
+    {
+     "id": "C",
+     "text": "Vì chủ nghĩa xã hội khoa học thay thế hoàn toàn vai trò của giai cấp công nhân."
+    },
+    {
+     "id": "D",
+     "text": "Vì sứ mệnh lịch sử chỉ là khái niệm tưởng tượng, không gắn với lý luận."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Chủ nghĩa xã hội khoa học cung cấp thế giới quan, quy luật và phương pháp để giai cấp công nhân nhận biết bản chất sứ mệnh và thực hiện nó một cách có hệ thống. Lý luận không thay thế hành động của giai cấp mà định hướng và trao lực lượng cho hành động.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "sứ mệnh lịch sử",
+    "sự ra đời",
+    "phân tích"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH02_0006",
+   "chapter_id": "CH02",
+   "topic": "Liên minh giai cấp",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Liên minh công - nông - trí thức ở nước ta có vai trò gì?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Là nền tảng chính trị, kinh tế và văn hóa của sự nghiệp xây dựng CNXH."
+    },
+    {
+     "id": "B",
+     "text": "Là tổ chức chỉ có vai trò văn hóa, không liên quan đến chính trị và kinh tế."
+    },
+    {
+     "id": "C",
+     "text": "Là liên minh chỉ giữa giai cấp công nhân và giai cấp tư sản."
+    },
+    {
+     "id": "D",
+     "text": "Là bộ phận của nhà nước tư hữu nhằm bảo vệ lợi ích của nông dân."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Liên minh công - nông - trí thức là cơ sở của khối liên minh giai cấp - tầng lớp - dân tộc, của Nhà nước XHCN và của sự nghiệp phát triển kinh tế - xã hội. Nó gắn lợi ích của công nhân, nông dân, người lao động và trí thức.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "liên minh giai cấp",
+    "công - nông - trí thức"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH02_0007",
+   "chapter_id": "CH02",
+   "topic": "Vai trò, vị trí",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Vai trò của Đảng Cộng sản đối với giai cấp công nhân và nhân dân là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Là đội tiên phong của giai cấp công nhân, đại diện lợi ích của giai cấp công nhân và của toàn dân tộc, lãnh đạo sự nghiệp xây dựng CNXH."
+    },
+    {
+     "id": "B",
+     "text": "Là cơ quan hành pháp chỉ thực hiện pháp luật của Nhà nước."
+    },
+    {
+     "id": "C",
+     "text": "Là tổ chức chỉ nhằm thực hiện chức năng nông nghiệp."
+    },
+    {
+     "id": "D",
+     "text": "Là tổ chức tư nhân không liên quan đến chính trị."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Đảng Cộng sản là đội tiên phong của giai cấp công nhân, đồng thời đại diện lợi ích của giai cấp công nhân và của toàn dân tộc, lãnh đạo Đảng, Nhà nước, nhân dân trong sự nghiệp CNXH. Vai trò lãnh đạo gắn với đội tiên phong và với trách nhiệm giải trình.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "Đảng",
+    "giai cấp công nhân",
+    "vai trò"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH02_0008",
+   "chapter_id": "CH02",
+   "topic": "Đấu tranh giai cấp",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "HARD",
+   "cognitive_level": "ANALYZE",
+   "content": "Theo quan điểm duy vật lịch sử, về đấu tranh giai cấp:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Đấu tranh giai cấp là động lực quan trọng của sự phát triển xã hội, thể hiện rõ nhất ở những giai đoạn có xung đột giai cấp."
+    },
+    {
+     "id": "B",
+     "text": "Đấu tranh giai cấp là động lực duy nhất và tồn tại ở mọi giai đoạn, kể cả cộng sản nguyên thuỷ."
+    },
+    {
+     "id": "C",
+     "text": "Đấu tranh giai cấp không có vai trò đối với sự phát triển xã hội."
+    },
+    {
+     "id": "D",
+     "text": "Đấu tranh giai cấp chỉ là hiện tượng văn hóa, không gắn với quan hệ sản xuất."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Duy vật lịch sử xem quan hệ sản xuất và quan hệ sở hữu làm cơ sở, xung đột giai cấp là động lực của lịch sử khi có lợi ích vật chất xung đột. Ở cộng sản nguyên thuỷ chưa có giai cấp, nên không thể nói đấu tranh giai cấp là động lực ở mọi giai đoạn.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "duy vật lịch sử",
+    "đấu tranh giai cấp",
+    "phân tích"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH02_0009",
+   "chapter_id": "CH02",
+   "topic": "Giai cấp công nhân hiện đại",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Nhận định nào sau đây đúng về giai cấp công nhân hiện nay?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Giai cấp công nhân không chỉ gắn với sản xuất công nghiệp mà còn có mặt trong nông nghiệp, công nghiệp công nghệ cao, kinh tế số và các ngành dịch vụ; bản chất giai cấp vẫn giữ nguyên."
+    },
+    {
+     "id": "B",
+     "text": "Giai cấp công nhân đã hết tồn tại vì kinh tế thị trường phát triển."
+    },
+    {
+     "id": "C",
+     "text": "Giai cấp công nhân hiện nay chỉ làm việc trong nhà máy, không có ở nông nghiệp."
+    },
+    {
+     "id": "D",
+     "text": "Giai cấp công nhân hiện nay không còn mang tính tiên phong."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Công nghiệp hóa, hiện đại hóa và kinh tế số làm cơ cấu ngành nghề thay đổi, nhưng quan hệ không sở hữu tư liệu sản xuất và bán sức lao động vẫn là cơ sở của giai cấp công nhân. Tính tiên phong gắn với lợi ích và vai trò lãnh đạo, không với một ngành nghề cố định.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "giai cấp công nhân",
+    "hiện đại",
+    "thực tiễn"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH02_0010",
+   "chapter_id": "CH02",
+   "topic": "Sứ mệnh lịch sử",
+   "type": "SHORT_ANSWER",
+   "difficulty": "HARD",
+   "cognitive_level": "ANALYZE",
+   "content": "Phân tích ngắn gọn: vì sao phải coi giai cấp công nhân là hạt nhân của phong trào xây dựng xã hội chủ nghĩa, đồng thời không phủ nhận vai trò của các giai cấp, tầng lớp khác?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Vì giai cấp công nhân có lợi ích gắn với phát triển chung, có tố chất tổ chức - lãnh đạo và đại diện nhân dân lao động, nhưng vẫn cần khối liên minh rộng rãi với các giai cấp, tầng lớp."
+    },
+    {
+     "id": "B",
+     "text": "Vì giai cấp công nhân là giai cấp duy nhất có lợi ích, nên các giai cấp khác không cần tham gia."
+    },
+    {
+     "id": "C",
+     "text": "Vì phong trào XHCN chỉ cần tổ chức công nhân, không cần nông dân và trí thức."
+    },
+    {
+     "id": "D",
+     "text": "Vì hạt nhân là khái niệm chỉ mang tính hình thức, không ảnh hưởng đến hoạt động thực tiễn."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Giai cấp công nhân có lợi ích gắn với phát triển chung, có tố chất tổ chức - lãnh đạo và đại diện nhân dân lao động, nên là hạt nhân. XHCN vẫn cần sự tham gia và lợi ích của các giai cấp, tầng lớp, nên phải xây dựng khối liên minh rộng rãi. Phương án B, C, D tuyệt đối hóa hạt nhân, trái với nguyên tắc liên minh.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "sứ mệnh lịch sử",
+    "liên minh",
+    "tư duy mở"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH03_0001",
+   "chapter_id": "CH03",
+   "topic": "Khái niệm chủ nghĩa xã hội",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "REMEMBER",
+   "content": "Chủ nghĩa xã hội được hiểu là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Hình thái kinh tế - xã hội cộng sản chủ nghĩa, dựa trên nền kinh tế có sự công hữu (bao trùm), Nhà nước xã hội chủ nghĩa, liên minh công - nông - trí thức và sự lãnh đạo của Đảng Cộng sản."
+    },
+    {
+     "id": "B",
+     "text": "Một chế độ chỉ dựa trên sở hữu tư nhân toàn bộ tư liệu sản xuất."
+    },
+    {
+     "id": "C",
+     "text": "Một hình thái kinh tế - xã hội chỉ khác nhà nước tư bản ở chỗ không có giai cấp."
+    },
+    {
+     "id": "D",
+     "text": "Chỉ là một mục tiêu chính trị mà không có cơ sở kinh tế và thể chế."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "CNXH là hình thái kinh tế - xã hội cộng sản chủ nghĩa, có cơ sở kinh tế là sự công hữu (bao trùm), có Nhà nước XHCN, có liên minh giai cấp - tầng lớp - dân tộc và có Đảng Cộng sản lãnh đạo. Các phương án còn lại chỉ nêu một mặt hoặc bỏ qua cơ sở kinh tế - thể chế.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "khái niệm",
+    "chương 3",
+    "CNXH"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH03_0002",
+   "chapter_id": "CH03",
+   "topic": "Thời kỳ quá độ lên CNXH",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Thời kỳ quá độ lên chủ nghĩa xã hội được hiểu là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Quá trình từ khi liên minh công - nông - trí thức (và giai cấp công nhân) giành chính quyền đến khi xây dựng xong nền xã hội chủ nghĩa."
+    },
+    {
+     "id": "B",
+     "text": "Quá trình từ khi giành được độc lập dân tộc đến khi xây xong nhà nước tư bản."
+    },
+    {
+     "id": "C",
+     "text": "Quá trình từ khi có nhà nước đến khi mở rộng dân chủ ở mọi lĩnh vực."
+    },
+    {
+     "id": "D",
+     "text": "Quá trình từ khi công nghiệp hóa đến khi xóa bỏ mọi hình thức sở hữu."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Thời kỳ quá độ bắt đầu khi giành chính quyền (hoặc khi có khối liên minh đi về phía CNXH) và kết thúc khi CNXH được xây dựng trên thực tiễn. Đây là một quá trình lâu dài, không phải một thời điểm.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "thời kỳ quá độ",
+    "khái niệm"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH03_0003",
+   "chapter_id": "CH03",
+   "topic": "Đặc điểm thời kỳ quá độ",
+   "type": "MULTIPLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Những đặc điểm nào sau đây thể hiện sự khác biệt của thời kỳ quá độ lên CNXH?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Có đấu tranh giai cấp, đấu tranh tư tưởng nhằm xây dựng cơ sở mới."
+    },
+    {
+     "id": "B",
+     "text": "Có xây dựng Nhà nước XHCN và hệ thống thể chế, pháp luật mới."
+    },
+    {
+     "id": "C",
+     "text": "Có phát triển kinh tế, đẩy mạnh đổi mới, hội nhập và xây dựng nền kinh tế nhiều thành phần."
+    },
+    {
+     "id": "D",
+     "text": "Không cần đấu tranh, chỉ cần thực hiện tự động theo quy luật."
+    }
+   ],
+   "correct_answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "explanation": "Thời kỳ quá độ vừa là quá trình xây dựng vật chất (kinh tế, thể chế) vừa là quá trình đấu tranh và đổi mới nhận thức. Phương án D phủ nhận tính chủ động, đấu tranh và vai trò con người.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "thời kỳ quá độ",
+    "đặc điểm",
+    "đa lựa chọn"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH03_0004",
+   "chapter_id": "CH03",
+   "topic": "Đường lối, phương pháp",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Đường lối của Đảng Cộng sản Việt Nam trong thời kỳ quá độ được xác định đúng là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Độc lập dân tộc gắn liền với CNXH, dân chủ xã hội chủ nghĩa, phát triển kinh tế thị trường định hướng XHCN, hội nhập quốc tế."
+    },
+    {
+     "id": "B",
+     "text": "Chỉ độc lập dân tộc, không cần hướng tới CNXH."
+    },
+    {
+     "id": "C",
+     "text": "Chỉ mô phỏng mô hình của nước ngoài, không nghiên cứu thực tiễn Việt Nam."
+    },
+    {
+     "id": "D",
+     "text": "Bỏ qua kinh tế thị trường, chỉ bao cấp và kế hoạch hóa."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Đường lối của Đảng ta kết hợp độc lập dân tộc với CNXH, với dân chủ XHCN và kinh tế thị trường định hướng XHCN, hội nhập quốc tế. Đây là kết quả thực tiễn Việt Nam, không áp đặt mô hình ngoài.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "đường lối",
+    "đối tượng",
+    "điều 4 Hiến pháp"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH03_0005",
+   "chapter_id": "CH03",
+   "topic": "Vai trò của Đảng",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Vai trò của Đảng Cộng sản Việt Nam trong thời kỳ quá độ là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Là nhân tố quyết định, lãnh đạo sự nghiệp xây dựng CNXH, giữ vững định hướng và tổ chức thực hiện đường lối."
+    },
+    {
+     "id": "B",
+     "text": "Là cơ quan hành pháp của Nhà nước, chỉ thực hiện pháp luật."
+    },
+    {
+     "id": "C",
+     "text": "Là tổ chức chỉ có vai trò tư vấn, không tham gia quản lý xã hội."
+    },
+    {
+     "id": "D",
+     "text": "Là lực lượng thay thế nhân dân trong mọi hoạt động."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Đảng là nhân tố quyết định vì đặt ra mục tiêu, định hướng, tổ chức và lãnh đạo thực hiện. Vai trò lãnh đạo gắn với đội tiên phong, kỷ luật, trách nhiệm giải trình và sự tham gia của nhân dân.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "Đảng",
+    "vai trò",
+    "thời kỳ quá độ"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH03_0006",
+   "chapter_id": "CH03",
+   "topic": "Cơ sở kinh tế",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "HARD",
+   "cognitive_level": "ANALYZE",
+   "content": "Về cơ sở kinh tế của CNXH ở Việt Nam, nhận định nào đúng?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Đây là nền kinh tế thị trường định hướng XHCN, có nhiều thành phần kinh tế, trong đó sở hữu công là sở hữu chủ yếu và được bảo đảm theo pháp luật."
+    },
+    {
+     "id": "B",
+     "text": "Đây là nền kinh tế kế hoạch hóa cấp tổng, không có kinh tế tư nhân."
+    },
+    {
+     "id": "C",
+     "text": "Đây là nền kinh tế thuần túy tư nhân, không có sở hữu công."
+    },
+    {
+     "id": "D",
+     "text": "Đây là nền kinh tế tự do tối đa, không có nhà nước điều tiết."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Việt Nam xây dựng nền kinh tế thị trường định hướng XHCN với nhiều thành phần kinh tế; sở hữu công (trong đó có sở hữu toàn dân) là sở hữu chủ yếu, đồng thời bảo vệ quyền sở hữu tư nhân hợp pháp. Cách hiểu “chỉ có công hữu” hoặc “chỉ có tư nhân” đều phiến diện.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "kinh tế",
+    "cơ sở",
+    "phân tích"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH03_0007",
+   "chapter_id": "CH03",
+   "topic": "Thời kỳ quá độ",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Vì sao thời kỳ quá độ được xem là quá trình lâu dài?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Vì phải phát triển lực lượng sản xuất, trình độ khoa học - công nghệ, con người và thể chế, không thể thay đổi theo lịch sử."
+    },
+    {
+     "id": "B",
+     "text": "Vì chính trị và kinh tế luôn chậm trễ do hoàn cảnh."
+    },
+    {
+     "id": "C",
+     "text": "Vì không có đảng lãnh đạo."
+    },
+    {
+     "id": "D",
+     "text": "Vì CNXH không thể xây dựng trên thực tiễn."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Xây dựng CNXH đòi hỏi phát triển kinh tế, khoa học - công nghệ, văn hoá, con người và các thể chế — đây là những quá trình có nhân quả, cần thời gian. Nhận định B, C, D là bi quan hoặc bỏ qua vai trò chủ thể.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "thời kỳ quá độ",
+    "điều kiện"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH03_0008",
+   "chapter_id": "CH03",
+   "topic": "Mục đích",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Mục đích căn bản của thời kỳ quá độ lên CNXH là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Đánh đổ sự áp bức, bóc lột, đưa con người trở thành chủ thể của lịch sử, phát triển lực lượng sản xuất và trình độ con người."
+    },
+    {
+     "id": "B",
+     "text": "Chỉ tăng thu nhập trung bình của người dân."
+    },
+    {
+     "id": "C",
+     "text": "Chỉ xây dựng hệ thống văn phòng hành chính hiện đại."
+    },
+    {
+     "id": "D",
+     "text": "Chỉ duy trì ổn định chính trị, không thay đổi quan hệ sản xuất."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Mục đích gắn với giải phóng con người và phát triển lực lượng sản xuất, không chỉ là tăng thu nhập hay ổn định chính trị. Đây là nội dung của lợi ích xã hội và của chủ nghĩa xã hội.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "mục đích",
+    "giải phóng con người"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH03_0009",
+   "chapter_id": "CH03",
+   "topic": "Điều kiện, nhân tố",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Nhân tố nào sau đây là điều kiện khách quan quan trọng để quá độ lên CNXH?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Sự phát triển của lực lượng sản xuất và trình độ khoa học - công nghệ."
+    },
+    {
+     "id": "B",
+     "text": "Sự thay đổi bản chất của con người không cần điều kiện vật chất."
+    },
+    {
+     "id": "C",
+     "text": "Sự độc lập hoàn toàn khỏi mọi quan hệ quốc tế."
+    },
+    {
+     "id": "D",
+     "text": "Sự tồn tại của quan hệ sở hữu cũ không thay đổi."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Lực lượng sản xuất và khoa học - công nghệ quyết định khả năng sản xuất và mức độ phát triển xã hội. Điều kiện khách quan không thay thế hoàn toàn vai trò chủ quan, nhưng là tiền đề vật chất.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "điều kiện",
+    "duy vật lịch sử",
+    "lực lượng sản xuất"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH03_0010",
+   "chapter_id": "CH03",
+   "topic": "Vận dụng thực tiễn",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "ADVANCED",
+   "cognitive_level": "APPLY",
+   "content": "Một địa phương muốn chuyển đổi từ kinh tế nông nghiệp lúa gạo sang kinh tế nhiều thế mạnh. Theo quan điểm về thời kỳ quá độ, ưu tiên nào sau đây là phù hợp nhất?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Phát triển lực lượng sản xuất, thể chế, hạ tầng và năng lực con người gắn với lợi ích của người lao động."
+    },
+    {
+     "id": "B",
+     "text": "Chỉ chuyển đổi loại cây trồng mà không đổi thể chế và đào tạo nhân lực."
+    },
+    {
+     "id": "C",
+     "text": "Tăng trạm thuế để giải quyết ngân sách mà không hỗ trợ sản xuất."
+    },
+    {
+     "id": "D",
+     "text": "Dừng mọi hoạt động kinh tế để chờ mô hình mới."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Thời kỳ quá độ đòi hỏi đồng bộ: lực lượng sản xuất, thể chế, hạ tầng và con người. Chỉ đổi cây trồng (B) hoặc tăng thuế (C) không tạo phát triển bền vững; D không khả thi về thực tiễn.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "vận dụng",
+    "thời kỳ quá độ",
+    "địa phương"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH04_0001",
+   "chapter_id": "CH04",
+   "topic": "Dân chủ XHCN",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "EASY",
+   "cognitive_level": "REMEMBER",
+   "content": "Dân chủ xã hội chủ nghĩa là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Dân chủ do nhân dân làm chủ, nhân dân là chủ thể của quyền lực, gắn với Nhà nước XHCN và vai trò lãnh đạo của Đảng."
+    },
+    {
+     "id": "B",
+     "text": "Dân chủ của một số giai cấp thống trị để bảo vệ lợi ích của họ."
+    },
+    {
+     "id": "C",
+     "text": "Chỉ là dân chủ hình thức trên tờ phiếu bầu cử."
+    },
+    {
+     "id": "D",
+     "text": "Là quyền của cá nhân không cần đến cộng đồng và nhà nước."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Dân chủ XHCN là dân chủ nhân dân, nhân dân làm chủ thực chất gắn với thể chế, Nhà nước, Đảng và trách nhiệm của các cơ quan. Dân chủ hình thức không đủ; phải có quyền làm chủ thực chất.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "dân chủ",
+    "khái niệm"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH04_0002",
+   "chapter_id": "CH04",
+   "topic": "Hình thức tổ chức dân chủ",
+   "type": "MULTIPLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Những hình thức tổ chức dân chủ ở Việt Nam gồm:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Bầu cử, nghị hội, hiệp thương, dân chủ trực tiếp và gián tiếp."
+    },
+    {
+     "id": "B",
+     "text": "Dân chủ ở cơ sở, trong các tổ chức đoàn thể, trong hoạt động của nhà nước."
+    },
+    {
+     "id": "C",
+     "text": "Tham gia ý kiến, giám sát, kiểm tra của nhân dân và các tổ chức xã hội."
+    },
+    {
+     "id": "D",
+     "text": "Chỉ bầu cử Quốc hội và không có hình thức nào khác."
+    }
+   ],
+   "correct_answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "explanation": "Dân chủ XHCN được thực hiện qua nhiều hình thức: bầu cử, nghị hội, hiệp thương, dân chủ trực tiếp/gián tiếp, dân chủ ở cơ sở và trong các tổ chức. Phương án D thu hẹp quá đáng.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "dân chủ",
+    "đa lựa chọn",
+    "thể chế"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH04_0003",
+   "chapter_id": "CH04",
+   "topic": "Nhà nước XHCN",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "REMEMBER",
+   "content": "Nhà nước xã hội chủ nghĩa là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Nhà nước của nhân dân, do nhân dân, cho nhân dân làm chủ, là công cụ của giai cấp công nhân (qua Đảng) để thực hiện quyền làm chủ."
+    },
+    {
+     "id": "B",
+     "text": "Nhà nước của một giai cấp nhỏ để thống trị các giai cấp khác."
+    },
+    {
+     "id": "C",
+     "text": "Nhà nước không có quyền lực, chỉ tổ chức cuộc sống tự nguyện."
+    },
+    {
+     "id": "D",
+     "text": "Nhà nước tư bản có hệ thống pháp luật xã hội chủ nghĩa."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Nhà nước XHCN là nhà nước của nhân dân, do nhân dân và cho nhân dân làm chủ; quyền lực thuộc về nhân dân qua các cơ quan và thể chế. Phương án B mô tả nhà nước giai cấp thống trị khác về bản chất.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "nhà nước",
+    "khái niệm"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH04_0004",
+   "chapter_id": "CH04",
+   "topic": "Pháp quyền XHCN",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "HARD",
+   "cognitive_level": "ANALYZE",
+   "content": "Nhà nước pháp quyền xã hội chủ nghĩa được xác định đúng là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Nhà nước mà nhân dân là chủ thể tối cao, hiến pháp và pháp luật có hiệu lực cao, mọi người và tổ chức đều phải tuân theo pháp luật."
+    },
+    {
+     "id": "B",
+     "text": "Nhà nước mà người cầm quyền có thể làm bất cứ điều gì nếu cần."
+    },
+    {
+     "id": "C",
+     "text": "Nhà nước chỉ cần có luật nhưng không cần kiểm soát quyền lực."
+    },
+    {
+     "id": "D",
+     "text": "Nhà nước không có hiến pháp, chỉ có pháp luật thường lệ."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Pháp quyền XHCN gắn với quyền lực hiến định, hiệu lực của hiến pháp - pháp luật, kiểm soát quyền lực và trách nhiệm giải trình. Phương án B, C, D trái với bản chất pháp quyền.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "pháp quyền",
+    "hiến pháp",
+    "phân tích"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH04_0005",
+   "chapter_id": "CH04",
+   "topic": "Quyền công dân",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Quyền con người, quyền công dân trong Nhà nước XHCN được nhìn nhận:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Là các quyền cơ bản, phổ quát và mang tính pháp lý, được Nhà nước bảo đảm và phát huy."
+    },
+    {
+     "id": "B",
+     "text": "Là quyền chỉ do nhà nước cấp và có thể thu hồi tùy ý."
+    },
+    {
+     "id": "C",
+     "text": "Là chỉ quyền tự do cảm tính, không cần nghĩa vụ."
+    },
+    {
+     "id": "D",
+     "text": "Là quyền chỉ của cán bộ, đảng viên."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Quyền con người là cơ sở và giới hạn của quyền công dân; Nhà nước XHCN công nhận, bảo đảm và phấn đấu để thực hiện chúng, kèm theo nghĩa vụ và trách nhiệm.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "quyền công dân",
+    "nhân quyền"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH04_0006",
+   "chapter_id": "CH04",
+   "topic": "Dân chủ và Nhà nước",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Quan hệ giữa dân chủ và Nhà nước XHCN đúng là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Dân chủ là điều kiện và động lực; Nhà nước là công cụ tổ chức, bảo vệ và phát huy dân chủ."
+    },
+    {
+     "id": "B",
+     "text": "Nhà nước thay thế dân chủ, không cần dân chủ."
+    },
+    {
+     "id": "C",
+     "text": "Dân chủ chỉ ở tầng văn hóa, không liên quan đến nhà nước."
+    },
+    {
+     "id": "D",
+     "text": "Nhà nước và dân chủ là hai thứ không liên quan."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Dân chủ cần nhà nước để được thực hiện và bảo vệ; Nhà nước cần dân chủ để hợp pháp và hiệu quả. Quan hệ là tương hỗ, không loại trừ nhau.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "dân chủ",
+    "nhà nước",
+    "quan hệ"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH04_0007",
+   "chapter_id": "CH04",
+   "topic": "Vai trò của pháp luật",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Vai trò của pháp luật trong xây dựng CNXH là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Phản ánh và quy định quan hệ xã hội, bảo đảm quyền làm chủ, tổ chức và kiểm soát quyền lực, hướng dẫn hành vi."
+    },
+    {
+     "id": "B",
+     "text": "Chỉ là văn bản ghi lại thói quen, không có hiệu lực."
+    },
+    {
+     "id": "C",
+     "text": "Chỉ điều chỉnh quan hệ tài chính, không liên quan đến quyền con người."
+    },
+    {
+     "id": "D",
+     "text": "Chỉ dùng để trừng phạt, không hướng dẫn hành vi."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Pháp luật vừa bảo vệ quyền và lợi ích, vừa quy định quyền lực và trách nhiệm, vừa hướng dẫn hành vi. Hiệu lực và tính chính nghĩa của pháp luật quyết định vai trò của pháp luật.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "pháp luật",
+    "vai trò"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH04_0008",
+   "chapter_id": "CH04",
+   "topic": "Bầu cử và đại diện",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "APPLY",
+   "content": "Bầu cử trong Nhà nước XHCN được xem là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Một biểu hiện trực tiếp của dân chủ, giúp nhân dân lựa chọn người đại diện và giám sát hoạt động chính trị."
+    },
+    {
+     "id": "B",
+     "text": "Một thủ tục chỉ để hoàn tất giấy tờ, không ảnh hưởng đến quyền lực."
+    },
+    {
+     "id": "C",
+     "text": "Chỉ dùng cho bầu cử trong các tổ chức thể thao."
+    },
+    {
+     "id": "D",
+     "text": "Là quyền duy nhất của cán bộ đang nắm chính quyền."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Bầu cử là hình thức dân chủ quan trọng, gắn với đại diện, trách nhiệm và giám sát. Hiệu quả của bầu cử phụ thuộc điều kiện chính trị - xã hội và chất lượng công tác bầu cử.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "bầu cử",
+    "dân chủ",
+    "vận dụng"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH04_0009",
+   "chapter_id": "CH04",
+   "topic": "Kiểm tra, giám sát",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "HARD",
+   "cognitive_level": "ANALYZE",
+   "content": "Giới thiệu nào sau đây về kiểm tra, giám sát trong Nhà nước XHCN là đúng?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Nhân dân, cơ quan, tổ chức và Đảng có trách nhiệm kiểm tra, giám sát quyền lực, chống tham nhũng, tiêu cực và bảo đảm quyền làm chủ."
+    },
+    {
+     "id": "B",
+     "text": "Chỉ cơ quan hành pháp giám sát, không cần giám sát lẫn nhau."
+    },
+    {
+     "id": "C",
+     "text": "Không cần giám sát vì nhà nước đúng."
+    },
+    {
+     "id": "D",
+     "text": "Giám sát chỉ là hoạt động cá nhân, không cần tổ chức."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Kiểm tra, giám sát là cơ chế kiểm soát quyền lực và bảo đảm trách nhiệm, có thể qua cơ quan, nhánh, nhân dân và các tổ chức. Một cơ quan duy nhất không thể tự giám sát đầy đủ.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "kiểm tra",
+    "giám sát",
+    "phân tích"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH04_0010",
+   "chapter_id": "CH04",
+   "topic": "Vận dụng thực tiễn",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "ADVANCED",
+   "cognitive_level": "APPLY",
+   "content": "Một cơ quan hành chính muốn tăng dân chủ ở cơ sở. Biện pháp nào sau đây phù hợp nhất?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Tổ chức ý kiến của dân cư, công khai thông tin, mở phiên họp và tạo kênh phản hồi, giám sát."
+    },
+    {
+     "id": "B",
+     "text": "Tăng số văn bản nội bộ mà không tham khảo ý kiến dân cư."
+    },
+    {
+     "id": "C",
+     "text": "Không công khai thông tin để tránh ảnh hưởng."
+    },
+    {
+     "id": "D",
+     "text": "Chỉ giao việc cho cán bộ, không hỏi ý kiến người dân."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Dân chủ ở cơ sở cần thông tin, ý kiến, thảo luận và kênh giám sát. Các phương án khác giữ quyền lực tập trung, giảm tham gia của dân cư.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "vận dụng",
+    "dân chủ",
+    "cơ sở"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH05_0001",
+   "chapter_id": "CH05",
+   "topic": "Khái niệm giai cấp",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "REMEMBER",
+   "content": "Giai cấp được hiểu là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Nhóm người có quan hệ sở hữu, quản lý và lao động về tư liệu sản xuất, có lợi ích và vị trí xã hội tương đối thống nhất."
+    },
+    {
+     "id": "B",
+     "text": "Nhóm người cùng tuổi, cùng giới tính và cùng khu vực sinh sống."
+    },
+    {
+     "id": "C",
+     "text": "Nhóm người cùng nghề nghiệp nhưng không có quan hệ sở hữu."
+    },
+    {
+     "id": "D",
+     "text": "Nhóm người có cùng mức thu nhập và cùng sở thích."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Giai cấp được xác định chủ yếu bởi quan hệ với tư liệu sản xuất (sở hữu, quản lý, lao động). Các tiêu chí khác (tuổi, giới, thu nhập, sở thích) mô tả tầng lớp hoặc nhóm xã hội chứ không thay thế khái niệm giai cấp.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "giai cấp",
+    "khái niệm"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH05_0002",
+   "chapter_id": "CH05",
+   "topic": "Giai cấp và tầng lớp",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Phân biệt “giai cấp” và “tầng lớp” đúng là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Giai cấp gắn với quan hệ sở hữu, quản lý, lao động về tư liệu sản xuất; tầng lớp gắn với vị trí xã hội, nghề nghiệp, thu nhập, tri thức và phong cách sống."
+    },
+    {
+     "id": "B",
+     "text": "Giai cấp và tầng lớp là hai khái niệm hoàn toàn đồng nghĩa."
+    },
+    {
+     "id": "C",
+     "text": "Tầng lớp chỉ tồn tại ở nền kinh tế tư bản, không có ở Việt Nam."
+    },
+    {
+     "id": "D",
+     "text": "Giai cấp chỉ gắn với nghề nghiệp, tầng lớp chỉ gắn với thu nhập."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Giai cấp là khái niệm giai cấp - Marx dựa trên quan hệ sản xuất - sở hữu; tầng lớp là nhóm xã hội có vị trí, đặc điểm tương đối thống nhất. Hai khái niệm bổ sung nhau, không đồng nghĩa.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "giai cấp",
+    "tầng lớp",
+    "khái niệm"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH05_0003",
+   "chapter_id": "CH05",
+   "topic": "Các giai cấp, tầng lớp",
+   "type": "MULTIPLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Trong thời kỳ quá độ lên CNXH, những giai cấp, tầng lớp chủ yếu của xã hội Việt Nam gồm:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Giai cấp công nhân, giai cấp nông dân và các tầng lớp lao động."
+    },
+    {
+     "id": "B",
+     "text": "Tiểu tư sản, trí thức và các tầng lớp trung lưu."
+    },
+    {
+     "id": "C",
+     "text": "Giai cấp tư sản và các nhóm lợi ích khác theo quan hệ sản xuất."
+    },
+    {
+     "id": "D",
+     "text": "Chỉ có giai cấp công nhân và giai cấp tư sản."
+    }
+   ],
+   "correct_answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "explanation": "Cơ cấu giai cấp - tầng lớp phong phú, gồm công nhân, nông dân, lao động tự do, tiểu tư sản, trí thức, tư sản và các tầng lớp trung lưu. Phương án D thu hẹp quá đáng, bỏ qua phần lớn thành phần xã hội.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "cơ cấu xã hội",
+    "đa lựa chọn"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH05_0004",
+   "chapter_id": "CH05",
+   "topic": "Cơ cấu xã hội",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Cơ cấu giai cấp - tầng lớp trong xã hội biến đổi chủ yếu vì:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Sự phát triển của lực lượng sản xuất và quan hệ sản xuất, cùng các nhân tố kinh tế - xã hội khác."
+    },
+    {
+     "id": "B",
+     "text": "Sự thay đổi của ngôn ngữ và phong tục tập quán."
+    },
+    {
+     "id": "C",
+     "text": "Sự do dự của cá nhân, không có quy luật."
+    },
+    {
+     "id": "D",
+     "text": "Sự thay đổi của thời tiết và tự nhiên."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Cơ cấu giai cấp - tầng lớp gắn với phát triển sản xuất và quan hệ sản xuất; các nhân tố văn hóa - xã hội có tác động nhưng không thay thế quy luật cơ bản. Cần phân biệt nhân tố và quy luật.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "cơ cấu xã hội",
+    "duy vật lịch sử"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH05_0005",
+   "chapter_id": "CH05",
+   "topic": "Liên minh giai cấp, tầng lớp",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Khối liên minh giai cấp - tầng lớp - dân tộc trong CNXH có ý nghĩa:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Là cơ sở chính trị - xã hội rộng rãi, tập hợp lợi ích của các giai cấp, tầng lớp, dân tộc để thực hiện quyền làm chủ và phát triển chung."
+    },
+    {
+     "id": "B",
+     "text": "Là tổ chức chỉ của giai cấp công nhân, không gồm các tầng lớp khác."
+    },
+    {
+     "id": "C",
+     "text": "Là bộ máy chỉ để quản lý nông nghiệp."
+    },
+    {
+     "id": "D",
+     "text": "Là quan hệ chỉ mang tính hình thức, không ảnh hưởng đến chính sách."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Liên minh rộng rãi tạo nền tảng chính trị và xã hội, tăng cường sự đồng thuận và nguồn lực cho sự nghiệp CNXH. Nó không loại trừ vai trò hạt nhân của giai cấp công nhân.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "liên minh",
+    "cơ sở chính trị"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH05_0006",
+   "chapter_id": "CH05",
+   "topic": "Trí thức",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Vai trò của trí thức trong thời kỳ quá độ là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Là đội ngũ lao động sáng tạo, tạo ra tri thức, giá trị và đóng góp quan trọng vào phát triển kinh tế - xã hội."
+    },
+    {
+     "id": "B",
+     "text": "Là nhóm chỉ quan tâm quyền lợi riêng, không cần đóng góp cho xã hội."
+    },
+    {
+     "id": "C",
+     "text": "Là giai cấp duy nhất có thể thay thế giai cấp công nhân."
+    },
+    {
+     "id": "D",
+     "text": "Là nhóm không có ảnh hưởng đến quyết định công việc."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Trí thức có tri thức, kỹ năng và năng lực sáng tạo, gắn với đổi mới, đào tạo và quản lý chất lượng. Vai trò gắn với đóng góp thực tiễn, không với đặc điểm dân tộc hay giới tính.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "trí thức",
+    "tầng lớp"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH05_0007",
+   "chapter_id": "CH05",
+   "topic": "Công hữu và sở hữu",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "HARD",
+   "cognitive_level": "ANALYZE",
+   "content": "Về quan hệ giữa sở hữu công và sở hữu tư nhân trong CNXH, nhận định nào đúng?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Sở hữu công là sở hữu chủ yếu, đồng thời quyền sở hữu tư nhân hợp pháp được bảo đảm theo pháp luật."
+    },
+    {
+     "id": "B",
+     "text": "Không được phép tồn tại bất kỳ sở hữu tư nhân nào."
+    },
+    {
+     "id": "C",
+     "text": "Sở hữu tư nhân là duy nhất, không có sở hữu công."
+    },
+    {
+     "id": "D",
+     "text": "Cả hai loại sở hữu đều bị xóa bỏ hoàn toàn."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "CNXH không phải mô hình “chỉ có công hữu” hay “chỉ có tư nhân”. Sở hữu công (toàn dân, tập thể) là chủ yếu, nhưng quyền sở hữu tư nhân hợp pháp được bảo đảm và có thể phát triển trong những lĩnh vực phù hợp.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "công hữu",
+    "sở hữu",
+    "phân tích"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH05_0008",
+   "chapter_id": "CH05",
+   "topic": "Động lực xã hội",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Động lực chủ yếu của sự phát triển xã hội theo quan điểm duy vật lịch sử là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Sự phát triển của lực lượng sản xuất, quan hệ sản xuất và trình độ con người."
+    },
+    {
+     "id": "B",
+     "text": "Chỉ là ý chí của cá nhân có tiền."
+    },
+    {
+     "id": "C",
+     "text": "Chỉ là tự nhiên và thời tiết."
+    },
+    {
+     "id": "D",
+     "text": "Chỉ là sự thay đổi ngôn ngữ."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Duy vật lịch sử xem sản xuất - quan hệ sản xuất làm cơ sở, con người và lực lượng sản xuất là chủ thể. Các yếu tố khác có tác động nhưng không thay thế quy luật cơ bản.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "động lực",
+    "duy vật lịch sử"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH05_0009",
+   "chapter_id": "CH05",
+   "topic": "Bình đẳng và địa vị xã hội",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "HARD",
+   "cognitive_level": "ANALYZE",
+   "content": "Về bình đẳng và địa vị xã hội, nhận định nào đúng?",
+   "options": [
+    {
+     "id": "A",
+     "text": "CNXH hướng tới bình đẳng trước pháp luật, xóa bỏ áp bức, bóc lột; còn khác biệt về năng lực, đóng góp và giá trị được tôn trọng, thưởng theo lao động."
+    },
+    {
+     "id": "B",
+     "text": "Bình đẳng là không có khác biệt nào cả, kể cả năng lực và đóng góp."
+    },
+    {
+     "id": "C",
+     "text": "Bình đẳng là chỉ tuyệt đối bình quân mọi thứ."
+    },
+    {
+     "id": "D",
+     "text": "Địa vị xã hội không có tác động đến cơ hội."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Bình đẳng XHCN là bình đẳng về quyền, phẩm giá và cơ hội, kèm thưởng theo lao động và đóng góp; không phải bình quân tuyệt đối. Cần phân biệt bình đẳng pháp lý, bình đẳng xã hội và hiệu quả.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "bình đẳng",
+    "địa vị xã hội",
+    "phân tích"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH05_0010",
+   "chapter_id": "CH05",
+   "topic": "Vận dụng thực tiễn",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "ADVANCED",
+   "cognitive_level": "ANALYZE",
+   "content": "Một khu công nghiệp mở rộng tạo nhiều việc làm, nhưng cũng làm thay đổi cơ cấu lao động. Theo quan điểm về cơ cấu xã hội, hệ quả nào hợp lý nhất?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Cơ cấu giai cấp - tầng lớp có thể biến đổi, cần đào tạo, bảo hiểm và chính sách hỗ trợ lao động để giảm bất lợi."
+    },
+    {
+     "id": "B",
+     "text": "Cơ cấu xã hội không bao giờ thay đổi."
+    },
+    {
+     "id": "C",
+     "text": "Chỉ cần bỏ đào tạo, tăng lương tối đa cho mọi người."
+    },
+    {
+     "id": "D",
+     "text": "Phải loại bỏ lao động tự do để giữ ổn định."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Kinh tế thị trường và công nghiệp hóa làm thay đổi cơ cấu lao động, giai cấp - tầng lớp. Hành động hợp lý là đồng thời phát triển việc làm, đào tạo và bảo vệ lao động, không phủ nhận biến đổi.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "vận dụng",
+    "cơ cấu xã hội",
+    "lao động"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH06_0001",
+   "chapter_id": "CH06",
+   "topic": "Khái niệm dân tộc",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "REMEMBER",
+   "content": "Dân tộc được hiểu là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Cộng đồng các người có quan hệ thống nhất về lịch sử, ngôn ngữ, văn hoá, kinh tế và thường có chủ quyền, lãnh thổ."
+    },
+    {
+     "id": "B",
+     "text": "Nhóm người cùng dân tộc thiểu số, sống ở vùng núi."
+    },
+    {
+     "id": "C",
+     "text": "Nhóm người cùng một gia đình."
+    },
+    {
+     "id": "D",
+     "text": "Nhóm người cùng một môn học."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Dân tộc là cộng đồng có tính thống nhất về lịch sử, ngôn ngữ, văn hoá, kinh tế và thường gắn với lãnh thổ, chủ quyền. Các phương án B, C, D mô tả nhóm hẹp hoặc nhóm khác, không phải khái niệm dân tộc.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "dân tộc",
+    "khái niệm"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH06_0002",
+   "chapter_id": "CH06",
+   "topic": "Cộng đồng các dân tộc",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Cộng đồng các dân tộc Việt Nam được hiểu là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Cộng đồng 55 dân tộc anh em, gắn bó với đất nước, có quan hệ thống nhất về lịch sử, văn hoá và mục tiêu phát triển chung."
+    },
+    {
+     "id": "B",
+     "text": "Tập hợp các dân tộc chỉ sống ở vùng đồng bằng."
+    },
+    {
+     "id": "C",
+     "text": "Tập hợp các người cùng tôn giáo."
+    },
+    {
+     "id": "D",
+     "text": "Tập hợp các người cùng nghề nghiệp."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Việt Nam có 55 dân tộc anh em; “cộng đồng các dân tộc Việt Nam” nhấn mạnh quan hệ thống nhất, bình đẳng, đoàn kết và mục tiêu chung, không phân biệt vùng miền hay tôn giáo.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "dân tộc",
+    "cộng đồng",
+    "55 dân tộc"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH06_0003",
+   "chapter_id": "CH06",
+   "topic": "Chính sách dân tộc",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Chính sách dân tộc của Đảng và Nhà nước ta gồm:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Bình đẳng, đoàn kết, tương trợ, tôn trọng tự do, dân chủ và độc lập, tự chủ của các dân tộc."
+    },
+    {
+     "id": "B",
+     "text": "Phân biệt đối xử, ưu tiên một dân tộc, loại trừ dân tộc khác."
+    },
+    {
+     "id": "C",
+     "text": "Chỉ hỗ trợ dân tộc chiếm đa số."
+    },
+    {
+     "id": "D",
+     "text": "Không có chính sách, chỉ để tự do tự phát."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Chính sách dân tộc hướng tới bình đẳng, đoàn kết, tương trợ, tôn trọng tự do, dân chủ và độc lập của từng dân tộc. Phương án B, C trái với nguyên tắc; D bỏ qua hành động cụ thể.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "dân tộc",
+    "chính sách",
+    "bình đẳng"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH06_0004",
+   "chapter_id": "CH06",
+   "topic": "Đại đoàn kết dân tộc",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Đại đoàn kết dân tộc có vai trò:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Là nhân tố quan trọng, góp phần bảo vệ độc lập, chủ quyền và phát triển đất nước."
+    },
+    {
+     "id": "B",
+     "text": "Là hoạt động chỉ có ý nghĩa văn hóa."
+    },
+    {
+     "id": "C",
+     "text": "Là quan hệ chỉ giữa các chính trị gia."
+    },
+    {
+     "id": "D",
+     "text": "Không ảnh hưởng đến an ninh, kinh tế."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Đại đoàn kết là nền tảng chính trị - xã hội, tạo sức mạnh và đồng thuận cho đấu tranh bảo vệ Tổ quốc và phát triển. Nó ảnh hưởng đến cả an ninh, kinh tế và đời sống.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "dân tộc",
+    "đại đoàn kết"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH06_0005",
+   "chapter_id": "CH06",
+   "topic": "Vấn đề dân tộc ở Việt Nam",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "HARD",
+   "cognitive_level": "ANALYZE",
+   "content": "Nhận định nào phù hợp với đặc thù vấn đề dân tộc ở Việt Nam?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Nhiều dân tộc ít người, vùng khó khăn, biên giới; cần hỗ trợ phát triển và không phân biệt đối xử."
+    },
+    {
+     "id": "B",
+     "text": "Chỉ có một dân tộc, không cần chính sách dân tộc."
+    },
+    {
+     "id": "C",
+     "text": "Chỉ cần xây dựng văn hoá của dân tộc đa số."
+    },
+    {
+     "id": "D",
+     "text": "Không cần quan tâm đến vùng núi và vùng biên giới."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Việt Nam có nhiều dân tộc, trong đó dân tộc ít người và vùng khó khăn cần chính sách hỗ trợ đặc thù; đồng thời phải tôn trọng quyền, văn hoá và tự chủ của từng dân tộc.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "dân tộc",
+    "vấn đề",
+    "chính sách"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH06_0006",
+   "chapter_id": "CH06",
+   "topic": "Khái niệm tôn giáo",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "EASY",
+   "cognitive_level": "REMEMBER",
+   "content": "Tôn giáo được hiểu là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Hệ thống niềm tin, quan niệm về siêu nhiên, lễ nghi, truyền thống và tổ chức của một cộng đồng."
+    },
+    {
+     "id": "B",
+     "text": "Một bộ luật kinh tế quy định tiền tệ."
+    },
+    {
+     "id": "C",
+     "text": "Một phong cách thời trang."
+    },
+    {
+     "id": "D",
+     "text": "Một loại hình thể thao."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Tôn giáo gồm niềm tin, quan niệm về siêu nhiên, thực hành lễ nghi, cộng đồng và truyền thống. Các phương án còn lại không mô tả bản chất của tôn giáo.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "tôn giáo",
+    "khái niệm"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH06_0007",
+   "chapter_id": "CH06",
+   "topic": "Tự do tín ngưỡng",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Quyền tự do tín ngưỡng, tôn giáo được hiểu là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Quyền của công dân tự do chọn, thực hiện và không bị cưỡng bức, phân biệt đối xử về tôn giáo."
+    },
+    {
+     "id": "B",
+     "text": "Quyền của một tôn giáo duy nhất để áp đặt cho người khác."
+    },
+    {
+     "id": "C",
+     "text": "Không có quyền tín ngưỡng, chỉ được im lặng."
+    },
+    {
+     "id": "D",
+     "text": "Quyền của cán bộ chứ không phải công dân."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Tự do tín ngưỡng là quyền của mọi công dân, không phân biệt tôn giáo, kèm nghĩa vụ không cưỡng bức và không phân biệt. Nhà nước tôn trọng, bảo đảm quyền này theo pháp luật.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "tôn giáo",
+    "quyền công dân"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH06_0008",
+   "chapter_id": "CH06",
+   "topic": "Vai trò của tôn giáo",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Vai trò của tôn giáo trong xã hội gồm:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Tham gia đời sống văn hoá, giáo dục, cải tạo xã hội và đóng góp vào bảo vệ độc lập, thống nhất của Tổ quốc."
+    },
+    {
+     "id": "B",
+     "text": "Chỉ mang tính tôn giáo, không liên quan đến xã hội."
+    },
+    {
+     "id": "C",
+     "text": "Chỉ có vai trò kinh tế, không có vai trò văn hoá."
+    },
+    {
+     "id": "D",
+     "text": "Phải thay thế Nhà nước và pháp luật."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Tôn giáo ảnh hưởng đến văn hoá, giáo dục, đạo đức và đời sống xã hội; các thế lực tôn giáo có thể tham gia bảo vệ Tổ quốc. Tôn giáo không thay thế Nhà nước, pháp luật và quyền làm chủ.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "tôn giáo",
+    "vai trò"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH06_0009",
+   "chapter_id": "CH06",
+   "topic": "Quan hệ tôn giáo - Nhà nước",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Quan hệ giữa tôn giáo và Nhà nước ở Việt Nam là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Nhà nước tôn trọng, bảo đảm tự do tín ngưỡng, không tuyên thệ với tôn giáo nào, không cưỡng bức; quản lý hoạt động tôn giáo theo pháp luật."
+    },
+    {
+     "id": "B",
+     "text": "Nhà nước chỉ ủng hộ một tôn giáo và cấm tôn giáo khác."
+    },
+    {
+     "id": "C",
+     "text": "Tôn giáo nắm quyền lãnh đạo Nhà nước."
+    },
+    {
+     "id": "D",
+     "text": "Nhà nước cấm mọi hoạt động tôn giáo."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Việt Nam công nhận tự do tín ngưỡng, tôn giáo; Nhà nước không tuyên thệ với tôn giáo nào, không cưỡng bức, nhưng quản lý theo pháp luật để bảo đảm trật tự, an ninh và quyền lợi chung.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "tôn giáo",
+    "Nhà nước",
+    "tự do tín ngưỡng"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH06_0010",
+   "chapter_id": "CH06",
+   "topic": "Vận dụng thực tiễn",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "ADVANCED",
+   "cognitive_level": "APPLY",
+   "content": "Một địa phương có nhiều tôn giáo, dễ phát sinh hiểu lầm về không gian sinh hoạt. Biện pháp phù hợp nhất là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Tôn trọng quyền tự do tín ngưỡng, công khai quy định, tạo không gian và kênh đối thoại, xử lý tranh chấp theo pháp luật."
+    },
+    {
+     "id": "B",
+     "text": "Không cho phép mọi hoạt động tôn giáo để tránh xung đột."
+    },
+    {
+     "id": "C",
+     "text": "Chỉ phục vụ một tôn giáo, ưu tiên không gian của họ."
+    },
+    {
+     "id": "D",
+     "text": "Không cần quy định, để tự do hoàn toàn không giới hạn."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Cân bằng giữa tự do tín ngưỡng và trật tự công cộng cần quy định rõ, không gian phù hợp, đối thoại và xử lý tranh chấp theo pháp luật. Phương án B, C, D đều gây phân biệt hoặc mất kiểm soát.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "vận dụng",
+    "tôn giáo",
+    "địa phương"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH07_0001",
+   "chapter_id": "CH07",
+   "topic": "Khái niệm gia đình",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "EASY",
+   "cognitive_level": "REMEMBER",
+   "content": "Gia đình được hiểu là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Cộng đồng các người gắn bó với nhau bởi quan hệ hôn nhân, họ hàng, nuôi dưỡng và chia sẻ trách nhiệm trong sinh hoạt, nuôi dưỡng, giáo dục."
+    },
+    {
+     "id": "B",
+     "text": "Tập hợp những người cùng sống trong một ngôi nhà, không cần quan hệ hôn nhân hay họ hàng."
+    },
+    {
+     "id": "C",
+     "text": "Nhóm người cùng làm việc trong một công ty."
+    },
+    {
+     "id": "D",
+     "text": "Nhóm người cùng học một trường."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Gia đình là cộng đồng gắn bó bằng quan hệ hôn nhân, họ hàng và trách nhiệm nuôi dưỡng, giáo dục. Phương án B mô tả “nhà” nhưng không nhất thiết là gia đình; C, D là tổ chức khác.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "gia đình",
+    "khái niệm"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH07_0002",
+   "chapter_id": "CH07",
+   "topic": "Chức năng của gia đình",
+   "type": "MULTIPLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Chức năng cơ bản của gia đình gồm:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Sinh sản, nuôi dưỡng và tái tạo con người."
+    },
+    {
+     "id": "B",
+     "text": "Giáo dục, nuôi dạy và hình thành nhân cách, lối sống."
+    },
+    {
+     "id": "C",
+     "text": "Bảo vệ, chăm sóc và chia sẻ trách nhiệm trong sinh hoạt."
+    },
+    {
+     "id": "D",
+     "text": "Chỉ cung cấp vật chất cho thị trường lao động."
+    }
+   ],
+   "correct_answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "explanation": "Gia đình có chức năng sinh sản - tái tạo, giáo dục - nhân cách, bảo vệ - chăm sóc và sinh hoạt. Phương án D thu hẹp chức năng, coi gia đình chỉ như đơn vị lao động.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "gia đình",
+    "chức năng",
+    "đa lựa chọn"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH07_0003",
+   "chapter_id": "CH07",
+   "topic": "Mô hình gia đình",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Mô hình gia đình hiện đại được coi là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Gia đình mở, bình đẳng, chia sẻ trách nhiệm, tôn trọng quyền và sự tự chủ của các thành viên."
+    },
+    {
+     "id": "B",
+     "text": "Gia đình độc đoán, người trụ sở quyết định tuyệt đối."
+    },
+    {
+     "id": "C",
+     "text": "Gia đình chỉ có vai trò sinh sản."
+    },
+    {
+     "id": "D",
+     "text": "Gia đình không có trách nhiệm với con cái."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Gia đình hiện đại đề cao bình đẳng, chia sẻ trách nhiệm, tôn trọng quyền riêng tư và sự phát triển của từng thành viên, đồng thời giữ trách nhiệm chung. Không phải mọi gia đình thay đổi giống nhau, nhưng hướng chung là bình đẳng và hài hòa.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "gia đình",
+    "mô hình",
+    "thay đổi"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH07_0004",
+   "chapter_id": "CH07",
+   "topic": "Quan hệ vợ chồng",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Quan hệ vợ chồng theo pháp luật và giá trị XHCN được nhấn mạnh:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Bình đẳng, tôn trọng, trách nhiệm, trung thành và cùng chia sẻ công việc, chi phí."
+    },
+    {
+     "id": "B",
+     "text": "Một bên nắm quyền quyết định tuyệt đối."
+    },
+    {
+     "id": "C",
+     "text": "Không cần trao đổi, chỉ lo riêng."
+    },
+    {
+     "id": "D",
+     "text": "Chỉ cần tuân thủ pháp luật, không cần tôn trọng."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Vợ chồng bình đẳng, tôn trọng, trách nhiệm và trung thành; chia sẻ công việc, chi phí và quyết định. Các phương án còn lại trái với nguyên tắc hôn nhân và gia đình.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "vợ chồng",
+    "bình đẳng"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH07_0005",
+   "chapter_id": "CH07",
+   "topic": "Quan hệ cha mẹ - con cái",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Vai trò của cha mẹ đối với con cái là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Chăm sóc, nuôi dưỡng, giáo dục, bảo vệ và tạo điều kiện để con phát triển tự chủ."
+    },
+    {
+     "id": "B",
+     "text": "Quyền lực tuyệt đối, không cần lắng nghe con."
+    },
+    {
+     "id": "C",
+     "text": "Không có trách nhiệm sau khi con trưởng thành."
+    },
+    {
+     "id": "D",
+     "text": "Chỉ lo vật chất, không cần giáo dục."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Cha mẹ có trách nhiệm nuôi dưỡng, giáo dục, bảo vệ và đồng hành; con cái có quyền được chăm sóc và học tập. Quyền lực của cha mẹ phải gắn với trách nhiệm và sự tôn trọng.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "cha mẹ",
+    "con cái",
+    "giáo dục"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH07_0006",
+   "chapter_id": "CH07",
+   "topic": "Luật Hôn nhân và gia đình",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "REMEMBER",
+   "content": "Nguyên tắc hôn nhân theo Luật Hôn nhân và gia đình gồm:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Tự nguyện, một vợ một chồng, vợ chồng bình đẳng, không cưỡng ép, tảo hôn."
+    },
+    {
+     "id": "B",
+     "text": "Cưỡng ép, đa thê, tảo hôn."
+    },
+    {
+     "id": "C",
+     "text": "Tự nguyện nhưng được phép đa thê."
+    },
+    {
+     "id": "D",
+     "text": "Không cần tuân thủ điều kiện tuổi và đồng thuận."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Luật Hôn nhân và gia đình quy định hôn nhân tự nguyện, một vợ một chồng, vợ chồng bình đẳng, không cưỡng ép, bảo đảm độ tuổi tối thiểu. Các phương án B, C, D vi phạm nguyên tắc pháp luật.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "luật",
+    "hôn nhân",
+    "gia đình"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH07_0007",
+   "chapter_id": "CH07",
+   "topic": "Chuyển đổi mô hình gia đình",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Yếu tố nào thúc đẩy chuyển đổi mô hình gia đình hiện nay?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Đô thị hóa, thay đổi cơ cấu việc làm, khoa học - công nghệ, giáo dục và thay đổi vai trò giới."
+    },
+    {
+     "id": "B",
+     "text": "Chỉ là sự thay đổi thời trang."
+    },
+    {
+     "id": "C",
+     "text": "Chỉ là suy giảm giáo dục."
+    },
+    {
+     "id": "D",
+     "text": "Không có yếu tố nào."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Cơ cấu gia đình biến đổi do đô thị hóa, lao động, khoa học công nghệ, giáo dục và bình đẳng giới. Đây là nhân tố xã hội - kinh tế, không phải yếu tố tâm lý đơn thuần.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "gia đình",
+    "thay đổi",
+    "đô thị hóa"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH07_0008",
+   "chapter_id": "CH07",
+   "topic": "Bạo lực gia đình",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "HARD",
+   "cognitive_level": "ANALYZE",
+   "content": "Về bạo lực gia đình, nhận định nào đúng?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Bạo lực gia đình là hành vi xâm hại, cần được phát hiện, ngăn chặn, can thiệp và bảo vệ nạn nhân; không thể chấp nhận."
+    },
+    {
+     "id": "B",
+     "text": "Bạo lực gia đình là chuyện riêng, Nhà nước không can thiệp."
+    },
+    {
+     "id": "C",
+     "text": "Bạo lực chỉ xảy ra ở gia đình nghèo."
+    },
+    {
+     "id": "D",
+     "text": "Tranh luận nhỏ cũng gọi là bạo lực và phải xử lý như tội phạm."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Bạo lực gia đình cần được ngăn chặn, can thiệp và bảo vệ nạn nhân, đồng thời xử lý theo pháp luật. Không quy mọi tranh luận là bạo lực; cần phân biệt mức độ, tính chất và hậu quả.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "bạo lực gia đình",
+    "pháp luật",
+    "phân tích"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH07_0009",
+   "chapter_id": "CH07",
+   "topic": "Vai trò của gia đình",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Vai trò của gia đình trong xã hội CNXH là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Là tế bào cơ bản của xã hội, tái tạo con người, giáo dục, duy trì nề nếp và góp phần xây dựng văn hoá, dân chủ."
+    },
+    {
+     "id": "B",
+     "text": "Là tổ chức chỉ có vai trò kinh tế."
+    },
+    {
+     "id": "C",
+     "text": "Là cơ quan chính trị có quyền lãnh đạo."
+    },
+    {
+     "id": "D",
+     "text": "Không có vai trò trong xã hội."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Gia đình là tế bào cơ bản, tái tạo con người và trao truyền nếp văn hoá; đồng thời góp phần giáo dục, dân chủ và an sinh. Đây là vai trò xã hội rộng, không chỉ là quan hệ kinh tế.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "gia đình",
+    "vai trò",
+    "xã hội"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH07_0010",
+   "chapter_id": "CH07",
+   "topic": "Vận dụng thực tiễn",
+   "type": "SINGLE_CHOICE",
+   "difficulty": "ADVANCED",
+   "cognitive_level": "APPLY",
+   "content": "Một gia đình nhiều thế hệ sống chung, có khác biệt về lối sống. Cách xử lý phù hợp nhất là:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Thỏa thuận quy tắc sinh hoạt, tôn trọng không gian và quyền riêng tư, chia sẻ trách nhiệm."
+    },
+    {
+     "id": "B",
+     "text": "Một người quyết định tuyệt đối, không lắng nghe."
+    },
+    {
+     "id": "C",
+     "text": "Phân ly ngay lập tức mà không trao đổi."
+    },
+    {
+     "id": "D",
+     "text": "Giữ im lặng, không thỏa thuận."
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Gia đình nhiều thế hệ cần thỏa thuận, tôn trọng khác biệt và chia sẻ trách nhiệm. Cách tiếp cận hợp lý là đối thoại, quy tắc rõ ràng và tôn trọng quyền riêng tư.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "vận dụng",
+    "gia đình",
+    "gia đình mở"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH01_0011",
+   "chapter_id": "CH01",
+   "topic": "Sự ra đời",
+   "type": "TRUE_FALSE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Chủ nghĩa xã hội khoa học ra đời gắn với sự ra đời của chế độ công nghiệp hóa (CNTB) và với C. Mác - Ph. Ăngghen, thể hiện qua Tuyên ngôn của Đảng Cộng sản (1848).",
+   "options": [
+    {
+     "id": "TRUE",
+     "text": "Đúng"
+    },
+    {
+     "id": "FALSE",
+     "text": "Sai"
+    }
+   ],
+   "correct_answer": [
+    "TRUE"
+   ],
+   "explanation": "CNXH khoa học ra đời cùng CNTB và trên cơ sở phép thử thực tiễn; Tuyên ngôn của Đảng Cộng sản (1848) là dấu mốc khai sinh. Vì vậy phát biểu này đúng.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "sự ra đời",
+    "đúng sai"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH03_0011",
+   "chapter_id": "CH03",
+   "topic": "Thời kỳ quá độ",
+   "type": "FILL_BLANK",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "REMEMBER",
+   "content": "Thời kỳ quá độ lên CNXH là quá trình từ khi ______ giành chính quyền đến khi xây dựng xong nền xã hội chủ nghĩa.",
+   "options": [
+    {
+     "id": "A",
+     "text": "liên minh công - nông - trí thức và giai cấp công nhân"
+    },
+    {
+     "id": "B",
+     "text": "giai cấp tư sản và đế quốc"
+    },
+    {
+     "id": "C",
+     "text": "giai cấp nông dân và địa chủ"
+    },
+    {
+     "id": "D",
+     "text": "giai cấp tiểu tư sản và trí thức"
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Thời kỳ quá độ bắt đầu khi khối liên minh công - nông - trí thức (và giai cấp công nhân) giành chính quyền, kết thúc khi CNXH được xây dựng xong trên thực tiễn.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "thời kỳ quá độ",
+    "điền khuyết"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH05_0011",
+   "chapter_id": "CH05",
+   "topic": "Khái niệm giai cấp",
+   "type": "FILL_BLANK",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Giai cấp được xác định chủ yếu bởi quan hệ với ______ tư liệu sản xuất.",
+   "options": [
+    {
+     "id": "A",
+     "text": "sở hữu, quản lý và lao động"
+    },
+    {
+     "id": "B",
+     "text": "sinh hoạt và học tập"
+    },
+    {
+     "id": "C",
+     "text": "cư trú và đi lại"
+    },
+    {
+     "id": "D",
+     "text": "sở thích và phong cách sống"
+    }
+   ],
+   "correct_answer": [
+    "A"
+   ],
+   "explanation": "Giai cấp gắn với quan hệ sở hữu, quản lý và lao động về tư liệu sản xuất. Các tiêu chí còn lại mô tả nhóm xã hội hoặc tầng lớp, không phải cơ sở xác định giai cấp.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "giai cấp",
+    "điền khuyết"
+   ],
+   "status": "ACTIVE"
+  },
+  {
+   "id": "CNXHKH_CH06_0011",
+   "chapter_id": "CH06",
+   "topic": "Quan hệ tôn giáo - Nhà nước",
+   "type": "TRUE_FALSE",
+   "difficulty": "MEDIUM",
+   "cognitive_level": "UNDERSTAND",
+   "content": "Ở Việt Nam, Nhà nước tuyên thệ với một tôn giáo và cấm các tôn giáo khác hoạt động.",
+   "options": [
+    {
+     "id": "TRUE",
+     "text": "Đúng"
+    },
+    {
+     "id": "FALSE",
+     "text": "Sai"
+    }
+   ],
+   "correct_answer": [
+    "FALSE"
+   ],
+   "explanation": "Nhà nước Việt Nam tôn trọng, bảo đảm tự do tín ngưỡng, tôn giáo; không tuyên thệ với tôn giáo nào, không cấm tôn giáo khác và không cưỡng bức. Quy định tôn giáo theo pháp luật để bảo đảm trật tự và quyền lợi chung.",
+   "source_refs": [
+    "SRC001"
+   ],
+   "verification_status": "VERIFIED_TEXTBOOK",
+   "tags": [
+    "tôn giáo",
+    "đúng sai"
+   ],
+   "status": "ACTIVE"
+  }
+ ]
+}

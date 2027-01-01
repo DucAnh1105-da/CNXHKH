@@ -32,10 +32,28 @@ valid_diff = {"EASY", "MEDIUM", "HARD", "ADVANCED"}
 valid_levels = {"REMEMBER", "UNDERSTAND", "APPLY", "ANALYZE"}
 valid_status = {"VERIFIED_OFFICIAL", "VERIFIED_TEXTBOOK", "VERIFIED_MULTI_SOURCE", "NEEDS_REVIEW", "UNVERIFIED", "CONFLICTED"}
 
-check(len(qs) == 74, f"expected 74 questions, found {len(qs)}")
+check(len(qs) >= 74, f"expected at least 74 questions, found {len(qs)}")
 ids = [q["id"] for q in qs]
 check(len(ids) == len(set(ids)), "duplicate question ids")
 check(len({q["content"] for q in qs}) == len(qs), "duplicate question contents")
+
+backup_path = os.path.join(ROOT, "data/external/questions_before_external.json")
+check(os.path.exists(backup_path), "missing backup of the original 74 questions")
+if os.path.exists(backup_path):
+    old = json.load(open(backup_path, encoding="utf-8"))["questions"]
+    check(len(old) == 74, f"backup should contain 74 questions, found {len(old)}")
+    old_ids = {q["id"] for q in old}
+    cur_ids = {q["id"] for q in qs}
+    check(old_ids <= cur_ids, f"missing original questions: {len(old_ids - cur_ids)}")
+
+check(any(s["id"] == "SRC004" for s in sources), "missing SRC004 (450-question bank)")
+check(any(s["id"] == "SRC005" for s in sources), "missing SRC005 (150-question bank)")
+pending_path = os.path.join(ROOT, "data/external/pending_review_150.json")
+check(os.path.exists(pending_path), "missing pending_review_150.json")
+if os.path.exists(pending_path):
+    pending = json.load(open(pending_path, encoding="utf-8"))["questions"]
+    check(len(pending) == 150, f"pending should contain 150 questions, found {len(pending)}")
+    check(all(len(q["correct_answer"]) == 0 for q in pending), "pending questions must not have answers")
 
 for q in qs:
     if q["chapter_id"] not in chapter_ids:

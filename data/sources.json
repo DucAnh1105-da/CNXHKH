@@ -1,32 +1,50 @@
 {
-  "schema_version": "1.0",
-  "sources": [
-    {
-      "id": "SRC001",
-      "title": "Giáo trình Chủ nghĩa xã hội khoa học (Bộ Giáo dục và Đào tạo, bản sửa chữa 2019), 166 trang",
-      "type": "textbook",
-      "author": "Ban Chỉ đạo biên soạn giáo trình các môn Lý luận chính trị",
-      "url": "",
-      "reliability": "HIGH",
-      "notes": "Nguồn chuẩn cho nội dung lý thuyết và đối chiếu 74 câu hỏi."
-    },
-    {
-      "id": "SRC002",
-      "title": "Playlist YouTube: CHỦ NGHĨA XÃ HỘI KHOA HỌC (Elevate Media / SCIENTIFIC SOCIALISM)",
-      "type": "video",
-      "author": "Elevate Media; SCIENTIFIC SOCIALISM",
-      "url": "https://www.youtube.com/playlist?list=PLMu6BBxGFAG41OqE4nLc825QEO7Zo6gWm",
-      "reliability": "MEDIUM",
-      "notes": "25 video; metadata lấy bằng yt-dlp 2026-12-27. Một số video bằng tiếng Anh."
-    },
-    {
-      "id": "SRC003",
-      "title": "Ngân hàng câu hỏi CNXHKH (74 câu) do người dùng xây dựng, đã đối chiếu giáo trình 2019",
-      "type": "question_bank",
-      "author": "Người dùng",
-      "url": "",
-      "reliability": "MEDIUM",
-      "notes": "Giữ nguyên nội dung; cập nhật trạng thái VERIFIED_TEXTBOOK và nguồn SRC001."
-    }
-  ]
+ "schema_version": "1.0",
+ "sources": [
+  {
+   "id": "SRC001",
+   "title": "Giáo trình Chủ nghĩa xã hội khoa học (Bộ Giáo dục và Đào tạo, bản sửa chữa 2019), 166 trang",
+   "type": "textbook",
+   "author": "Ban Chỉ đạo biên soạn giáo trình các môn Lý luận chính trị",
+   "url": "",
+   "reliability": "HIGH",
+   "notes": "Nguồn chuẩn cho nội dung lý thuyết và đối chiếu 74 câu hỏi."
+  },
+  {
+   "id": "SRC002",
+   "title": "Playlist YouTube: CHỦ NGHĨA XÃ HỘI KHOA HỌC (Elevate Media / SCIENTIFIC SOCIALISM)",
+   "type": "video",
+   "author": "Elevate Media; SCIENTIFIC SOCIALISM",
+   "url": "https://www.youtube.com/playlist?list=PLMu6BBxGFAG41OqE4nLc825QEO7Zo6gWm",
+   "reliability": "MEDIUM",
+   "notes": "25 video; metadata lấy bằng yt-dlp 2026-12-27. Một số video bằng tiếng Anh."
+  },
+  {
+   "id": "SRC003",
+   "title": "Ngân hàng câu hỏi CNXHKH (74 câu) do người dùng xây dựng, đã đối chiếu giáo trình 2019",
+   "type": "question_bank",
+   "author": "Người dùng",
+   "url": "",
+   "reliability": "MEDIUM",
+   "notes": "Giữ nguyên nội dung; cập nhật trạng thái VERIFIED_TEXTBOOK và nguồn SRC001."
+  },
+  {
+   "id": "SRC004",
+   "title": "Ngân hàng câu hỏi trắc nghiệm 450 câu (Năm 2024) — Google Drive, thư mục [SP1035] Chủ nghĩa Xã hội khoa học",
+   "type": "question_bank",
+   "author": "Ngân hàng câu hỏi môn Chủ nghĩa xã hội khoa học (nguồn Google Drive do người dùng cung cấp)",
+   "url": "https://drive.google.com/drive/folders/1t8Rfcw60TlJzNqqDBq1YmaT39HqdSU9R",
+   "reliability": "MEDIUM",
+   "notes": "449 câu trong file, có đáp án theo chương; 16 trùng nội dung trong nguồn và 1 trùng ngân hàng 74 đã được loại khỏi phần tích hợp. Trạng thái mới: NEEDS_REVIEW (chưa đối chiếu giáo trình 2019)."
+  },
+  {
+   "id": "SRC005",
+   "title": "Tuyển tập - 150 câu hỏi ngân hàng đề — Google Drive, thư mục Trắc Nghiệm + Ôn Tập",
+   "type": "question_bank",
+   "author": "Ngân hàng câu hỏi môn Chủ nghĩa xã hội khoa học (nguồn Google Drive do người dùng cung cấp)",
+   "url": "https://drive.google.com/drive/folders/127D-5LAtuToqLVlL98KKeOPNwMBgZbeS",
+   "reliability": "MEDIUM",
+   "notes": "150 câu, không có đáp án; để trong pending_review_150.json, chưa tích hợp vào ngân hàng hoạt động."
+  }
+ ]
 }

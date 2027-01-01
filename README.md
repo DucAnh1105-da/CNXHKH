@@ -8,7 +8,7 @@ Nền tảng học trực tuyến cho môn **Chủ nghĩa xã hội khoa học**
 
 - **Lý thuyết**: 7 chương, 21 mục, mỗi mục 10 phần (định nghĩa, cơ sở, bối cảnh, đặc điểm, phân loại, luận điểm, quan hệ, ý nghĩa, ví dụ, lỗi thường gặp), tóm tắt chương, bảng khái niệm, dòng thời gian, ghi chú thi. Có tìm kiếm, đánh dấu hoàn thành, đọc/collapse.
 - **Video**: 25 video từ playlist YouTube được cung cấp, gán chương/mục, phát xem trực tiếp, đánh dấu đã xem, điều hướng trước/sau.
-- **Ngân hàng câu hỏi**: 74 câu (62 single, 7 multiple, 2 true/false, 2 fill-in-the-blank, 1 short-answer), lọc theo chương/chủ đề/độ khó/loại/trạng thái, đánh dấu, xem đáp án + giải thích + nguồn. Trộn phương án an toàn (đáp án đúng được map theo vị trí sau khi trộn).
+- **Ngân hàng câu hỏi**: 463 câu (74 câu gốc + 389 câu nhập từ ngân hàng 450 PDF; 6 true/false, 7 multiple, 2 fill-in-the-blank, 1 short-answer, phần còn lại single). 150 câu từ tuyển tập 150 PDF để `pending_review_150.json` (không có đáp án), 16 câu lỗi trích xuất trong `repair_needed_450.json`. Lọc theo chương/chủ đề/độ khó/loại/trạng thái, đánh dấu, xem đáp án + giải thích + nguồn, trộn phương án an toàn.
 - **Luyện tập**: theo chương/chủ đề/độ khó/loại/ngẫu nhiên/câu sai/câu đã đánh dấu; phản hồi ngay hoặc cuối bài; đồng hồ tùy chọn; lưu lượt làm, câu sai, cập nhật mastery (đúng ≥ sai).
 - **Thi thử**: cấu hình số câu/thời gian/chương, trộn câu và phương án, đồng hồ tự động nộp, đánh dấu xem lại, điều hướng, chấm tự động, kết quả chi tiết từng câu, không lộ đáp án trước khi nộp.
 - **Danh sách câu sai / đánh dấu / thống kê**: luyện lại câu sai, mastery theo chủ đề, thống kê theo chương, đề xuất ôn tập.
@@ -80,12 +80,22 @@ Không bịa URL/tên tài liệu/đáp án. Nội dung do người dùng cung c
 
 ## Triển khai GitHub Pages
 
-1. Push repository lên GitHub (public hoặc Pages-enabled).
-2. Workflow `.github/workflows/deploy-pages.yml` build và deploy bằng `actions/upload-pages-artifact` + `actions/deploy-pages`.
-3. Trong Settings → Pages, chọn Source: **GitHub Actions** (nếu chưa bật).
-4. Mở URL công bố, kiểm tra Dashboard/Lý thuyết/Luyện tập/Thi thử.
+Bản live: **https://ducanh1105-da.github.io/CNXHKH/** (Pages source: branch `main`, path `/`, build legacy).
+
+- Toàn bộ tệp tĩnh được đẩy lên nhánh `main`; Pages build và phục vụ tự động.
+- File `.github/workflows/deploy-pages.yml` có trong project; khi dùng git push thường, workflow này có thể thay cơ chế branch bằng Actions (`actions/deploy-pages`).
+- Không cần build/bundling; mở trực tiếp `index.html` qua HTTP server hoặc Pages.
+
+Nếu sau này thêm tệp trong thư mục ẩn `.github`, dùng git push (không dùng Contents API) để tránh lỗi tạo thư mục ẩn.
 
 Tệp `data/` là tĩnh; không dùng Google Sheets làm nguồn công khai. Tương lai có thể đồng bộ qua Apps Script tách riêng, không ảnh hưởng engine khi mất mạng.
+
+## Nhập nguồn ngoài (2027-01-01)
+
+- Ngân hàng 450 PDF (90 trang): trích xuất 449 câu; 389 câu tích hợp (NEEDS_REVIEW — có đáp án nguồn, chưa đối chiếu giáo trình 2019); 16 câu lỗi trích xuất để `data/external/repair_needed_450.json`; 44 câu trùng (15 EXACT, 29 SEMANTIC) bị loại, giữ câu cũ.
+- Tuyển tập 150 PDF: 150 câu không có đáp án, để `data/external/pending_review_150.json` (114 NEW, 28 RELATED, 7 SEMANTIC, 1 EXACT), chưa tích hợp.
+- Báo cáo: `reports/external_import_report.md`; đối chiếu: `reports/external_comparison_450.csv` (449 dòng) và `external_comparison_150.csv` (150 dòng).
+- Nguồn: SRC004 (450 PDF) và SRC005 (150 PDF) trong `data/sources.json`; không ghi đè SRC001–003. Chưa push/deploy theo yêu cầu.
 
 ## Hạn chế
 
