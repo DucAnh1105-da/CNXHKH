@@ -25,7 +25,7 @@ Lưu ý: 427 câu được gắn nhãn đối chiếu giáo trình K-2021 mirror
 - Workflow `Verify` chạy trên `main` tại commit `a534dc5820f5e2fb76d59fe39b69c4b76ee0d89c`: **completed / success**.
 - GitHub Pages build/deployment cùng commit: **completed / success**.
 - Workflow xác minh chạy `npm run verify`; chi tiết test thuộc log của run tương ứng.
-- Pull request #8, commit `b795b7dac8162c69f7008145de42c20414dffaad`: workflow run #52 **completed / success** sau khi bổ sung kiểm tra liên kết video hai chiều.
+- Pull request #8, commit cuối `a2160454b8b30063a97afd4096d8c1070ce0ffb9`: workflow run #55 **completed / success**; `npm run verify` passed, gồm **23/23 Node tests** và validator dữ liệu/video.
 
 ## 3. Các sửa lỗi UX đã có trên main
 
