@@ -117,6 +117,42 @@
       "url": "https://vanban.chinhphu.vn/?classid=1&docid=207711&pageid=27160",
       "reliability": "HIGH",
       "notes": "Luật ban hành ngày 14/11/2022, có hiệu lực từ ngày 01/07/2023; thay thế luật năm 2007."
+    },
+    {
+      "id": "SRC014",
+      "title": "Tư tưởng Hồ Chí Minh về độc lập dân tộc gắn liền với chủ nghĩa xã hội",
+      "type": "official_research",
+      "author": "Cổng thông tin Hồ Chí Minh",
+      "url": "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/noi-dung-tu-tuong-dao-duc/tu-tuong-ho-chi-minh-ve-doc-lap-dan-toc-gan-lien-voi-chu-nghia-xa-hoi-23",
+      "reliability": "HIGH",
+      "notes": "Nguồn chính thức về con đường giải phóng dân tộc theo cách mạng vô sản, độc lập dân tộc gắn liền với chủ nghĩa xã hội và nội dung giải phóng con người."
+    },
+    {
+      "id": "SRC015",
+      "title": "Chủ tịch Hồ Chí Minh: Tự do cho đồng bào tôi, độc lập cho Tổ quốc tôi",
+      "type": "official_museum_source",
+      "author": "Bảo tàng Hồ Chí Minh",
+      "url": "https://baotanghochiminh.vn/chu-tich-ho-chi-minh-tu-do-cho-dong-bao-toi-doc-lap-cho-to-quoc-toi.htm",
+      "reliability": "HIGH",
+      "notes": "Nguồn bảo tàng trích dẫn chính xác câu nói và dẫn chiếu Hồ Chí Minh: Biên niên tiểu sử, tập 1, trang 112."
+    },
+    {
+      "id": "SRC016",
+      "title": "Di sản Hồ Chí Minh trong thời đại ngày nay – tư tưởng về đoàn kết dân tộc",
+      "type": "official_party_archive",
+      "author": "Cổng Tư liệu - Văn kiện Đảng Cộng sản Việt Nam",
+      "url": "https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/book/sach-chinh-tri/di-san-ho-chi-minh-trong-thoi-dai-ngay-nay-ky-yeu-hoi-thao-khoa-hoc-quoc-te-ky-niem-120-nam-ngay-sinh-chu-265",
+      "reliability": "HIGH",
+      "notes": "Nguồn học thuật trên cổng tư liệu Đảng ghi rõ người dân tộc lớn dễ mắc bệnh kiêu ngạo, cán bộ và nhân dân địa phương có thể tự ti vì là dân tộc nhỏ."
+    },
+    {
+      "id": "SRC017",
+      "title": "Thông cáo báo chí kết quả sơ bộ Tổng điều tra Dân số và Nhà ở năm 2019",
+      "type": "official_statistics",
+      "author": "Tổng cục Thống kê Việt Nam",
+      "url": "https://www.gso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/10/thong-cao-bao-chi-ket-qua-so-bo-tong-dieu-tra-dan-so-va-nha-o-nam-2019/",
+      "reliability": "HIGH",
+      "notes": "Nguồn thống kê chính thức: người dân tộc Kinh chiếm 85,3%, người thuộc các dân tộc khác chiếm 14,7% tổng dân số."
     }
   ]
 }
