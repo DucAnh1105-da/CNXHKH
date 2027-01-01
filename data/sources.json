@@ -198,6 +198,87 @@
       "url": "https://btllang.mod.gov.vn/tin-tuc/tin-tong-hop/11102-tu-tuong-ho-chi-minh-ve-ban-chat-nha-nuoc-dan-chu-cua-nhan-dan-do-nhan-dan-vi-nhan-dan.html?showall=1",
       "reliability": "HIGH",
       "notes": "Dẫn lại bài “Đạo đức công dân” của Hồ Chí Minh, có nguyên văn câu về quyền lợi làm chủ và nghĩa vụ làm tròn bổn phận công dân."
+    },
+    {
+      "id": "SRC023",
+      "title": "Gracchus Babeuf and the Conspiracy of the Equals",
+      "type": "historical_research",
+      "author": "Marxists Internet Archive; based on Philippe Buonarroti",
+      "url": "https://www.marxists.org/history/france/revolution/conspiracy-equals/",
+      "reliability": "MEDIUM",
+      "notes": "Mô tả Babeuf và phong trào Bình đẳng: mục tiêu khởi nghĩa quần chúng bình dân và thiết lập một nền chuyên chính cách mạng trong giai đoạn chuyển tiếp; đối chiếu với nghiên cứu lịch sử của Đại học Sheffield."
+    },
+    {
+      "id": "SRC024",
+      "title": "The first industrial crisis of 1825",
+      "type": "economic_history",
+      "author": "International Monetary Fund; Open University; Economics Institute of the USSR",
+      "url": "https://www.openstax.marxists.info/subject/economy/authors/pe/pe-ch17.htm",
+      "reliability": "HIGH",
+      "notes": "Nguồn lịch sử kinh tế nêu cuộc khủng hoảng công nghiệp đầu tiên bao trùm toàn bộ nền kinh tế Anh bùng nổ năm 1825; đối chiếu với IMF và Open University."
+    },
+    {
+      "id": "SRC025",
+      "title": "Về hệ thống khái niệm cơ bản trong nghiên cứu biến đổi cơ cấu xã hội ở Việt Nam hiện nay",
+      "type": "official_academic",
+      "author": "Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam",
+      "url": "https://m.mattran.org.vn/hoi-dong-tu-van/ve-he-thong-khai-niem-co-ban-trong-nghien-cuu-bien-doi-co-cau-xa-hoi-o-viet-nam-hien-nay-9522.html",
+      "reliability": "HIGH",
+      "notes": "Định nghĩa cơ cấu xã hội - nghề nghiệp là hệ quả của phát triển sản xuất, ngành nghề và phân công lao động xã hội."
+    },
+    {
+      "id": "SRC026",
+      "title": "Pháp lệnh số 21/2004/PL-UBTVQH11 về tín ngưỡng, tôn giáo",
+      "type": "legal_document",
+      "author": "Ủy ban Thường vụ Quốc hội",
+      "url": "https://chinhphu.vn/default.aspx?docid=80644&pageid=27160",
+      "reliability": "HIGH",
+      "notes": "Định nghĩa tổ chức tôn giáo là tập hợp người cùng tin theo hệ thống giáo lý, giáo luật, lễ nghi và tổ chức theo cơ cấu nhất định."
+    },
+    {
+      "id": "SRC027",
+      "title": "The Origin of the Family, Private Property and the State",
+      "type": "primary_text",
+      "author": "Friedrich Engels",
+      "url": "https://www.gutenberg.org/cache/epub/33111/pg33111-images.html",
+      "reliability": "HIGH",
+      "notes": "Văn bản kinh điển được dùng để đối chiếu các hình thức gia đình huyết tộc, Punaluan, dòng dõi theo mẹ và sự chuyển biến sang gia đình một vợ một chồng. Đây là nguồn bổ trợ ngoài phạm vi trình bày trực tiếp của Chương 7 giáo trình K-2021."
+    },
+    {
+      "id": "SRC028",
+      "title": "Questions and Answers – 2019 Population and Housing Census",
+      "type": "official_statistics",
+      "author": "Tổng cục Thống kê Việt Nam",
+      "url": "https://datacollection.nso.gov.vn/tongcucthongke/questions-and-answers-2019-population-and-housing-census",
+      "reliability": "HIGH",
+      "notes": "Định nghĩa đơn vị hộ trong Tổng điều tra dân số: có thể là một người hoặc nhóm người ăn ở cùng nhau, không nhất thiết có quan hệ huyết thống."
+    },
+    {
+      "id": "SRC029",
+      "title": "Nationalism and Ethnicity: North America",
+      "type": "academic_reference",
+      "author": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/nationalism-and-ethnicity-north-america",
+      "reliability": "MEDIUM",
+      "notes": "Phân tích nguồn gốc thuộc địa - di cư của các quốc gia Bắc Mỹ và đặc điểm chủ nghĩa dân tộc công dân thay vì dựa chủ yếu trên quan hệ huyết thống/tộc người."
+    },
+    {
+      "id": "SRC030",
+      "title": "History – Vietnam Fundamentals",
+      "type": "official_government_history",
+      "author": "Invest Vietnam / Government of Viet Nam",
+      "url": "https://investvietnam.gov.vn/en/vietnam-fundamentals.nd/history.html",
+      "reliability": "HIGH",
+      "notes": "Nguồn chính thức tóm lược sự hình thành nhà nước Việt Nam sớm, nền nông nghiệp lúa nước, văn hóa làng xã và đấu tranh chống xâm lược."
+    },
+    {
+      "id": "SRC031",
+      "title": "Values of Vietnamese culture seen from perspectives of values of countries, regions and ethnicities",
+      "type": "official_party_research",
+      "author": "Communist Review",
+      "url": "https://en.tapchicongsan.org.vn/web/english/culture-society/-/asset_publisher/nI7yCFQ01T3T/content/values-of-vietnamese-culture-seen-from-perspectives-of-values-of-countries-regions-and-ethnicities",
+      "reliability": "HIGH",
+      "notes": "Nêu lòng yêu nước là thành tố hàng đầu trong hệ giá trị quốc gia Việt Nam và là giá trị chung của nhiều cộng đồng."
     }
   ]
 }
