@@ -14,7 +14,7 @@ test("question bank has unique IDs and stems, valid answers and resolvable sourc
   assert.equal(new Set(questions.map((q) => q.content)).size, questions.length);
 
   for (const q of questions) {
-    const normalizedOptions = q.options.map((o) => o.text.toLowerCase().normalize("NFD").replace(/\\p{Diacritic}/gu, "").replace(/[^\\p{L}\\p{N}]+/gu, " ").trim());
+    const normalizedOptions = q.options.map((o) => o.text.toLowerCase().normalize("NFD").replace(/\p{Diacritic}/gu, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim());
     assert.equal(new Set(normalizedOptions).size, normalizedOptions.length, q.id + ": duplicate options");
     assert.ok(q.content?.trim(), q.id + ": empty stem");
     assert.ok(q.explanation?.trim(), `${q.id}: missing explanation`);
@@ -75,7 +75,7 @@ test("known academic and data-entry defects remain corrected", () => {
   assert.match(q07Government.explanation, /chọn C/);
 
   for (const q of questions) {
-    const mentioned = q.explanation.match(/chọn ([A-D])(?:\\s|\\()/i);
+    const mentioned = q.explanation.match(/chọn ([A-D])(?:\s|\()/i);
     if (mentioned && q.correct_answer.length === 1) {
       assert.ok(q.correct_answer.includes(mentioned[1].toUpperCase()), q.id + ": explanation points to a different option");
     }
