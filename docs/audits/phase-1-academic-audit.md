@@ -52,14 +52,58 @@ File: `data/theory/CH07.json`
 - Removed “protection” as a substitute for the textbook's core four-function classification.
 - Reworked family definition and classification wording; flagged unexplained labels such as “mở/đóng” and “con độc” rather than presenting them as settled textbook taxonomy.
 
-## 3. Remaining academic review
+## 3. Question-bank answer audit and corrections (2027-01-01)
+
+File: `data/questions/questions.json`
+
+A focused answer-key and explanation review found several concrete errors in the previously labelled `VERIFIED_TEXTBOOK` set. The following 18 questions were corrected on this branch:
+
+| Question IDs | Correction |
+|---|---|
+| `CNXHKH_CH01_0001` | Removed the inaccurate phrase “dựa trên phép thử thực tiễn” from the definition explanation. |
+| `CNXHKH_CH01_0006` | Corrected the three direct theoretical antecedents: German classical philosophy; English classical political economy; French/English critical-utopian socialism. |
+| `CNXHKH_CH01_0009` | Corrected Babeuf's historical period to the late 18th century and removed the implication that his ideas were already scientific socialism. |
+| `CNXHKH_CH02_0001` | Replaced the malformed phrase “giai cấp lớn lao động” and clarified the economic-social and political-social dimensions of the working class. |
+| `CNXHKH_CH03_0001` | Replaced a reductive definition of socialism with its position as the lower stage of the communist socio-economic formation and a multi-dimensional description. |
+| `CNXHKH_CH03_0002`, `CNXHKH_CH03_0011` | Corrected the transition-period starting subject to the working class and working people seizing power; removed the inaccurate “alliance ... and working class” wording. |
+| `CNXHKH_CH03_0006` | Rewrote the Vietnam economic-structure answer to describe a socialist-oriented market economy with multiple forms of ownership and economic sectors. |
+| `CNXHKH_CH05_0001` | Expanded the class definition to include position in social production, relation to means of production, role in labour organization, and mode/scale of appropriation. |
+| `CNXHKH_CH05_0007` | Scoped the ownership question to Viet Nam's transition period and removed the unsupported blanket claim that public ownership is the primary form in the current structure. |
+| `CNXHKH_CH05_0011` | Rewrote the fill-in item so the answer is the clear criterion “tư liệu sản xuất”, instead of the imprecise phrase “sở hữu, quản lý và lao động”. |
+| `CNXHKH_CH06_0001` | Made the question explicitly ask about “dân tộc” in the broad/nation sense to avoid conflating nation and ethnic group. |
+| `CNXHKH_CH06_0002` | Corrected 55 to 54 ethnic groups; added SRC006. |
+| `CNXHKH_CH06_0003` | Standardized the core principles of ethnic policy as equality, solidarity, mutual assistance and shared development. |
+| `CNXHKH_CH06_0009`, `CNXHKH_CH06_0011` | Replaced malformed “không tuyên thệ” wording with the constitutional guarantee of freedom of belief/religion and equality of religions; added SRC007. |
+| `CNXHKH_CH07_0002` | Replaced the incorrect three-part family-function list with the four core functions; corrected the answer key to A, B, C, D. |
+| `CNXHKH_CH07_0003` | Removed the unexplained label “gia đình mở” from the description of a modern family. |
+
+### Verification-status changes
+
+- Total active questions: **463**.
+- `VERIFIED_TEXTBOOK`: **59**.
+- `NEEDS_REVIEW`: **404**.
+- Fifteen corrected items without sufficient direct source verification were downgraded from `VERIFIED_TEXTBOOK` to `NEEDS_REVIEW` rather than being represented as fully textbook-verified.
+- Three corrected items remain `VERIFIED_TEXTBOOK` because their corrected claims have direct supplementary support: CH06_0002 (SRC006) and CH06_0009/0011 (SRC007).
+- The 389 imported questions were not individually answer-verified. Their existing imported answer keys remain provisional and must not be treated as validated.
+
+### Automated structural checks performed
+
+After the edit, the full question JSON was parsed. All 463 questions passed the following structural checks:
+- each answer key refers to an existing option ID;
+- single-choice questions have exactly one keyed answer;
+- multiple-choice questions have at least two keyed answers;
+- verification status is one of the two recognized values.
+
+These checks validate data structure, **not the academic correctness of every answer**. The repository-wide `npm run verify` command was not run in this remote edit session.
+
+## 4. Remaining academic review
 
 - **CH04:** still requires a focused source-level review of definitions of socialist democracy, the socialist state and the socialist rule-of-law state. The current broad paraphrases should not be treated as formal textbook definitions.
 - **CH01–CH07:** this is a targeted correction pass, not a line-by-line verification of every paragraph, formula, date, or assertion. The exact Drive PDF should be compared before declaring full edition-level verification.
 - **Question bank:** current inventory is 463 questions: 74 labelled `VERIFIED_TEXTBOOK` and 389 labelled `NEEDS_REVIEW`. This pass did not upgrade any question's verification status and did not individually re-check all 463 stems, options, answer keys, explanations and topic mappings. The 74 existing labels are inherited metadata, not a new certification from this audit.
 - **Videos:** previously identified curriculum/video mapping discrepancies (including VIDEO002 and CH06 records) remain outside this content correction. No video IDs or playlist order were changed.
 
-## 4. Validation and deployment status
+## 5. Validation and deployment status
 
 - Each changed chapter was parsed as JSON before it was written to the branch.
 - GitHub contents API writes were completed sequentially on `audit/phase-1-academic-corrections`.
@@ -67,7 +111,7 @@ File: `data/theory/CH07.json`
 - No production deployment was performed.
 - No merge to `main` was performed.
 
-## 5. Recommended next steps
+## 6. Recommended next steps
 
 1. Obtain or verify the exact Drive PDF (or an official HCMUT/course source) to establish edition identity and page references.
 2. Complete the CH04 academic review and then re-read all seven chapters end-to-end.
