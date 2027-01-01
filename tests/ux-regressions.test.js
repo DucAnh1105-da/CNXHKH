@@ -57,7 +57,7 @@ test("light and dark themes update native controls, state and the accessible tog
   assert.match(html, /id="theme-toggle"[^>]*data-action="toggle-theme"/);
   assert.match(app, /document\.documentElement\.style\.colorScheme = activeTheme/);
   assert.match(app, /case "toggle-theme"/);
-  assert.match(app, /case "set-theme"/);
+  assert.match(app, /t\.id === "set-theme"/);
   assert.match(css, /:root\s*\{\s*color-scheme:\s*light/);
   assert.match(css, /body\[data-theme="dark"\]\s*\{\s*color-scheme:\s*dark/);
 });
