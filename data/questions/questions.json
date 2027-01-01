@@ -7707,29 +7707,29 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Tiêu chí nào là quan trọng nhất để",
+      "content": "Theo cách phân chia của C. Mác, tiêu chí cơ bản để phân biệt giai đoạn thấp và giai đoạn cao của hình thái kinh tế - xã hội cộng sản chủ nghĩa là gì?",
       "options": [
         {
           "id": "A",
-          "text": "Mác phân chia hai giai đoạn phát triển của hình thái kinh tế - xã hội cộng sản chủ nghĩa?"
+          "text": "Mức độ phát triển của lực lượng sản xuất và những điều kiện vật chất - kinh tế tương ứng"
         },
         {
           "id": "B",
-          "text": "Ý thức giác ngộ của nhân dân lao động"
+          "text": "Mức độ giác ngộ chính trị của từng cá nhân"
         },
         {
           "id": "C",
-          "text": "Trình độ quản lý của Nhà nước"
+          "text": "Trình độ quản lý hành chính của Nhà nước"
         },
         {
           "id": "D",
-          "text": "Trình độ xã hội hóa của lực lượng sản xuất D. Trình độ dân trí của xã hội"
+          "text": "Số lượng tổ chức chính trị trong xã hội"
         }
       ],
       "correct_answer": [
-        "C"
+        "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 2): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "C. Mác phân biệt hai giai đoạn dựa trên trình độ phát triển của xã hội cộng sản và những điều kiện kinh tế - vật chất tương ứng; không lấy riêng trình độ quản lý nhà nước làm tiêu chí.",
       "source_refs": [
         "SRC004"
       ],
@@ -7756,29 +7756,29 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Trong các dự báo sau đây của",
+      "content": "Theo C. Mác, đặc điểm nào dưới đây phù hợp với giai đoạn thấp của hình thái kinh tế - xã hội cộng sản chủ nghĩa?",
       "options": [
         {
           "id": "A",
-          "text": "Mác và Ph. Ăngghen, dự báo nào thuộc giai đoạn thấp của hình thái kinh tế - xã hội cộng sản chủ nghĩa?"
+          "text": "Không còn sự đối lập giữa lao động trí óc và lao động chân tay"
         },
         {
           "id": "B",
-          "text": "Sự đối lập giữa lao động trí óc và lao động chân tay không còn"
-        },
-        {
-          "id": "C",
           "text": "Không còn sự phân chia giai cấp"
         },
         {
+          "id": "C",
+          "text": "Mọi người làm theo năng lực, hưởng theo nhu cầu"
+        },
+        {
           "id": "D",
-          "text": "Mọi người làm hết năng lực, hưởng theo nhu cầu D. Mọi người làm theo năng lực, hưởng theo lao động, vẫn còn pháp quyền tư sản"
+          "text": "Nguyên tắc phân phối cơ bản là làm theo năng lực, hưởng theo lao động; xã hội còn mang dấu vết của xã hội cũ"
         }
       ],
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 3): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Ở giai đoạn thấp (chủ nghĩa xã hội), nguyên tắc phân phối cơ bản là làm theo năng lực, hưởng theo lao động; xã hội vẫn còn những dấu vết của xã hội cũ. Làm theo năng lực, hưởng theo nhu cầu là nguyên tắc của giai đoạn cao.",
       "source_refs": [
         "SRC004"
       ],
@@ -7805,29 +7805,29 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Trong các dự báo của",
+      "content": "Theo C. Mác, luận điểm nào dưới đây thể hiện giai đoạn cao của hình thái kinh tế - xã hội cộng sản chủ nghĩa?",
       "options": [
         {
           "id": "A",
-          "text": "Mác, dự báo nào thuộc giai đoạn cao của hình thái kinh tế - xã hội cộng sản chủ nghĩa?"
+          "text": "Xã hội chưa thoát khỏi những dấu vết của chủ nghĩa tư bản"
         },
         {
           "id": "B",
-          "text": "Xã hội chưa thoát khỏi tàn tích của chủ nghĩa tư bản"
+          "text": "Vẫn còn phân phối theo lao động"
         },
         {
           "id": "C",
-          "text": "Xã hội vẫn còn sự phân chia giai cấp đối kháng, trong đó giai cấp công nhân là giai cấp thống trị xã hội"
+          "text": "Giai cấp công nhân trở thành giai cấp thống trị vĩnh viễn"
         },
         {
           "id": "D",
-          "text": "Sự phát triển tự do của mỗi người là điều kiện cho sự phát triển tự do của mọi người D. Vẫn còn sự tồn tại kết cấu kinh tế của chủ nghĩa tư bản bên cạnh kết cấu kinh tế của chủ nghĩa xã hội"
+          "text": "Sự phát triển tự do của mỗi người là điều kiện cho sự phát triển tự do của tất cả mọi người"
         }
       ],
       "correct_answer": [
-        "C"
+        "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 4): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Giai đoạn cao hướng tới sự phát triển toàn diện của cá nhân, trong đó sự phát triển tự do của mỗi người là điều kiện cho sự phát triển tự do của tất cả mọi người.",
       "source_refs": [
         "SRC004"
       ],
@@ -7862,7 +7862,7 @@
         },
         {
           "id": "B",
-          "text": "Là tự động hóa nền sản xuất 27"
+          "text": "Là tự động hóa nền sản xuất"
         },
         {
           "id": "C",
@@ -7876,7 +7876,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 5): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Tiền đề vật chất quan trọng cho sự ra đời của chủ nghĩa xã hội là sự xã hội hóa ngày càng cao của lực lượng sản xuất, được thúc đẩy bởi nền đại công nghiệp.",
       "source_refs": [
         "SRC004"
       ],
@@ -7924,7 +7924,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 6): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Luận điểm này cần hiểu là chủ nghĩa xã hội hướng tới xóa bỏ chế độ tư hữu tư bản chủ nghĩa về tư liệu sản xuất chủ yếu, không phải xóa bỏ mọi hình thức sở hữu hay sản xuất hàng hóa.",
       "source_refs": [
         "SRC004"
       ],
@@ -7973,7 +7973,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 7): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Không thể thủ tiêu ngay mọi tàn tích của chủ nghĩa tư bản trong thời kỳ quá độ; thời kỳ này còn tồn tại đan xen các yếu tố cũ và mới trên nhiều lĩnh vực.",
       "source_refs": [
         "SRC004"
       ],
@@ -8022,7 +8022,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 8): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đặc điểm bao quát của thời kỳ quá độ là sự tồn tại đan xen và đấu tranh giữa những nhân tố của xã hội mới với tàn dư của xã hội cũ trên các lĩnh vực kinh tế, chính trị, văn hóa và tư tưởng.",
       "source_refs": [
         "SRC004"
       ],
@@ -8070,7 +8070,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 9): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Thời kỳ quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội là giai đoạn nằm trong hình thái kinh tế - xã hội cộng sản chủ nghĩa.",
       "source_refs": [
         "SRC004"
       ],
@@ -8112,13 +8112,13 @@
         },
         {
           "id": "D",
-          "text": "Công hữu 28"
+          "text": "Công hữu"
         }
       ],
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 10): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Trong lý luận về xã hội xã hội chủ nghĩa, công hữu về những tư liệu sản xuất chủ yếu là một đặc trưng kinh tế cơ bản; cần phân biệt đặc trưng lý luận này với cơ cấu sở hữu đa dạng trong thời kỳ quá độ ở Việt Nam.",
       "source_refs": [
         "SRC004"
       ],
@@ -8166,7 +8166,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 11): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Trên lĩnh vực kinh tế, thời kỳ quá độ tồn tại nhiều thành phần kinh tế và nhiều hình thức sở hữu; đây là biểu hiện của kết cấu kinh tế nhiều thành phần.",
       "source_refs": [
         "SRC004"
       ],
@@ -8214,7 +8214,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 13): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Trong thời kỳ quá độ ở Việt Nam tồn tại nhiều hình thức sở hữu, bao gồm sở hữu tư nhân, sở hữu tập thể, sở hữu toàn dân và các hình thức sở hữu hỗn hợp theo quy định pháp luật.",
       "source_refs": [
         "SRC004"
       ],
@@ -8262,7 +8262,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 14): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Xét về đặc trưng kinh tế cơ bản của xã hội xã hội chủ nghĩa, công hữu về những tư liệu sản xuất chủ yếu là điểm khác biệt căn bản so với chế độ tư hữu tư bản chủ nghĩa. Không suy rộng thành mô tả rằng nền kinh tế thời kỳ quá độ hiện nay chỉ có công hữu.",
       "source_refs": [
         "SRC004"
       ],
@@ -8288,29 +8288,29 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Chọn cụm từ dưới đây để hoàn thành luận điểm của",
+      "content": "Trong luận điểm của C. Mác về thời kỳ chuyển tiếp từ xã hội tư bản chủ nghĩa lên xã hội cộng sản chủ nghĩa, nhà nước của thời kỳ ấy được xác định là gì?",
       "options": [
         {
           "id": "A",
-          "text": "Mác: “Giữa xã hội tư bản chủ nghĩa và xã hội cộng sản chủ nghĩa là một thời kỳ cải biến cách mạng từ xã hội nọ sang xã hội kia. Thích ứng với thời kỳ ấy là một (...), và nhà nước của thời kỳ ấy không thể là cái gì khác hơn là nền chuyên chính cách mạng của giai cấp vô sản” ."
+          "text": "Nền chuyên chính cách mạng của giai cấp vô sản"
         },
         {
           "id": "B",
-          "text": "Thời kỳ khó khăn, phức tạp và lâu dài"
+          "text": "Nhà nước tư sản cải cách"
         },
         {
           "id": "C",
-          "text": "Thời kỳ phát triển kinh tế thị trường"
+          "text": "Nhà nước phong kiến tập quyền"
         },
         {
           "id": "D",
-          "text": "Thời kỳ quá độ chính trị D. Thời kỳ cải biến nền văn hóa cũ"
+          "text": "Nhà nước trung lập đứng ngoài đấu tranh giai cấp"
         }
       ],
       "correct_answer": [
-        "C"
+        "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 17): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Trong tác phẩm Phê phán Cương lĩnh Gô-ta, C. Mác nêu rằng giữa xã hội tư bản chủ nghĩa và xã hội cộng sản chủ nghĩa có một thời kỳ cải biến cách mạng; nhà nước tương ứng là nền chuyên chính cách mạng của giai cấp vô sản.",
       "source_refs": [
         "SRC004"
       ],
@@ -8359,7 +8359,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 19): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đối với những nước quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa, công nghiệp hóa, hiện đại hóa để xây dựng cơ sở vật chất - kỹ thuật của chủ nghĩa xã hội là nhiệm vụ trọng tâm.",
       "source_refs": [
         "SRC004"
       ],
@@ -8385,29 +8385,29 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "REMEMBER",
-      "content": "Điền vào chỗ trống để hoàn thiện luận điểm của",
+      "content": "Theo C. Mác và Ph. Ăngghen, chế độ sở hữu nào cần được xóa bỏ để xây dựng xã hội cộng sản chủ nghĩa?",
       "options": [
         {
           "id": "A",
-          "text": "Mác và Ph. Ăngghen: “Đặc trưng của (...) không phải là xóa bỏ chế độ sở hữu nói chung, mà là xóa bỏ chế độ sở hữu tư sản”."
+          "text": "Chế độ sở hữu nói chung"
         },
         {
           "id": "B",
-          "text": "Chủ nghĩa xã hội"
+          "text": "Chế độ sở hữu tư sản"
         },
         {
           "id": "C",
-          "text": "Chủ nghĩa tư bản"
+          "text": "Mọi hình thức sở hữu cá nhân đối với vật dụng tiêu dùng"
         },
         {
           "id": "D",
-          "text": "Chủ nghĩa cộng sản D. Thời kỳ quá độ lên chủ nghĩa xã hội"
+          "text": "Chế độ sở hữu công cộng"
         }
       ],
       "correct_answer": [
-        "C"
+        "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 21): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Luận điểm trong Tuyên ngôn của Đảng Cộng sản nhấn mạnh chủ nghĩa cộng sản không xóa bỏ chế độ sở hữu nói chung mà xóa bỏ chế độ sở hữu tư sản. Cần phân biệt sở hữu tư sản về tư liệu sản xuất với sở hữu cá nhân đối với sản phẩm tiêu dùng.",
       "source_refs": [
         "SRC004"
       ],
@@ -8442,7 +8442,7 @@
         },
         {
           "id": "B",
-          "text": "Là bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa 30"
+          "text": "Là bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa"
         },
         {
           "id": "C",
@@ -8456,7 +8456,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 22): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Bỏ qua chế độ tư bản chủ nghĩa ở Việt Nam không có nghĩa bỏ qua mọi thành tựu văn minh mà nhân loại đạt được dưới chủ nghĩa tư bản; nội dung cốt lõi là không xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa.",
       "source_refs": [
         "SRC004"
       ],
@@ -8504,7 +8504,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 24): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Một đặc điểm kinh tế của thời kỳ quá độ ở Việt Nam là nền kinh tế nhiều thành phần, với các hình thức sở hữu và thành phần kinh tế cùng tồn tại theo pháp luật.",
       "source_refs": [
         "SRC004"
       ],
@@ -8552,7 +8552,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 25): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Trên lĩnh vực chính trị - xã hội, thời kỳ quá độ ở Việt Nam còn tồn tại kết cấu xã hội - giai cấp đa dạng, các giai cấp và tầng lớp vừa hợp tác vừa có những khác biệt lợi ích cần được điều hòa.",
       "source_refs": [
         "SRC004"
       ],
@@ -8578,29 +8578,29 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Trong Đại hội XIII, Đảng ta xác định đến năm 2045, Việt Nam sẽ là…",
+      "content": "Theo mục tiêu được Đại hội XIII xác định, đến năm 2045 Việt Nam phấn đấu trở thành nước nào?",
       "options": [
         {
           "id": "A",
-          "text": "Là nước đang phát triển, có công nghiệp theo hướng hiện đại, vượt qua mức thu nhập trung bình thấp"
+          "text": "Nước đang phát triển, có công nghiệp theo hướng hiện đại, thu nhập trung bình thấp"
         },
         {
           "id": "B",
-          "text": "Là nước đang phát triển, có công nghiệp hiện đại, thu nhập trung bình cao."
+          "text": "Nước đang phát triển, có công nghiệp hiện đại, thu nhập trung bình cao"
         },
         {
           "id": "C",
-          "text": "Là nước phát triển, có thu nhập cao"
+          "text": "Nước phát triển, thu nhập cao"
         },
         {
           "id": "D",
-          "text": "Cả A, B, C đều sai"
+          "text": "Nước công nghiệp mới, thu nhập trung bình thấp"
         }
       ],
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 26): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đại hội XIII xác định mục tiêu đến năm 2045 Việt Nam trở thành nước phát triển, thu nhập cao.",
       "source_refs": [
         "SRC004"
       ],
@@ -8648,7 +8648,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 27): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Cơ sở vật chất - kỹ thuật của chủ nghĩa xã hội là nền đại công nghiệp có trình độ phát triển cao, gắn với lực lượng sản xuất hiện đại.",
       "source_refs": [
         "SRC004"
       ],
@@ -8682,7 +8682,7 @@
         },
         {
           "id": "B",
-          "text": "Giai đoạn thấp sử dụng pháp quyền tư sản, giai đoạn cao sử dụng pháp quyền xã hội chủ nghĩa 31"
+          "text": "Giai đoạn thấp sử dụng pháp quyền tư sản, giai đoạn cao sử dụng pháp quyền xã hội chủ nghĩa"
         },
         {
           "id": "C",
@@ -8696,7 +8696,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 28): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Ở giai đoạn thấp, nguyên tắc phân phối chủ yếu là làm theo năng lực, hưởng theo lao động; ở giai đoạn cao, khi điều kiện vật chất và xã hội phát triển đầy đủ, thực hiện làm theo năng lực, hưởng theo nhu cầu.",
       "source_refs": [
         "SRC004"
       ],
@@ -8744,7 +8744,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 30): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Theo quan điểm duy vật lịch sử, nguyên nhân sâu xa của cách mạng xã hội là mâu thuẫn giữa lực lượng sản xuất phát triển với quan hệ sản xuất đã trở nên lỗi thời, kìm hãm lực lượng sản xuất.",
       "source_refs": [
         "SRC004"
       ],
@@ -8793,7 +8793,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 31): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Chủ nghĩa xã hội có thể được tiếp cận như phong trào thực tiễn, trào lưu tư tưởng - lý luận và chế độ xã hội. Định nghĩa khoa học nghiên cứu các quy luật chung nhất của tự nhiên, xã hội và tư duy là định nghĩa của triết học, không phải chủ nghĩa xã hội.",
       "source_refs": [
         "SRC004"
       ],
@@ -8819,29 +8819,29 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "REMEMBER",
-      "content": "Điền từ ngữ thích hợp vào chỗ trống: “Giữa xã hội tư bản chủ nghĩa và xã hội cộng sản chủ nghĩa là một thời kì cải biến cách mạng từ xã hội nọ sang xã hội kia. Thích ứng với thời kì ấy là một […] chính trị, và nhà nước của thời kì ấy không thể là cái gì khác hơn là nền chuyên chính cách mạng của giai cấp vô sản” (",
+      "content": "Hoàn thành luận điểm của C. Mác: “Giữa xã hội tư bản chủ nghĩa và xã hội cộng sản chủ nghĩa là một thời kỳ cải biến cách mạng từ xã hội nọ sang xã hội kia. Thích ứng với thời kỳ ấy là một [...] chính trị...”",
       "options": [
         {
           "id": "A",
-          "text": "Mác)."
+          "text": "Thời kỳ quá độ"
         },
         {
           "id": "B",
-          "text": "thời kì quá độ"
+          "text": "Nền chuyên chính"
         },
         {
           "id": "C",
-          "text": "giai đoạn"
+          "text": "Cuộc cải cách"
         },
         {
           "id": "D",
-          "text": "hình thái D. thể chế 32"
+          "text": "Hình thái kinh tế"
         }
       ],
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 33): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Cụm từ cần điền là “thời kỳ quá độ chính trị”; luận điểm thuộc tác phẩm Phê phán Cương lĩnh Gô-ta của C. Mác. Câu hỏi được biên tập lại để tách phần trích dẫn khỏi tên tác giả bị lẫn vào phương án.",
       "source_refs": [
         "SRC004"
       ],
@@ -8872,25 +8872,25 @@
       "options": [
         {
           "id": "A",
-          "text": "thời kì cách mạng"
+          "text": "thời kỳ cách mạng"
         },
         {
           "id": "B",
-          "text": "thời kì chuyển giao"
+          "text": "thời kỳ chuyển giao"
         },
         {
           "id": "C",
-          "text": "thời kì quá độ"
+          "text": "thời kỳ quá độ"
         },
         {
           "id": "D",
-          "text": "thời kì cải biến"
+          "text": "thời kỳ cải biến"
         }
       ],
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 34): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "V.I. Lênin khẳng định giữa chủ nghĩa tư bản và chủ nghĩa cộng sản có một thời kỳ quá độ nhất định; không thể chuyển trực tiếp và tức thời giữa hai hình thái xã hội.",
       "source_refs": [
         "SRC004"
       ],
@@ -8917,7 +8917,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Từ thực tiễn nước Nga, V.I. Lênin cho rằng: Đối với những nước chưa có chủ nghĩa tư bản phát triển cao, cần phải có một thời kì quá độ…",
+      "content": "Từ thực tiễn nước Nga, V.I. Lênin cho rằng: Đối với những nước chưa có chủ nghĩa tư bản phát triển cao, cần phải có một thời kỳ quá độ…",
       "options": [
         {
           "id": "A",
@@ -8939,7 +8939,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 35): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Với những nước chưa có chủ nghĩa tư bản phát triển cao, V.I. Lênin nhấn mạnh sự cần thiết của một thời kỳ quá độ tương đối lâu dài, phù hợp điều kiện lịch sử và trình độ phát triển.",
       "source_refs": [
         "SRC004"
       ],
@@ -8987,7 +8987,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 36): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Theo lý luận Mác - Lênin, có con đường quá độ trực tiếp từ chủ nghĩa tư bản phát triển cao và con đường quá độ gián tiếp từ những nước tiền tư bản hoặc chưa phát triển tư bản chủ nghĩa cao.",
       "source_refs": [
         "SRC004"
       ],
@@ -9013,29 +9013,29 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "REMEMBER",
-      "content": "Điền từ ngữ thích hợp vào chỗ trống: V.I.Lênin viết: “Với sự giúp đỡ của giai cấp vô sản các nước tiên tiến, các nước lạc hậu có thể tiến tới chế độ Xô viết, và qua những giai đoạn phátBtriển nhất định, tiến tới chủ nghĩa cộng sản, không phải trải qua…. phát triển tư bản chủ nghĩa”.",
+      "content": "Theo V.I. Lênin, với sự giúp đỡ của giai cấp vô sản các nước tiên tiến, các nước lạc hậu có thể tiến tới chủ nghĩa cộng sản mà không phải trải qua toàn bộ [...] phát triển tư bản chủ nghĩa.",
       "options": [
         {
           "id": "A",
-          "text": "chế độ"
+          "text": "Chế độ"
         },
         {
           "id": "B",
-          "text": "giai đoạn"
+          "text": "Các giai đoạn"
         },
         {
           "id": "C",
-          "text": "quá trình"
+          "text": "Các quá trình"
         },
         {
           "id": "D",
-          "text": "hình thức"
+          "text": "Các hình thức"
         }
       ],
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 37): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Luận điểm của V.I. Lênin về khả năng các nước lạc hậu tiến lên chủ nghĩa cộng sản với sự giúp đỡ của giai cấp vô sản các nước tiên tiến nhấn mạnh khả năng bỏ qua một số giai đoạn phát triển tư bản chủ nghĩa; không có nghĩa bỏ qua mọi thành tựu văn minh.",
       "source_refs": [
         "SRC004"
       ],
@@ -9070,7 +9070,7 @@
         },
         {
           "id": "B",
-          "text": "chủ nghĩa tư bản 33"
+          "text": "chủ nghĩa tư bản"
         },
         {
           "id": "C",
@@ -9084,7 +9084,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 39): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Giải phóng giai cấp, giải phóng dân tộc, giải phóng xã hội và con người, tạo điều kiện cho con người phát triển toàn diện là mục tiêu và đặc trưng quan trọng của chủ nghĩa xã hội.",
       "source_refs": [
         "SRC004"
       ],
@@ -9132,7 +9132,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 40): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đặc trưng giải phóng giai cấp, dân tộc, xã hội và con người thể hiện mục tiêu nhân văn và sự khác biệt về chất của chủ nghĩa xã hội so với các chế độ áp bức, bóc lột trước đó.",
       "source_refs": [
         "SRC004"
       ],
@@ -9180,7 +9180,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 41): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đặc trưng kinh tế của chủ nghĩa xã hội được trình bày gắn với lực lượng sản xuất hiện đại và chế độ công hữu về những tư liệu sản xuất chủ yếu; không nên bỏ cụm “chủ yếu” khi nêu đặc trưng này.",
       "source_refs": [
         "SRC004"
       ],
@@ -9228,7 +9228,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 45): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Nhà nước xã hội chủ nghĩa mang bản chất giai cấp công nhân, đồng thời có tính nhân dân rộng rãi và tính dân tộc sâu sắc.",
       "source_refs": [
         "SRC004"
       ],
@@ -9277,7 +9277,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 46): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Nhà nước vô sản/nhà nước xã hội chủ nghĩa là kiểu nhà nước mới, thực hiện dân chủ đối với đông đảo nhân dân lao động và trấn áp lực lượng bóc lột chống lại cách mạng.",
       "source_refs": [
         "SRC004"
       ],
@@ -9326,7 +9326,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 49): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Tư tưởng độc lập dân tộc gắn liền với chủ nghĩa xã hội là một nội dung cốt lõi trong tư tưởng Hồ Chí Minh và đường lối cách mạng Việt Nam.",
       "source_refs": [
         "SRC004"
       ],
@@ -9368,13 +9368,13 @@
         },
         {
           "id": "D",
-          "text": "Đặng Tiểu Bình. 35 ĐÁP ÁN"
+          "text": "Đặng Tiểu Bình."
         }
       ],
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 50): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Câu nói “Chủ nghĩa xã hội hay là chết” thường được gắn với Fidel Castro; cần có nguồn trích dẫn trực tiếp nếu muốn xác minh nguyên văn và ngữ cảnh phát biểu.",
       "source_refs": [
         "SRC004"
       ],
