@@ -17,7 +17,7 @@
     ],
     "arguments": [
       "Dân tộc là cộng đồng có quan hệ thống nhất",
-      "Nhà nước tôn trọng tự do tín ngưỡng, không tuyên thệ với tôn giáo nào"
+      "Nhà nước tôn trọng và bảo hộ quyền tự do tín ngưỡng, tôn giáo; các tôn giáo bình đẳng trước pháp luật."
     ],
     "prerequisites": [
       "Chương 1, Chương 3"
@@ -202,7 +202,7 @@
       "exam_notes": "Hay hỏi đại đoàn kết, quan hệ dân tộc - tôn giáo, chống lợi dụng."
     }
   ],
-  "chapter_summary": "Dân tộc là cộng đồng có quan hệ thống nhất; Việt Nam có 54 dân tộc. Chính sách dân tộc hướng tới bình đẳng, đoàn kết, tương trợ. Nhà nước tôn trọng tự do tín ngưỡng, tôn giáo; không tuyên thệ với tôn giáo nào.",
+  "chapter_summary": "Dân tộc là cộng đồng có quan hệ thống nhất; Việt Nam có 54 dân tộc. Chính sách dân tộc hướng tới bình đẳng, đoàn kết, tương trợ. Nhà nước tôn trọng và bảo hộ quyền tự do tín ngưỡng, tôn giáo; các tôn giáo bình đẳng trước pháp luật.",
   "key_concept_table": [
     {
       "term": "Dân tộc",
@@ -254,6 +254,8 @@
     ]
   },
   "sources": [
-    "SRC001"
+    "SRC001",
+    "SRC006",
+    "SRC007"
   ]
 }
