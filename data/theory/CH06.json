@@ -35,7 +35,7 @@
       "sections": [
         {
           "title": "Định nghĩa",
-          "content": "Dân tộc là cộng đồng người được hình thành lâu dài trong lịch sử, có quan hệ thống nhất về lịch sử, ngôn ngữ, văn hoá, kinh tế, lãnh thổ và thường có nhà nước - dân tộc độc lập. Tộc người (ethnies) là cộng đồng theo ngôn ngữ, văn hoá, ý thức tộc người."
+          "content": "Trong giáo trình, thuật ngữ 'dân tộc' cần được hiểu theo ngữ cảnh. Theo nghĩa rộng, dân tộc (nation) là cộng đồng chính trị - xã hội hình thành trong lịch sử, gắn với lãnh thổ, đời sống kinh tế, ngôn ngữ giao tiếp và nền văn hóa, tâm lý tương đối ổn định, thường được tổ chức thành một nhà nước. Theo nghĩa hẹp, dân tộc/tộc người (ethnic group) là cộng đồng người hình thành lâu dài, có ý thức tự giác tộc người và những đặc trưng tương đối bền vững về ngôn ngữ, văn hóa. Không dùng hai nghĩa này thay thế cho nhau."
         },
         {
           "title": "Cơ sở lý luận",
@@ -47,7 +47,7 @@
         },
         {
           "title": "Đặc điểm",
-          "content": "Dân tộc có lãnh thổ, ngôn ngữ, văn hoá, kinh tế, nhà nước; tộc người linh hoạt hơn về ngôn ngữ."
+          "content": "Khi phân tích dân tộc theo nghĩa rộng, chú ý các yếu tố cộng đồng về lãnh thổ, kinh tế, ngôn ngữ, văn hóa và tâm lý. Khi phân tích tộc người theo nghĩa hẹp, chú ý ý thức tự giác tộc người và các đặc trưng văn hóa - ngôn ngữ. Việc vận dụng phải nói rõ đang dùng nghĩa nào."
         },
         {
           "title": "Phân loại",
@@ -75,9 +75,9 @@
         }
       ],
       "key_points": [
-        "Dân tộc: lịch sử, ngôn ngữ, văn hoá, kinh tế, lãnh thổ",
-        "54 dân tộc",
-        "Bình đẳng, đoàn kết, tương trợ"
+        "Phân biệt dân tộc theo nghĩa rộng (nation) và nghĩa hẹp/tộc người (ethnic group)",
+        "54 dân tộc theo cách phân loại tộc người ở Việt Nam",
+        "Bình đẳng, đoàn kết, tương trợ giữa các dân tộc"
       ],
       "common_mistakes": [
         "Dân tộc = tộc người",
@@ -202,15 +202,15 @@
       "exam_notes": "Hay hỏi đại đoàn kết, quan hệ dân tộc - tôn giáo, chống lợi dụng."
     }
   ],
-  "chapter_summary": "Dân tộc là cộng đồng có quan hệ thống nhất; Việt Nam có 54 dân tộc. Chính sách dân tộc hướng tới bình đẳng, đoàn kết, tương trợ. Nhà nước tôn trọng và bảo hộ quyền tự do tín ngưỡng, tôn giáo; các tôn giáo bình đẳng trước pháp luật.",
+  "chapter_summary": "Cần phân biệt dân tộc theo nghĩa rộng (cộng đồng quốc gia - dân tộc) với dân tộc/tộc người theo nghĩa hẹp. Việt Nam có 54 dân tộc theo cách phân loại tộc người. Chính sách dân tộc hướng tới bình đẳng, đoàn kết, tương trợ; Nhà nước tôn trọng và bảo hộ quyền tự do tín ngưỡng, tôn giáo.",
   "key_concept_table": [
     {
       "term": "Dân tộc",
-      "definition": "Cộng đồng người thống nhất về lịch sử, ngôn ngữ, văn hoá, kinh tế, lãnh thổ"
+      "definition": "Nghĩa rộng: cộng đồng quốc gia - dân tộc gắn với lãnh thổ, kinh tế, ngôn ngữ, văn hóa và tâm lý tương đối ổn định. Nghĩa hẹp: cộng đồng tộc người có ý thức tự giác và đặc trưng ngôn ngữ, văn hóa."
     },
     {
       "term": "Tộc người",
-      "definition": "Cộng đồng theo ngôn ngữ, văn hoá, ý thức tộc người"
+      "definition": "Cộng đồng người hình thành lâu dài, có ý thức tự giác tộc người và các đặc trưng tương đối bền vững về ngôn ngữ, văn hóa."
     },
     {
       "term": "Tôn giáo",
