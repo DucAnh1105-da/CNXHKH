@@ -1,57 +1,60 @@
 # CNXHKH — Chủ nghĩa xã hội khoa học
 
-Nền tảng học trực tuyến cho môn **Chủ nghĩa xã hội khoa học**: lý thuyết theo 7 chương, 25 video giảng, ngân hàng 74 câu hỏi đã đối chiếu giáo trình, luyện tập, thi thử, danh sách câu sai, mastery và thống kê.
+Nền tảng tự học môn **Chủ nghĩa xã hội khoa học** bằng tiếng Việt: lý thuyết theo 7 chương, video bài giảng, ngân hàng câu hỏi, luyện tập, thi thử, theo dõi tiến độ và ôn tập câu sai.
 
-Đây là repository độc lập, không phụ thuộc vào repo KTCT; KTCT chỉ là tham khảo kiến trúc.
+Đây là repository độc lập; KTCT chỉ là nguồn tham khảo kiến trúc.
+
+## Dữ liệu hiện hành
+
+- **7 chương lý thuyết**, 21 chủ đề.
+- **464 câu hỏi** trong ngân hàng hoạt động:
+  - 427 câu `VERIFIED_TEXTBOOK`: đối chiếu với bản giáo trình K-2021 được đăng trực tuyến.
+  - 11 câu `VERIFIED_MULTI_SOURCE`: đối chiếu nhiều nguồn độc lập.
+  - 26 câu `VERIFIED_OFFICIAL`: đối chiếu văn bản pháp luật, thống kê hoặc nguồn chính thống.
+  - 0 câu `NEEDS_REVIEW` trong snapshot hiện tại.
+- **25 video** từ playlist YouTube được cung cấp; giữ nguyên thứ tự playlist gốc.
+- 150 câu từ tuyển tập PDF chưa có đáp án vẫn nằm riêng trong `data/external/pending_review_150.json`; 16 câu OCR cần sửa nằm riêng trong `repair_needed_450.json`. Hai tập này không được tự động trộn vào ngân hàng hoạt động.
+
+**Giới hạn nguồn cần đọc kỹ:** SRC008 là bản mirror bên thứ ba của giáo trình K-2021, chưa xác nhận trùng khớp từng byte với PDF Google Drive ban đầu. Vì vậy, nhãn xác minh mô tả loại căn cứ đang lưu trong dữ liệu; không có nghĩa cả 464 câu đều được trích nguyên văn từ đúng PDF Drive. Các câu dùng nguồn bổ trợ được phân loại riêng, không gộp thành xác minh trực tiếp giáo trình.
 
 ## Tính năng
 
-- **Lý thuyết**: 7 chương, 21 mục, mỗi mục 10 phần (định nghĩa, cơ sở, bối cảnh, đặc điểm, phân loại, luận điểm, quan hệ, ý nghĩa, ví dụ, lỗi thường gặp), tóm tắt chương, bảng khái niệm, dòng thời gian, ghi chú thi. Có tìm kiếm, đánh dấu hoàn thành, đọc/collapse.
-- **Video**: 25 video từ playlist YouTube được cung cấp, gán chương/mục, phát xem trực tiếp, đánh dấu đã xem, điều hướng trước/sau.
-- **Ngân hàng câu hỏi**: 463 câu (74 câu gốc + 389 câu nhập từ ngân hàng 450 PDF; 6 true/false, 7 multiple, 2 fill-in-the-blank, 1 short-answer, phần còn lại single). 150 câu từ tuyển tập 150 PDF để `pending_review_150.json` (không có đáp án), 16 câu lỗi trích xuất trong `repair_needed_450.json`. Lọc theo chương/chủ đề/độ khó/loại/trạng thái, đánh dấu, xem đáp án + giải thích + nguồn, trộn phương án an toàn.
-- **Luyện tập**: theo chương/chủ đề/độ khó/loại/ngẫu nhiên/câu sai/câu đã đánh dấu; phản hồi ngay hoặc cuối bài; đồng hồ tùy chọn; lưu lượt làm, câu sai, cập nhật mastery (đúng ≥ sai).
-- **Thi thử**: cấu hình số câu/thời gian/chương, trộn câu và phương án, đồng hồ tự động nộp, đánh dấu xem lại, điều hướng, chấm tự động, kết quả chi tiết từng câu, không lộ đáp án trước khi nộp.
-- **Danh sách câu sai / đánh dấu / thống kê**: luyện lại câu sai, mastery theo chủ đề, thống kê theo chương, đề xuất ôn tập.
-- **Cài đặt**: chế độ tối, phản hồi ngay, trộn mặc định, đồng hồ/số câu thi, xuất/nhập dữ liệu tiến độ (JSON), đặt lại.
-- **Dữ liệu**: JSON tĩnh cho GitHub Pages; tiến độ lưu localStorage, có schema version và export/import.
+- **Lý thuyết:** 7 chương, 21 chủ đề; nội dung theo mục, điểm chính, lỗi thường gặp và ghi chú thi; tìm kiếm và đánh dấu hoàn thành.
+- **Video:** phát YouTube nhúng, điều hướng trước/sau, lọc theo chương và chủ đề, đánh dấu đã xem. Ánh xạ video–chủ đề được kiểm tra hai chiều.
+- **Ngân hàng câu hỏi:** lọc theo chương, chủ đề, độ khó, dạng câu và trạng thái xác minh; tìm kiếm không dấu; xem đáp án, giải thích và nguồn.
+- **Luyện tập và thi thử:** câu đơn/nhiều đáp án, đúng-sai, điền khuyết, tự luận ngắn; trộn phương án; phản hồi ngay hoặc cuối bài; đồng hồ và chấm điểm.
+- **Ôn tập:** danh sách câu sai, câu đánh dấu, thống kê, mastery theo chủ đề.
+- **Cài đặt:** sáng/tối, tùy chỉnh đề, xuất/nhập tiến độ JSON.
+- **Lưu trữ:** dữ liệu nội dung là JSON tĩnh; tiến độ cá nhân lưu trong localStorage của trình duyệt.
 
 ## Cấu trúc
 
 ```
 CNXHKH/
 ├── index.html
-├── manifest.webmanifest
-├── assets/
-│   ├── css/styles.css
-│   ├── js/app.js        (routing, UI, xử lý sự kiện)
-│   ├── js/quiz.js       (session, trộn phương án, chấm, mastery)
-│   ├── js/store.js      (localStorage, migration, export/import)
-│   └── images/icon.svg
+├── assets/css/styles.css
+├── assets/js/{app,quiz,store}.js
 ├── data/
 │   ├── curriculum.json
 │   ├── sources.json
 │   ├── videos.json
 │   ├── questions/questions.json
 │   └── theory/CH01..CH07.json
+├── docs/audits/
+├── reports/
 ├── tests/
-│   ├── quiz.test.js
-│   ├── e2e-engine.test.js
-│   └── validate_data.py
-├── package.json
-└── .github/workflows/deploy-pages.yml
+└── .github/workflows/verify.yml
 ```
 
-## Chạy lokal
+## Chạy cục bộ
 
-Cần HTTP server (ES module không chạy tốt qua `file://`):
+Cần chạy qua HTTP server (không mở trực tiếp bằng `file://`):
 
 ```bash
-cd CNXHKH
 python3 -m http.server 8080
-# mở http://localhost:8080
 ```
 
-Hoặc dùng VS Code Live Server / `npx serve`.
+Mở `http://localhost:8080`.
 
 ## Kiểm thử
 
@@ -59,51 +62,22 @@ Hoặc dùng VS Code Live Server / `npx serve`.
 npm run verify
 ```
 
-- `node --check` cho toàn bộ JS.
-- `python3 tests/validate_data.py`: 74 câu, 7 chương, 25 video, không trùng ID/đề, đáp án tồn tại trong phương án, theory có ≥10 mục/mục, video có URL hợp lệ.
-- `node --test tests/`: 12 test — trộn phương án không làm đứt mapping đáp án (kể cả MULTIPLE_CHOICE), chấm đúng/sai, câu chưa trả lời không tính đúng, dữ liệu thật 74/74.
+Pipeline gồm kiểm tra cú pháp JavaScript, xác thực JSON/dữ liệu, tính toàn vẹn ngân hàng câu hỏi, engine chấm điểm và hồi quy UX. Validator kiểm tra cả quan hệ video–chương–chủ đề theo hai chiều.
 
-## Mô hình dữ liệu
+## Nguồn và tính minh bạch
 
-- Câu hỏi: `id`, `chapter_id`, `topic`, `type`, `difficulty`, `cognitive_level`, `content`, `options[{id,text}]`, `correct_answer` (đúng id gốc trong ngân hàng), `explanation`, `source_refs`, `verification_status`, `tags`, `status`.
-- Trộn phương án: `buildItem` giữ id gốc để map lại `correctIndices` sau khi trộn; UI hiển thị A/B/C... theo vị trí.
-- Mastery: `CORRECT >= INCORRECT` (theo yêu cầu), không dùng ngưỡng phần trăm.
-- Tiến độ: `{version, settings, completedTopics, completedVideos, bookmarks, attempts}` trong `localStorage` key `cnxkh_state_v1`.
+- `data/sources.json` là sổ đăng ký nguồn; mỗi câu hỏi phải trỏ đến mã nguồn tồn tại.
+- Báo cáo kiểm toán chi tiết: `docs/audits/phase-1-academic-audit.md` và `docs/audits/question-bank-recheck-2027-01-01.md`.
+- Báo cáo nhập dữ liệu: `reports/external_import_report.md`.
+- Không suy đoán mô tả video còn thiếu; metadata video được ghi theo dữ liệu truy xuất.
+- Tiến độ hiện lưu theo từng trình duyệt, chưa đồng bộ đa thiết bị.
 
-## Nguồn
+## GitHub Pages
 
-1. Giáo trình Chủ nghĩa xã hội khoa học (Bộ GD&ĐT, bản sửa chữa 2019), 166 trang — nguồn chuẩn cho lý thuyết và 74 câu.
-2. Playlist YouTube được cung cấp: `https://www.youtube.com/playlist?list=PLMu6BBxGFAG41OqE4nLc825QEO7Zo6gWm` (25 video; metadata lấy bằng yt-dlp, một số video bằng tiếng Anh).
-3. Ngân hàng câu hỏi 74 câu do người dùng xây dựng, đã đối chiếu giáo trình.
+Website: https://ducanh1105-da.github.io/CNXHKH/
 
-Không bịa URL/tên tài liệu/đáp án. Nội dung do người dùng cung cấp được giữ nguyên; trạng thái xác minh được ghi rõ.
-
-## Triển khai GitHub Pages
-
-Bản live: **https://ducanh1105-da.github.io/CNXHKH/** (Pages source: branch `main`, path `/`, build legacy).
-
-- Toàn bộ tệp tĩnh được đẩy lên nhánh `main`; Pages build và phục vụ tự động.
-- Pages đang chạy với source `main` `/`. Token OAuth hiện tại chưa có scope `workflow`, nên file Actions workflow chưa được đẩy; nếu cần Actions, cấp scope `workflow` (hoặc dùng PAT fine-grained) rồi thêm workflow.
-- Không cần build/bundling; mở trực tiếp `index.html` qua HTTP server hoặc Pages.
-
-Nếu sau này thêm tệp trong thư mục ẩn `.github`, dùng git push (không dùng Contents API) để tránh lỗi tạo thư mục ẩn.
-
-Tệp `data/` là tĩnh; không dùng Google Sheets làm nguồn công khai. Tương lai có thể đồng bộ qua Apps Script tách riêng, không ảnh hưởng engine khi mất mạng.
-
-## Nhập nguồn ngoài (2027-01-01)
-
-- Ngân hàng 450 PDF (90 trang): trích xuất 449 câu; 389 câu tích hợp (NEEDS_REVIEW — có đáp án nguồn, chưa đối chiếu giáo trình 2019); 16 câu lỗi trích xuất để `data/external/repair_needed_450.json`; 44 câu trùng (15 EXACT, 29 SEMANTIC) bị loại, giữ câu cũ.
-- Tuyển tập 150 PDF: 150 câu không có đáp án, để `data/external/pending_review_150.json` (114 NEW, 28 RELATED, 7 SEMANTIC, 1 EXACT), chưa tích hợp.
-- Báo cáo: `reports/external_import_report.md`; đối chiếu: `reports/external_comparison_450.csv` (449 dòng) và `external_comparison_150.csv` (150 dòng).
-- Nguồn: SRC004 (450 PDF) và SRC005 (150 PDF) trong `data/sources.json`; không ghi đè SRC001–003. Chưa push/deploy theo yêu cầu.
-
-## Hạn chế
-
-- Metadata video: title/channel/order/duration lấy từ YouTube; mô tả video chưa tải (để trống, không suy đoán).
-- Một số video playlist bằng tiếng Anh.
-- Chưa có đồng bộ Google Sheets/Script trong bản này; export/import JSON là cách sao lưu.
-- Kiểm thử E2E thực thi bằng trình duyệt tại môi trường local; sau deploy cần kiểm tra lại URL công bố.
+GitHub Actions `Verify` chạy trên `main`, các nhánh `audit/**` và pull request vào `main`. Việc cập nhật nhánh làm việc không đồng nghĩa đã merge hoặc phát hành lên Pages.
 
 ## Bản quyền
 
-Nội dung giáo trình và câu hỏi thuộc quyền sở hữu của nguồn gốc. Dự án dùng cho mục đích học tập, trích dẫn ngắn và dữ liệu do người dùng cung cấp; không sao chép hàng loạt tài liệu có bản quyền.
+Tôn trọng bản quyền giáo trình và nguồn câu hỏi. Dự án phục vụ học tập, lưu thông tin trích dẫn và không thay thế tài liệu gốc.
