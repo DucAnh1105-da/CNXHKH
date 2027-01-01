@@ -14,7 +14,9 @@ test("question bank has unique IDs and stems, valid answers and resolvable sourc
   assert.equal(new Set(questions.map((q) => q.content)).size, questions.length);
 
   for (const q of questions) {
-    assert.ok(q.content?.trim(), `${q.id}: empty stem`);
+    const normalizedOptions = q.options.map((o) => o.text.toLowerCase().normalize("NFD").replace(/\\p{Diacritic}/gu, "").replace(/[^\\p{L}\\p{N}]+/gu, " ").trim());
+    assert.equal(new Set(normalizedOptions).size, normalizedOptions.length, q.id + ": duplicate options");
+    assert.ok(q.content?.trim(), q.id + ": empty stem");
     assert.ok(q.explanation?.trim(), `${q.id}: missing explanation`);
     assert.ok(q.source_refs?.length, `${q.id}: missing source refs`);
     assert.ok(q.source_refs.every((ref) => sourceIds.has(ref)), `${q.id}: unresolved source ref`);
@@ -61,6 +63,23 @@ test("known academic and data-entry defects remain corrected", () => {
 
   const q07Marriage = byId.get("CNXHKH_CH07_0006");
   assert.match(q07Marriage.options[0].text, /không tảo hôn/);
+
+  const q07Basis = byId.get("CNXHKH_EXT_CH07_001");
+  assert.match(q07Basis.options.find((o) => o.id === "A").text, /hôn nhân, huyết thống và nuôi dưỡng/);
+  const q07Blood = byId.get("CNXHKH_EXT_CH07_006");
+  assert.match(q07Blood.content, /Một biểu hiện cơ bản/);
+  const q07NoDuplicate = byId.get("CNXHKH_EXT_CH07_022");
+  assert.notEqual(q07NoDuplicate.options.find((o) => o.id === "A").text, q07NoDuplicate.options.find((o) => o.id === "D").text);
+  const q07Government = byId.get("CNXHKH_EXT_CH07_042");
+  assert.deepEqual(q07Government.correct_answer, ["C"]);
+  assert.match(q07Government.explanation, /chọn C/);
+
+  for (const q of questions) {
+    const mentioned = q.explanation.match(/chọn ([A-D])(?:\\s|\\()/i);
+    if (mentioned && q.correct_answer.length === 1) {
+      assert.ok(q.correct_answer.includes(mentioned[1].toUpperCase()), q.id + ": explanation points to a different option");
+    }
+  }
 
   assert.ok(!questions.some((q) => /chưa được đối chiếu|cần xác minh/i.test(q.explanation)));
   assert.ok(!questions.some((q) => q.options.some((o) => o.text.trim() === "7.")));
