@@ -83,7 +83,7 @@ Không bịa URL/tên tài liệu/đáp án. Nội dung do người dùng cung c
 Bản live: **https://ducanh1105-da.github.io/CNXHKH/** (Pages source: branch `main`, path `/`, build legacy).
 
 - Toàn bộ tệp tĩnh được đẩy lên nhánh `main`; Pages build và phục vụ tự động.
-- File `.github/workflows/deploy-pages.yml` có trong project; khi dùng git push thường, workflow này có thể thay cơ chế branch bằng Actions (`actions/deploy-pages`).
+- Pages đang chạy với source `main` `/`. Token OAuth hiện tại chưa có scope `workflow`, nên file Actions workflow chưa được đẩy; nếu cần Actions, cấp scope `workflow` (hoặc dùng PAT fine-grained) rồi thêm workflow.
 - Không cần build/bundling; mở trực tiếp `index.html` qua HTTP server hoặc Pages.
 
 Nếu sau này thêm tệp trong thư mục ẩn `.github`, dùng git push (không dùng Contents API) để tránh lỗi tạo thư mục ẩn.
