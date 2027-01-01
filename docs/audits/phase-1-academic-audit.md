@@ -8,7 +8,7 @@ Baseline: `main` at `5a2bcfa67c19e4bcce3064265c6bb3d8a48cea45`
 
 The user supplied a Google Drive PDF titled **GIÁO TRÌNH CHỦ NGHĨA XÃ HỘI KHOA HỌC (K-2021)** (file ID `1O9vQuGkIHZJuqO3c8IbnMzyfgVJE9-e7`). Direct retrieval of the Drive file was not available to this audit session. A publicly indexed, third-party Scribd copy with the same title and edition label was readable and contains 268 pages. It was used as a **provisional comparison copy**, not as proof that its bytes or pagination are identical to the Drive PDF. The copy is user-uploaded, so provenance is weaker than the original Drive file or an official publisher/university source.
 
-The indexed copy's table of contents confirms the seven-chapter course structure: introduction; historical mission of the working class; socialism and transition; socialist democracy and state; social-class structure and alliance; nation and religion; family. Its chapter text was used to identify specific topic coverage and definitions. Do not cite this mirror as an official edition or claim that the original Drive binary was downloaded.
+The indexed K-2021 copy used in the latest CH04 pass is a 235-page Scribd mirror. Its front matter identifies Bộ Giáo dục và Đào tạo, Nhà xuất bản Chính trị quốc gia Sự thật, Hà Nội 2021 and ISBN 978-604-57-6586-9. Its contents confirm the seven-chapter course structure. It was used to compare CH04 text and page references; do not cite this mirror as an official publisher-hosted file or claim that the original Drive binary was downloaded. SRC008 records this provenance and limitation.
 
 Supplementary official sources already registered in `data/sources.json`:
 - SRC006 — Committee for Ethnic Minority Affairs report; supports the count of 54 ethnic groups in Viet Nam.
@@ -77,14 +77,28 @@ A focused answer-key and explanation review found several concrete errors in the
 | `CNXHKH_CH07_0002` | Replaced the incorrect three-part family-function list with the four core functions; corrected the answer key to A, B, C, D. |
 | `CNXHKH_CH07_0003` | Removed the unexplained label “gia đình mở” from the description of a modern family. |
 
+
+### CH04 question-bank review (2027-01-01)
+
+The 48 imported CH04 questions previously marked `NEEDS_REVIEW` were reviewed against the K-2021 comparison copy registered as SRC008. The review used the textbook's Chapter 4 text, especially the discussion of democracy and socialist democracy (printed pp. 107–117), the socialist state (pp. 118–123), and the Vietnamese rule-of-law state (pp. 154–156). Forty-seven items were moved to `VERIFIED_TEXTBOOK`; `CNXHKH_EXT_CH04_024` remains pending because the exact Hồ Chí Minh quotation completion was not confirmed in the accessible textbook text.
+
+Concrete changes:
+- Corrected `CNXHKH_EXT_CH04_045`: the textbook term is “dân chủ nguyên thủy” (also called “dân chủ quân sự”), not “dân chủ sơ khai”; option B and the answer key were corrected.
+- Clarified `CNXHKH_EXT_CH04_036` so it asks about democracy specifically as a state form/political regime. This avoids confusing it with the embryonic “dân chủ nguyên thủy” that existed in clan/tribal communities before the state.
+- Clarified `CNXHKH_EXT_CH04_029` on the first democracy as a state form (slave-owning democracy), distinct from primitive democracy.
+- Removed OCR page-number debris from question/option text, including trailing “37”, “38”, etc., and “44 ĐÁP ÁN”.
+- Rewrote explanations for the 47 checked questions to identify the relevant textbook concept and printed page range; corrected source references from SRC004 (imported answer key only) to SRC008 (textbook comparison copy).
+
+After the update, CH04 has 57 questions marked `VERIFIED_TEXTBOOK` and one question marked `NEEDS_REVIEW`. The source caveat remains: SRC008 is a third-party mirror of the 2021 edition and has not been proven identical to the user's Drive file.
+
 ### Verification-status changes
 
 - Total active questions: **463**.
-- `VERIFIED_TEXTBOOK`: **59**.
-- `NEEDS_REVIEW`: **404**.
-- Fifteen corrected items without sufficient direct source verification were downgraded from `VERIFIED_TEXTBOOK` to `NEEDS_REVIEW` rather than being represented as fully textbook-verified.
-- Three corrected items remain `VERIFIED_TEXTBOOK` because their corrected claims have direct supplementary support: CH06_0002 (SRC006) and CH06_0009/0011 (SRC007).
-- The 389 imported questions were not individually answer-verified. Their existing imported answer keys remain provisional and must not be treated as validated.
+- `VERIFIED_TEXTBOOK`: **106**.
+- `NEEDS_REVIEW`: **357**.
+- Fifteen corrected items without sufficient direct source verification were downgraded from `VERIFIED_TEXTBOOK` to `NEEDS_REVIEW` in the earlier pass rather than being represented as fully textbook-verified.
+- Forty-seven CH04 imported questions were individually checked against the K-2021 online comparison copy (SRC008); one CH04 item remains pending. This does not establish that the mirror is byte-identical to the user's Drive PDF.
+- The remaining imported questions have not all been individually answer-verified; their answer keys remain provisional and must not be treated as validated.
 
 ### Automated structural checks performed
 
@@ -98,9 +112,9 @@ These checks validate data structure, **not the academic correctness of every an
 
 ## 4. Remaining academic review
 
-- **CH04:** still requires a focused source-level review of definitions of socialist democracy, the socialist state and the socialist rule-of-law state. The current broad paraphrases should not be treated as formal textbook definitions.
+- **CH04:** the 48 previously pending imported questions were reviewed against the accessible K-2021 mirror. Forty-seven were corrected/annotated and promoted to `VERIFIED_TEXTBOOK`; one quotation-completion item (EXT_CH04_024) remains `NEEDS_REVIEW` because its exact wording was not confirmed in the textbook text. The chapter theory file itself still needs a separate full editorial pass, especially the Vietnamese rule-of-law-state section.
 - **CH01–CH07:** this is a targeted correction pass, not a line-by-line verification of every paragraph, formula, date, or assertion. The exact Drive PDF should be compared before declaring full edition-level verification.
-- **Question bank:** current inventory is 463 questions: 74 labelled `VERIFIED_TEXTBOOK` and 389 labelled `NEEDS_REVIEW`. This pass did not upgrade any question's verification status and did not individually re-check all 463 stems, options, answer keys, explanations and topic mappings. The 74 existing labels are inherited metadata, not a new certification from this audit.
+- **Question bank:** current inventory is 463 questions: 106 labelled `VERIFIED_TEXTBOOK` and 357 labelled `NEEDS_REVIEW`. The 106 include 47 CH04 items newly checked against SRC008; earlier inherited verification labels are not a blanket certification of every item.
 - **Videos:** previously identified curriculum/video mapping discrepancies (including VIDEO002 and CH06 records) remain outside this content correction. No video IDs or playlist order were changed.
 
 ## 5. Validation and deployment status
@@ -114,7 +128,7 @@ These checks validate data structure, **not the academic correctness of every an
 ## 6. Recommended next steps
 
 1. Obtain or verify the exact Drive PDF (or an official HCMUT/course source) to establish edition identity and page references.
-2. Complete the CH04 academic review and then re-read all seven chapters end-to-end.
-3. Audit the 389 `NEEDS_REVIEW` questions individually; separately sample and revalidate the 74 inherited `VERIFIED_TEXTBOOK` entries. Do not bulk-promote statuses.
+2. Complete a full editorial review of CH04 theory and resolve the remaining `CNXHKH_EXT_CH04_024` quotation item against a primary quotation source.
+3. Audit the remaining 357 `NEEDS_REVIEW` questions individually; separately sample and revalidate inherited `VERIFIED_TEXTBOOK` entries. Do not bulk-promote statuses.
 4. Run `npm run verify` in a repository checkout/CI environment and resolve any failures before merging.
 5. Audit video-to-topic associations without reordering the source playlist.
