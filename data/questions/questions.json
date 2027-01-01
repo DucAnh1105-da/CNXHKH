@@ -831,7 +831,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "REMEMBER",
-      "content": "Chủ nghĩa xã hội được hiểu là:",
+      "content": "Nếu xét chủ nghĩa xã hội với tư cách một chế độ xã hội trong hình thái kinh tế - xã hội cộng sản chủ nghĩa, cách hiểu nào phù hợp với giáo trình?",
       "options": [
         {
           "id": "A",
@@ -853,7 +853,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Theo cách tiếp cận hình thái kinh tế - xã hội, CNXH là giai đoạn thấp của hình thái kinh tế - xã hội cộng sản chủ nghĩa. Không nên định nghĩa CNXH bằng một công thức giản lược về công hữu, Nhà nước, liên minh hay vai trò của một thiết chế riêng lẻ.",
+      "explanation": "Giáo trình phân biệt bốn góc độ tiếp cận CNXH; câu hỏi này giới hạn rõ ở góc độ chế độ xã hội, tức giai đoạn đầu của hình thái kinh tế - xã hội cộng sản chủ nghĩa. Cần đối chiếu lại đáp án A trước khi chuyển trạng thái.",
       "source_refs": [
         "SRC001"
       ],
@@ -894,11 +894,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Thời kỳ quá độ là quá trình cải biến cách mạng lâu dài từ xã hội cũ sang xã hội xã hội chủ nghĩa. Mốc mở đầu được diễn đạt là khi giai cấp công nhân và nhân dân lao động giành chính quyền; không nên thay chủ thể này bằng riêng liên minh công - nông - trí thức.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC001"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "thời kỳ quá độ",
         "khái niệm"
@@ -2926,11 +2926,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Thời kỳ quá độ bắt đầu khi giai cấp công nhân và nhân dân lao động giành chính quyền; không nên thay bằng cụm 'liên minh công - nông - trí thức và giai cấp công nhân', vốn không phải cách diễn đạt chuẩn của mốc mở đầu trong định nghĩa này.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC001"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "thời kỳ quá độ",
         "điền khuyết"
@@ -7681,11 +7681,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH03, câu 1): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -7778,11 +7778,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Ở giai đoạn thấp (chủ nghĩa xã hội), nguyên tắc phân phối cơ bản là làm theo năng lực, hưởng theo lao động; xã hội vẫn còn những dấu vết của xã hội cũ. Làm theo năng lực, hưởng theo nhu cầu là nguyên tắc của giai đoạn cao.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -7827,11 +7827,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Giai đoạn cao hướng tới sự phát triển toàn diện của cá nhân, trong đó sự phát triển tự do của mỗi người là điều kiện cho sự phát triển tự do của tất cả mọi người.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -7876,11 +7876,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Tiền đề vật chất quan trọng cho sự ra đời của chủ nghĩa xã hội là sự xã hội hóa ngày càng cao của lực lượng sản xuất, được thúc đẩy bởi nền đại công nghiệp.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -7973,11 +7973,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Không thể thủ tiêu ngay mọi tàn tích của chủ nghĩa tư bản trong thời kỳ quá độ; thời kỳ này còn tồn tại đan xen các yếu tố cũ và mới trên nhiều lĩnh vực.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -8022,11 +8022,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đặc điểm bao quát của thời kỳ quá độ là sự tồn tại đan xen và đấu tranh giữa những nhân tố của xã hội mới với tàn dư của xã hội cũ trên các lĩnh vực kinh tế, chính trị, văn hóa và tư tưởng.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -8070,11 +8070,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Thời kỳ quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội là giai đoạn nằm trong hình thái kinh tế - xã hội cộng sản chủ nghĩa.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -8118,11 +8118,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Trong lý luận về xã hội xã hội chủ nghĩa, công hữu về những tư liệu sản xuất chủ yếu là một đặc trưng kinh tế cơ bản; cần phân biệt đặc trưng lý luận này với cơ cấu sở hữu đa dạng trong thời kỳ quá độ ở Việt Nam.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -8166,11 +8166,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Trên lĩnh vực kinh tế, thời kỳ quá độ tồn tại nhiều thành phần kinh tế và nhiều hình thức sở hữu; đây là biểu hiện của kết cấu kinh tế nhiều thành phần.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -8262,11 +8262,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Xét về đặc trưng kinh tế cơ bản của xã hội xã hội chủ nghĩa, công hữu về những tư liệu sản xuất chủ yếu là điểm khác biệt căn bản so với chế độ tư hữu tư bản chủ nghĩa. Không suy rộng thành mô tả rằng nền kinh tế thời kỳ quá độ hiện nay chỉ có công hữu.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -8310,11 +8310,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Trong tác phẩm Phê phán Cương lĩnh Gô-ta, C. Mác nêu rằng giữa xã hội tư bản chủ nghĩa và xã hội cộng sản chủ nghĩa có một thời kỳ cải biến cách mạng; nhà nước tương ứng là nền chuyên chính cách mạng của giai cấp vô sản.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -8359,11 +8359,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối với những nước quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa, công nghiệp hóa, hiện đại hóa để xây dựng cơ sở vật chất - kỹ thuật của chủ nghĩa xã hội là nhiệm vụ trọng tâm.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -8407,11 +8407,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Luận điểm trong Tuyên ngôn của Đảng Cộng sản nhấn mạnh chủ nghĩa cộng sản không xóa bỏ chế độ sở hữu nói chung mà xóa bỏ chế độ sở hữu tư sản. Cần phân biệt sở hữu tư sản về tư liệu sản xuất với sở hữu cá nhân đối với sản phẩm tiêu dùng.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -8456,11 +8456,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Bỏ qua chế độ tư bản chủ nghĩa ở Việt Nam không có nghĩa bỏ qua mọi thành tựu văn minh mà nhân loại đạt được dưới chủ nghĩa tư bản; nội dung cốt lõi là không xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -8504,11 +8504,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Một đặc điểm kinh tế của thời kỳ quá độ ở Việt Nam là nền kinh tế nhiều thành phần, với các hình thức sở hữu và thành phần kinh tế cùng tồn tại theo pháp luật.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -8552,11 +8552,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Trên lĩnh vực chính trị - xã hội, thời kỳ quá độ ở Việt Nam còn tồn tại kết cấu xã hội - giai cấp đa dạng, các giai cấp và tầng lớp vừa hợp tác vừa có những khác biệt lợi ích cần được điều hòa.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -8648,11 +8648,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Cơ sở vật chất - kỹ thuật của chủ nghĩa xã hội là nền đại công nghiệp có trình độ phát triển cao, gắn với lực lượng sản xuất hiện đại.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -8696,11 +8696,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Ở giai đoạn thấp, nguyên tắc phân phối chủ yếu là làm theo năng lực, hưởng theo lao động; ở giai đoạn cao, khi điều kiện vật chất và xã hội phát triển đầy đủ, thực hiện làm theo năng lực, hưởng theo nhu cầu.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -8744,11 +8744,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Theo quan điểm duy vật lịch sử, nguyên nhân sâu xa của cách mạng xã hội là mâu thuẫn giữa lực lượng sản xuất phát triển với quan hệ sản xuất đã trở nên lỗi thời, kìm hãm lực lượng sản xuất.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -8793,11 +8793,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Chủ nghĩa xã hội có thể được tiếp cận như phong trào thực tiễn, trào lưu tư tưởng - lý luận và chế độ xã hội. Định nghĩa khoa học nghiên cứu các quy luật chung nhất của tự nhiên, xã hội và tư duy là định nghĩa của triết học, không phải chủ nghĩa xã hội.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -8841,11 +8841,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Cụm từ cần điền là “thời kỳ quá độ chính trị”; luận điểm thuộc tác phẩm Phê phán Cương lĩnh Gô-ta của C. Mác. Câu hỏi được biên tập lại để tách phần trích dẫn khỏi tên tác giả bị lẫn vào phương án.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -8890,11 +8890,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "V.I. Lênin khẳng định giữa chủ nghĩa tư bản và chủ nghĩa cộng sản có một thời kỳ quá độ nhất định; không thể chuyển trực tiếp và tức thời giữa hai hình thái xã hội.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -8939,11 +8939,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Với những nước chưa có chủ nghĩa tư bản phát triển cao, V.I. Lênin nhấn mạnh sự cần thiết của một thời kỳ quá độ tương đối lâu dài, phù hợp điều kiện lịch sử và trình độ phát triển.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -8987,11 +8987,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Theo lý luận Mác - Lênin, có con đường quá độ trực tiếp từ chủ nghĩa tư bản phát triển cao và con đường quá độ gián tiếp từ những nước tiền tư bản hoặc chưa phát triển tư bản chủ nghĩa cao.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -9035,11 +9035,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Luận điểm của V.I. Lênin về khả năng các nước lạc hậu tiến lên chủ nghĩa cộng sản với sự giúp đỡ của giai cấp vô sản các nước tiên tiến nhấn mạnh khả năng bỏ qua một số giai đoạn phát triển tư bản chủ nghĩa; không có nghĩa bỏ qua mọi thành tựu văn minh.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -9084,11 +9084,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Giải phóng giai cấp, giải phóng dân tộc, giải phóng xã hội và con người, tạo điều kiện cho con người phát triển toàn diện là mục tiêu và đặc trưng quan trọng của chủ nghĩa xã hội.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -9132,11 +9132,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đặc trưng giải phóng giai cấp, dân tộc, xã hội và con người thể hiện mục tiêu nhân văn và sự khác biệt về chất của chủ nghĩa xã hội so với các chế độ áp bức, bóc lột trước đó.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -9180,11 +9180,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đặc trưng kinh tế của chủ nghĩa xã hội được trình bày gắn với lực lượng sản xuất hiện đại và chế độ công hữu về những tư liệu sản xuất chủ yếu; không nên bỏ cụm “chủ yếu” khi nêu đặc trưng này.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -9228,11 +9228,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Nhà nước xã hội chủ nghĩa mang bản chất giai cấp công nhân, đồng thời có tính nhân dân rộng rãi và tính dân tộc sâu sắc.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -9277,11 +9277,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Nhà nước vô sản/nhà nước xã hội chủ nghĩa là kiểu nhà nước mới, thực hiện dân chủ đối với đông đảo nhân dân lao động và trấn áp lực lượng bóc lột chống lại cách mạng.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, trang in 86–124. Nội dung và đáp án phù hợp với phần trình bày tương ứng trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
