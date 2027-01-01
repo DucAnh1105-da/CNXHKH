@@ -548,7 +548,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Là giai cấp lớn lao động, không sở hữu tư liệu sản xuất."
+          "text": "Là giai cấp lao động làm thuê, về cơ bản không sở hữu tư liệu sản xuất chủ yếu."
         },
         {
           "id": "B",
@@ -787,10 +787,10 @@
       "id": "CNXHKH_CH02_0010",
       "chapter_id": "CH02",
       "topic": "Sứ mệnh lịch sử",
-      "type": "SHORT_ANSWER",
+      "type": "SINGLE_CHOICE",
       "difficulty": "HARD",
       "cognitive_level": "ANALYZE",
-      "content": "Phân tích ngắn gọn: vì sao phải coi giai cấp công nhân là hạt nhân của phong trào xây dựng xã hội chủ nghĩa, đồng thời không phủ nhận vai trò của các giai cấp, tầng lớp khác?",
+      "content": "Lý do nào giải thích vì sao giai cấp công nhân được coi là hạt nhân của phong trào xây dựng chủ nghĩa xã hội nhưng vẫn cần liên minh với các giai cấp, tầng lớp khác?",
       "options": [
         {
           "id": "A",
@@ -2058,7 +2058,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Cộng đồng chính trị - xã hội hình thành trong lịch sử, gắn với lãnh thổ, đời sống kinh tế, ngôn ngữ giao tiếp, văn hóa và tâm lý tương đối ổn định."
+          "text": "Cộng đồng chính trị - xã hội hình thành trong lịch sử, có lãnh thổ ổn định, đời sống kinh tế thống nhất, ngôn ngữ chung, nền văn hóa và tâm lý tương đối ổn định, cùng một nhà nước độc lập."
         },
         {
           "id": "B",
@@ -2671,7 +2671,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Tự nguyện, một vợ một chồng, vợ chồng bình đẳng, không cưỡng ép, tảo hôn."
+          "text": "Tự nguyện, một vợ một chồng, vợ chồng bình đẳng, không cưỡng ép và không tảo hôn."
         },
         {
           "id": "B",
@@ -11482,7 +11482,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Hình thái kinh tế - xã hội nào dưới đây không có nền dân chủ?",
+      "content": "Sau khi chế độ chiếm hữu nô lệ tan rã, chế độ nào thay thế nền dân chủ chủ nô theo trình bày của giáo trình?",
       "options": [
         {
           "id": "A",
@@ -11504,7 +11504,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án B. Trong phần lịch sử phát triển dân chủ, giáo trình mô tả chế độ phong kiến là chế độ độc tài chuyên chế; dân chủ chủ nô đã bị xóa bỏ, chưa có một nền dân chủ phong kiến với tư cách chế độ chính trị (Giáo trình 2021, tr. 109).",
+      "explanation": "Giáo trình nêu sau khi chế độ chiếm hữu nô lệ tan rã, nền dân chủ chủ nô bị xóa bỏ và được thay bằng chế độ độc tài chuyên chế phong kiến. Câu hỏi được giới hạn theo trình tự lịch sử để tránh nhầm với sự tiêu vong của nhà nước và dân chủ với tư cách thể chế ở xã hội cộng sản chủ nghĩa (K-2021, Chương 4, tr. 121–122).",
       "source_refs": [
         "SRC008"
       ],
@@ -11696,7 +11696,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 1): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Văn kiện Đại hội XII xác định tăng cường khối đại đoàn kết toàn dân tộc trên nền tảng liên minh công nhân - nông dân - trí thức do Đảng lãnh đạo; từ cần điền là “nền tảng” (K-2021, Chương 5).",
       "source_refs": [
         "SRC008"
       ],
@@ -11744,7 +11744,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 2): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Cơ cấu xã hội là tổng thể các cộng đồng người cùng toàn bộ những mối quan hệ xã hội do sự tác động lẫn nhau của các cộng đồng đó tạo nên. Phương án B khớp định nghĩa này (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -11792,7 +11792,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 3): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Cơ cấu xã hội - giai cấp là hệ thống các giai cấp, tầng lớp tồn tại khách quan và quan hệ giữa họ về sở hữu tư liệu sản xuất, tổ chức quản lý sản xuất, địa vị chính trị - xã hội. Vì vậy chọn C (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -11888,7 +11888,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 5): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Sự biến đổi của cơ cấu xã hội - giai cấp gắn liền và bị chi phối bởi sự biến đổi của cơ cấu kinh tế; do đó đáp án là cơ cấu kinh tế (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -11936,7 +11936,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 6): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Cơ cấu xã hội - giai cấp Việt Nam thời kỳ quá độ gồm công nhân, nông dân, đội ngũ trí thức, doanh nhân và các tầng lớp khác; vì vậy phương án tổng hợp A, B, C là đúng (K-2021, Chương 5, mục III.1).",
       "source_refs": [
         "SRC008"
       ],
@@ -11984,7 +11984,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 7): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Cơ cấu xã hội - giai cấp có vị trí trung tâm và sự biến đổi của nó tác động đến các cơ cấu xã hội khác, từ đó ảnh hưởng toàn bộ cơ cấu xã hội. Vì vậy chọn A (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -12032,7 +12032,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 8): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Cơ cấu xã hội - giai cấp là căn cứ quan trọng để hoạch định chính sách phát triển kinh tế, văn hóa và xã hội phù hợp từng giai đoạn; chọn A (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -12129,7 +12129,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 10): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Giáo trình nêu bộ phận “công nhân hiện đại”, “công nhân tri thức” ngày càng lớn mạnh cùng công nghiệp hóa, kinh tế tri thức và Cách mạng công nghiệp lần thứ tư; chọn B (K-2021, Chương 5, mục III.1).",
       "source_refs": [
         "SRC008"
       ],
@@ -12177,7 +12177,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 11): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Đại hội XII xác định khối đại đoàn kết toàn dân tộc được xây dựng trên nền tảng liên minh giai cấp công nhân với giai cấp nông dân và đội ngũ trí thức do Đảng lãnh đạo; chọn C (K-2021, Chương 5, mục III.2).",
       "source_refs": [
         "SRC008"
       ],
@@ -12225,7 +12225,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 12): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Giáo trình mô tả trình độ chuyên môn, kỹ năng và bộ phận công nhân tri thức ngày càng tăng; xu hướng được hỏi là tri thức hóa, chọn A (K-2021, Chương 5, mục III.1).",
       "source_refs": [
         "SRC008"
       ],
@@ -12273,7 +12273,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 13): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Trong thời kỳ quá độ, lợi ích giữa các giai cấp, tầng lớp vừa có điểm thống nhất vừa có mâu thuẫn ở những mức độ khác nhau; điều đó làm nảy sinh đồng thời liên minh và đấu tranh. Chọn C (K-2021, Chương 5, mục II).",
       "source_refs": [
         "SRC008"
       ],
@@ -12321,7 +12321,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 14): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Nội dung chính trị của liên minh hướng tới cơ sở chính trị - xã hội vững chắc, giữ vững vai trò lãnh đạo của Đảng và xây dựng, bảo vệ chế độ chính trị. Chọn A (K-2021, Chương 5, mục II.2.a).",
       "source_refs": [
         "SRC008"
       ],
@@ -12369,7 +12369,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 15): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Cơ cấu xã hội - giai cấp biến đổi theo sự biến đổi của cơ cấu kinh tế; cơ cấu kinh tế là yếu tố có ý nghĩa quyết định được giáo trình nêu trực tiếp. Chọn A (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -12417,7 +12417,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 16): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Nền kinh tế nhiều thành phần, nhiều hình thức sở hữu và sự chuyển đổi cơ cấu kinh tế làm cơ cấu xã hội - giai cấp trở nên đa dạng, phức tạp. Chọn B (K-2021, Chương 5, mục I và III.1).",
       "source_refs": [
         "SRC008"
       ],
@@ -12465,7 +12465,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 17): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Liên minh hình thành từ nhu cầu và lợi ích kinh tế chung giữa công nhân, nông dân, trí thức và các lực lượng xã hội; đây là nguyên nhân cơ bản được hỏi. Chọn A (K-2021, Chương 5, mục II.2).",
       "source_refs": [
         "SRC008"
       ],
@@ -12513,7 +12513,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 18): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Các lực lượng liên minh vì có những lợi ích, nhu cầu và mục tiêu chung, dù vị trí và lợi ích cụ thể không hoàn toàn đồng nhất. Chọn A (K-2021, Chương 5, mục II.2).",
       "source_refs": [
         "SRC008"
       ],
@@ -12561,7 +12561,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 19): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Giáo trình phân tích quan hệ giai cấp trong thời kỳ quá độ vừa có mâu thuẫn, đấu tranh, vừa có liên minh và xu hướng xích lại gần nhau; đây là hai mặt cùng tồn tại của quan hệ giai cấp. Chọn A (K-2021, Chương 5, mục I và II).",
       "source_refs": [
         "SRC008"
       ],
@@ -12609,7 +12609,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 20): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Cơ cấu xã hội là tổng thể các cộng đồng người và các quan hệ xã hội hình thành từ sự tác động qua lại giữa họ; phương án B diễn đạt đúng khái niệm (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -12657,7 +12657,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 21): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Định nghĩa cơ cấu xã hội - giai cấp tập trung vào hệ thống giai cấp, tầng lớp và quan hệ sở hữu, quản lý sản xuất, địa vị chính trị - xã hội; chọn A (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -12705,7 +12705,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 22): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Giáo trình khẳng định cơ cấu xã hội - giai cấp giữ vị trí trung tâm trong hệ thống cơ cấu xã hội vì gắn trực tiếp với sở hữu, tổ chức sản xuất và địa vị xã hội; chọn C (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -12849,7 +12849,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 25): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Văn kiện Đại hội XIII được giáo trình trích dẫn yêu cầu phát triển đội ngũ doanh nhân lớn mạnh về số lượng, chất lượng, đạo đức và năng lực quản trị; chỗ trống là “đội ngũ doanh nhân”, chọn D (K-2021, Chương 5, mục III.1).",
       "source_refs": [
         "SRC008"
       ],
@@ -12898,7 +12898,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 26): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Giáo trình xác định giai cấp công nhân Việt Nam là giai cấp lãnh đạo cách mạng thông qua đội tiên phong là Đảng Cộng sản Việt Nam; chọn B (K-2021, Chương 5, mục III.1).",
       "source_refs": [
         "SRC008"
       ],
@@ -12946,7 +12946,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 27): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Giai cấp công nhân được nêu là lực lượng đi đầu trong công nghiệp hóa, hiện đại hóa đất nước và là lực lượng nòng cốt trong liên minh; chọn B (K-2021, Chương 5, mục III.1).",
       "source_refs": [
         "SRC008"
       ],
@@ -12994,7 +12994,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 28): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Đẩy mạnh công nghiệp hóa, hiện đại hóa đồng thời giải quyết quan hệ giữa tăng trưởng với tiến bộ, công bằng xã hội là một phương hướng xây dựng cơ cấu xã hội - giai cấp; chọn A (K-2021, Chương 5, mục III.2.b).",
       "source_refs": [
         "SRC008"
       ],
@@ -13042,7 +13042,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 29): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Nội dung kinh tế của liên minh là hợp tác giữa công nghiệp, nông nghiệp, dịch vụ, khoa học - công nghệ và các lực lượng liên quan để phát triển nền kinh tế; chọn B (K-2021, Chương 5, mục II.2.a).",
       "source_refs": [
         "SRC008"
       ],
@@ -13091,7 +13091,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 30): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Xây dựng Nhà nước pháp quyền xã hội chủ nghĩa và hoàn thiện nền dân chủ xã hội chủ nghĩa thuộc nội dung chính trị của liên minh; chọn C (K-2021, Chương 5, mục II.2.a).",
       "source_refs": [
         "SRC008"
       ],
@@ -13140,7 +13140,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 31): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Định nghĩa cơ cấu xã hội nhấn mạnh các cộng đồng người và toàn bộ quan hệ xã hội do sự tác động qua lại của họ tạo nên; chọn A (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -13336,7 +13336,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 35): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Cơ cấu xã hội - giai cấp là bộ phận cơ bản, quan trọng vì liên quan trực tiếp đến sở hữu tư liệu sản xuất, tổ chức lao động, quyền lực và phân phối lợi ích; chọn A (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -13432,7 +13432,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 37): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Giáo trình xác định cơ cấu xã hội - giai cấp giữ vị trí trung tâm trong hệ thống cơ cấu xã hội; chọn C (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -13480,7 +13480,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 38): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Mô tả trong câu hỏi trùng với định nghĩa cơ cấu xã hội - giai cấp: các giai cấp, tầng lớp và quan hệ sở hữu, quản lý sản xuất, địa vị chính trị - xã hội; chọn D (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -13528,7 +13528,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 39): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Quan hệ về sở hữu tư liệu sản xuất, tổ chức quản lý và địa vị chính trị - xã hội là nội dung đặc trưng của cơ cấu xã hội - giai cấp; chọn D (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -13576,7 +13576,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 40): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Muốn xây dựng chính sách phù hợp với từng giai cấp, tầng lớp cần căn cứ vào cơ cấu xã hội - giai cấp; chọn D (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -13624,7 +13624,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 41): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Giáo trình nêu các quy luật về biến đổi cơ cấu xã hội - giai cấp gắn với cơ cấu kinh tế, tính đa dạng và quan hệ vừa đấu tranh vừa liên minh. Tác động dân số, tôn giáo có thể ảnh hưởng nhưng không phải một quy luật cơ bản được liệt kê trong câu hỏi; chọn D (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -13672,7 +13672,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 42): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Sự tồn tại nhiều hình thức sở hữu và nhiều thành phần kinh tế là cơ sở kinh tế làm xuất hiện nhiều giai cấp, tầng lớp trong thời kỳ quá độ; chọn A (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -13720,7 +13720,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 43): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Trong cơ cấu xã hội - giai cấp thời kỳ quá độ ở Việt Nam, giai cấp công nhân giữ vai trò chủ đạo, lãnh đạo và đi đầu trong công nghiệp hóa, hiện đại hóa; chọn A (K-2021, Chương 5, mục III.1).",
       "source_refs": [
         "SRC008"
       ],
@@ -13768,7 +13768,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 44): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Liên minh giai cấp, tầng lớp được định nghĩa là sự liên kết, hợp tác, hỗ trợ giữa các giai cấp, tầng lớp nhằm thực hiện nhu cầu và lợi ích chung; chọn B (K-2021, Chương 5, mục II.2).",
       "source_refs": [
         "SRC008"
       ],
@@ -13816,7 +13816,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 45): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Giáo trình nêu cơ cấu xã hội - giai cấp biến đổi gắn liền và bị quy định bởi sự biến đổi của cơ cấu kinh tế; chọn B (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -13864,7 +13864,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 47): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "V.I. Lênin gọi chuyên chính vô sản là một hình thức đặc biệt của liên minh giai cấp giữa giai cấp vô sản và đông đảo những tầng lớp lao động không phải vô sản. Với thứ tự phương án hiện tại, đáp án là B (K-2021, Chương 5, tr. 176–177).",
       "source_refs": [
         "SRC008"
       ],
@@ -13912,7 +13912,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 49): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Giáo trình dẫn lại luận điểm của Mác và Ăngghen rằng nông dân là “người bạn đồng minh tự nhiên” của giai cấp công nhân trong đấu tranh chống áp bức, bóc lột; chọn B (K-2021, Chương 5, mục II).",
       "source_refs": [
         "SRC008"
       ],
@@ -14566,25 +14566,25 @@
       "options": [
         {
           "id": "A",
-          "text": "Địa bàn cư trú của dân tộc"
+          "text": "Cộng đồng về ngôn ngữ."
         },
         {
           "id": "B",
-          "text": "Trình độ phát triển của dân tộc"
+          "text": "Cộng đồng về văn hóa."
         },
         {
           "id": "C",
-          "text": "Bản sắc văn hóa của dân tộc"
+          "text": "Ý thức tự giác tộc người."
         },
         {
           "id": "D",
-          "text": "Chế độ chính trị của dân tộc"
+          "text": "Địa bàn cư trú chung."
         }
       ],
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6, tr. 199–200. Đã sửa đáp án từ bản nhập sai: giáo trình xác định cộng đồng ngôn ngữ là tiêu chí cơ bản để phân biệt các tộc người; ý thức tự giác tộc người là tiêu chí quan trọng nhất để phân định.",
+      "explanation": "Giáo trình phân biệt rõ: cộng đồng về ngôn ngữ là tiêu chí cơ bản để phân biệt các tộc người; ý thức tự giác tộc người là tiêu chí quan trọng nhất và có vị trí quyết định đối với sự tồn tại, phát triển của mỗi tộc người. Không được nhầm hai tiêu chí này (K-2021, Chương 6, tr. 199–200).",
       "source_refs": [
         "SRC008"
       ],
@@ -21551,7 +21551,7 @@
       "options": [
         {
           "id": "A",
-          "text": "7."
+          "text": "2007."
         },
         {
           "id": "B",
