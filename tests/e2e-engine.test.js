@@ -50,8 +50,11 @@ test("real data: partially correct multiple choice is marked wrong", () => {
 
 test("real data: every type is present and every correct answer exists", () => {
   const types = new Set(qs.map((q) => q.type));
-  for (const t of ["SINGLE_CHOICE", "MULTIPLE_CHOICE", "TRUE_FALSE", "FILL_BLANK", "SHORT_ANSWER"]) {
+  for (const t of ["SINGLE_CHOICE", "MULTIPLE_CHOICE", "TRUE_FALSE", "FILL_BLANK"]) {
     assert.ok(types.has(t), `missing type ${t}`);
+  }
+  for (const q of qs.filter((item) => item.type === "SHORT_ANSWER")) {
+    assert.equal(q.options.length, 0, `${q.id}: short-answer items must not be multiple-choice questions`);
   }
   for (const q of qs) {
     for (const a of q.correct_answer) {

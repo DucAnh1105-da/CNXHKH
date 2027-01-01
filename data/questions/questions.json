@@ -548,7 +548,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Là giai cấp lớn lao động, không sở hữu tư liệu sản xuất."
+          "text": "Là giai cấp lao động làm thuê, về cơ bản không sở hữu tư liệu sản xuất chủ yếu."
         },
         {
           "id": "B",
@@ -753,7 +753,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Giai cấp công nhân không chỉ gắn với sản xuất công nghiệp mà còn có mặt trong nông nghiệp, công nghiệp công nghệ cao, kinh tế số và các ngành dịch vụ; bản chất giai cấp vẫn giữ nguyên."
+          "text": "Giai cấp công nhân hiện nay có cơ cấu ngành nghề đa dạng, làm việc trong công nghiệp hiện đại, công nghệ cao, kinh tế số và một số ngành dịch vụ; vị trí cơ bản trong quan hệ sản xuất tư bản chủ nghĩa vẫn gắn với việc bán sức lao động."
         },
         {
           "id": "B",
@@ -771,7 +771,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Công nghiệp hóa, hiện đại hóa và kinh tế số làm cơ cấu ngành nghề thay đổi, nhưng quan hệ không sở hữu tư liệu sản xuất và bán sức lao động vẫn là cơ sở của giai cấp công nhân. Tính tiên phong gắn với lợi ích và vai trò lãnh đạo, không với một ngành nghề cố định.",
+      "explanation": "Công nghiệp hóa, công nghệ cao và kinh tế số làm cơ cấu nghề nghiệp của công nhân thay đổi, nhưng trong quan hệ sản xuất tư bản chủ nghĩa, vị trí cơ bản của họ vẫn gắn với việc không sở hữu tư liệu sản xuất chủ yếu và phải bán sức lao động. Không nên diễn đạt rằng mọi đặc điểm của giai cấp công nhân bất biến.",
       "source_refs": [
         "SRC001"
       ],
@@ -787,10 +787,10 @@
       "id": "CNXHKH_CH02_0010",
       "chapter_id": "CH02",
       "topic": "Sứ mệnh lịch sử",
-      "type": "SHORT_ANSWER",
+      "type": "SINGLE_CHOICE",
       "difficulty": "HARD",
       "cognitive_level": "ANALYZE",
-      "content": "Phân tích ngắn gọn: vì sao phải coi giai cấp công nhân là hạt nhân của phong trào xây dựng xã hội chủ nghĩa, đồng thời không phủ nhận vai trò của các giai cấp, tầng lớp khác?",
+      "content": "Lý do nào giải thích vì sao giai cấp công nhân được coi là hạt nhân của phong trào xây dựng chủ nghĩa xã hội nhưng vẫn cần liên minh với các giai cấp, tầng lớp khác?",
       "options": [
         {
           "id": "A",
@@ -1525,11 +1525,11 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "APPLY",
-      "content": "Bầu cử trong Nhà nước XHCN được xem là:",
+      "content": "Bầu cử trong Nhà nước xã hội chủ nghĩa được xem là:",
       "options": [
         {
           "id": "A",
-          "text": "Một biểu hiện trực tiếp của dân chủ, giúp nhân dân lựa chọn người đại diện và giám sát hoạt động chính trị."
+          "text": "Một hình thức dân chủ đại diện quan trọng, giúp nhân dân lựa chọn người đại diện và giám sát hoạt động chính trị."
         },
         {
           "id": "B",
@@ -1547,7 +1547,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Bầu cử là hình thức dân chủ quan trọng, gắn với đại diện, trách nhiệm và giám sát. Hiệu quả của bầu cử phụ thuộc điều kiện chính trị - xã hội và chất lượng công tác bầu cử.",
+      "explanation": "Bầu cử là hình thức dân chủ đại diện quan trọng, tạo cơ chế để nhân dân lựa chọn người đại diện và giám sát quyền lực; cần phân biệt dân chủ đại diện với các hình thức dân chủ trực tiếp.",
       "source_refs": [
         "SRC001"
       ],
@@ -1566,7 +1566,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "HARD",
       "cognitive_level": "ANALYZE",
-      "content": "Giới thiệu nào sau đây về kiểm tra, giám sát trong Nhà nước XHCN là đúng?",
+      "content": "Nhận định nào sau đây về kiểm tra, giám sát trong Nhà nước XHCN là đúng?",
       "options": [
         {
           "id": "A",
@@ -1932,29 +1932,29 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Động lực chủ yếu của sự phát triển xã hội theo quan điểm duy vật lịch sử là:",
+      "content": "Theo quan điểm duy vật lịch sử, mâu thuẫn cơ bản thúc đẩy sự vận động và thay thế các phương thức sản xuất là mâu thuẫn giữa:",
       "options": [
         {
           "id": "A",
-          "text": "Sự phát triển của lực lượng sản xuất, quan hệ sản xuất và trình độ con người."
+          "text": "Lực lượng sản xuất và quan hệ sản xuất."
         },
         {
           "id": "B",
-          "text": "Chỉ là ý chí của cá nhân có tiền."
+          "text": "Cá nhân và cộng đồng."
         },
         {
           "id": "C",
-          "text": "Chỉ là tự nhiên và thời tiết."
+          "text": "Tự nhiên và xã hội."
         },
         {
           "id": "D",
-          "text": "Chỉ là sự thay đổi ngôn ngữ."
+          "text": "Ngôn ngữ và văn hóa."
         }
       ],
       "correct_answer": [
         "A"
       ],
-      "explanation": "Duy vật lịch sử xem sản xuất - quan hệ sản xuất làm cơ sở, con người và lực lượng sản xuất là chủ thể. Các yếu tố khác có tác động nhưng không thay thế quy luật cơ bản.",
+      "explanation": "Khi lực lượng sản xuất phát triển đến mức mâu thuẫn với quan hệ sản xuất hiện có, quan hệ sản xuất cần được cải biến cho phù hợp; mâu thuẫn này thúc đẩy sự vận động và thay thế phương thức sản xuất theo quan điểm duy vật lịch sử.",
       "source_refs": [
         "SRC001"
       ],
@@ -2058,7 +2058,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Cộng đồng chính trị - xã hội hình thành trong lịch sử, gắn với lãnh thổ, đời sống kinh tế, ngôn ngữ giao tiếp, văn hóa và tâm lý tương đối ổn định."
+          "text": "Cộng đồng chính trị - xã hội hình thành trong lịch sử, có lãnh thổ ổn định, đời sống kinh tế thống nhất, ngôn ngữ chung, nền văn hóa và tâm lý tương đối ổn định, cùng một nhà nước độc lập."
         },
         {
           "id": "B",
@@ -2076,7 +2076,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Theo nghĩa rộng, dân tộc (Nation) là cộng đồng ổn định làm thành nhân dân một nước, có lãnh thổ riêng, nền kinh tế thống nhất, ngôn ngữ chung, ý thức thống nhất và nhà nước độc lập; các đặc trưng gắn bó trong lịch sử (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -2158,7 +2158,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Chính sách dân tộc của Đảng và Nhà nước dựa trên các nguyên tắc bình đẳng, đoàn kết, tương trợ, giúp nhau cùng phát triển; không phân biệt đối xử và tôn trọng quyền, lợi ích hợp pháp của các dân tộc (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -2526,7 +2526,7 @@
         "C",
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Giáo trình liệt kê bốn chức năng cơ bản của gia đình: tái sản xuất ra con người; nuôi dưỡng, giáo dục; kinh tế và tổ chức tiêu dùng; thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm. Cả bốn phương án đều đúng (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -2671,7 +2671,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Tự nguyện, một vợ một chồng, vợ chồng bình đẳng, không cưỡng ép, tảo hôn."
+          "text": "Tự nguyện, một vợ một chồng, vợ chồng bình đẳng, không cưỡng ép và không tảo hôn."
         },
         {
           "id": "B",
@@ -2872,7 +2872,7 @@
       "type": "TRUE_FALSE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Chủ nghĩa xã hội khoa học ra đời gắn với sự ra đời của chế độ công nghiệp hóa (CNTB) và với C. Mác - Ph. Ăngghen, thể hiện qua Tuyên ngôn của Đảng Cộng sản (1848).",
+      "content": "Chủ nghĩa xã hội khoa học ra đời gắn với sự ra đời và phát triển của chủ nghĩa tư bản, với C. Mác - Ph. Ăngghen, thể hiện qua Tuyên ngôn của Đảng Cộng sản (1848).",
       "options": [
         {
           "id": "TRUE",
@@ -4907,7 +4907,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Trong chủ nghĩa tư bản, giai cấp công nhân có mấy đặc trưng cơ bản?",
+      "content": "Theo giáo trình, giai cấp công nhân được xác định trên mấy phương diện cơ bản?",
       "options": [
         {
           "id": "A",
@@ -11482,7 +11482,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Hình thái kinh tế - xã hội nào dưới đây không có nền dân chủ?",
+      "content": "Sau khi chế độ chiếm hữu nô lệ tan rã, chế độ nào thay thế nền dân chủ chủ nô theo trình bày của giáo trình?",
       "options": [
         {
           "id": "A",
@@ -11504,7 +11504,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án B. Trong phần lịch sử phát triển dân chủ, giáo trình mô tả chế độ phong kiến là chế độ độc tài chuyên chế; dân chủ chủ nô đã bị xóa bỏ, chưa có một nền dân chủ phong kiến với tư cách chế độ chính trị (Giáo trình 2021, tr. 109).",
+      "explanation": "Giáo trình nêu sau khi chế độ chiếm hữu nô lệ tan rã, nền dân chủ chủ nô bị xóa bỏ và được thay bằng chế độ độc tài chuyên chế phong kiến. Câu hỏi được giới hạn theo trình tự lịch sử để tránh nhầm với sự tiêu vong của nhà nước và dân chủ với tư cách thể chế ở xã hội cộng sản chủ nghĩa (K-2021, Chương 4, tr. 121–122).",
       "source_refs": [
         "SRC008"
       ],
@@ -11696,7 +11696,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 1): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Văn kiện Đại hội XII xác định tăng cường khối đại đoàn kết toàn dân tộc trên nền tảng liên minh công nhân - nông dân - trí thức do Đảng lãnh đạo; từ cần điền là “nền tảng” (K-2021, Chương 5).",
       "source_refs": [
         "SRC008"
       ],
@@ -11744,7 +11744,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 2): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Cơ cấu xã hội là tổng thể các cộng đồng người cùng toàn bộ những mối quan hệ xã hội do sự tác động lẫn nhau của các cộng đồng đó tạo nên. Phương án B khớp định nghĩa này (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -11792,7 +11792,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 3): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Cơ cấu xã hội - giai cấp là hệ thống các giai cấp, tầng lớp tồn tại khách quan và quan hệ giữa họ về sở hữu tư liệu sản xuất, tổ chức quản lý sản xuất, địa vị chính trị - xã hội. Vì vậy chọn C (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -11888,7 +11888,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 5): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Sự biến đổi của cơ cấu xã hội - giai cấp gắn liền và bị chi phối bởi sự biến đổi của cơ cấu kinh tế; do đó đáp án là cơ cấu kinh tế (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -11936,7 +11936,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 6): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Cơ cấu xã hội - giai cấp Việt Nam thời kỳ quá độ gồm công nhân, nông dân, đội ngũ trí thức, doanh nhân và các tầng lớp khác; vì vậy phương án tổng hợp A, B, C là đúng (K-2021, Chương 5, mục III.1).",
       "source_refs": [
         "SRC008"
       ],
@@ -11984,7 +11984,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 7): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Cơ cấu xã hội - giai cấp có vị trí trung tâm và sự biến đổi của nó tác động đến các cơ cấu xã hội khác, từ đó ảnh hưởng toàn bộ cơ cấu xã hội. Vì vậy chọn A (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -12032,7 +12032,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 8): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Cơ cấu xã hội - giai cấp là căn cứ quan trọng để hoạch định chính sách phát triển kinh tế, văn hóa và xã hội phù hợp từng giai đoạn; chọn A (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -12129,7 +12129,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 10): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Giáo trình nêu bộ phận “công nhân hiện đại”, “công nhân tri thức” ngày càng lớn mạnh cùng công nghiệp hóa, kinh tế tri thức và Cách mạng công nghiệp lần thứ tư; chọn B (K-2021, Chương 5, mục III.1).",
       "source_refs": [
         "SRC008"
       ],
@@ -12177,7 +12177,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 11): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Đại hội XII xác định khối đại đoàn kết toàn dân tộc được xây dựng trên nền tảng liên minh giai cấp công nhân với giai cấp nông dân và đội ngũ trí thức do Đảng lãnh đạo; chọn C (K-2021, Chương 5, mục III.2).",
       "source_refs": [
         "SRC008"
       ],
@@ -12225,7 +12225,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 12): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Giáo trình mô tả trình độ chuyên môn, kỹ năng và bộ phận công nhân tri thức ngày càng tăng; xu hướng được hỏi là tri thức hóa, chọn A (K-2021, Chương 5, mục III.1).",
       "source_refs": [
         "SRC008"
       ],
@@ -12273,7 +12273,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 13): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Trong thời kỳ quá độ, lợi ích giữa các giai cấp, tầng lớp vừa có điểm thống nhất vừa có mâu thuẫn ở những mức độ khác nhau; điều đó làm nảy sinh đồng thời liên minh và đấu tranh. Chọn C (K-2021, Chương 5, mục II).",
       "source_refs": [
         "SRC008"
       ],
@@ -12321,7 +12321,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 14): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Nội dung chính trị của liên minh hướng tới cơ sở chính trị - xã hội vững chắc, giữ vững vai trò lãnh đạo của Đảng và xây dựng, bảo vệ chế độ chính trị. Chọn A (K-2021, Chương 5, mục II.2.a).",
       "source_refs": [
         "SRC008"
       ],
@@ -12369,7 +12369,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 15): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Cơ cấu xã hội - giai cấp biến đổi theo sự biến đổi của cơ cấu kinh tế; cơ cấu kinh tế là yếu tố có ý nghĩa quyết định được giáo trình nêu trực tiếp. Chọn A (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -12417,7 +12417,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 16): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Nền kinh tế nhiều thành phần, nhiều hình thức sở hữu và sự chuyển đổi cơ cấu kinh tế làm cơ cấu xã hội - giai cấp trở nên đa dạng, phức tạp. Chọn B (K-2021, Chương 5, mục I và III.1).",
       "source_refs": [
         "SRC008"
       ],
@@ -12465,7 +12465,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 17): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Liên minh hình thành từ nhu cầu và lợi ích kinh tế chung giữa công nhân, nông dân, trí thức và các lực lượng xã hội; đây là nguyên nhân cơ bản được hỏi. Chọn A (K-2021, Chương 5, mục II.2).",
       "source_refs": [
         "SRC008"
       ],
@@ -12513,7 +12513,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 18): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Các lực lượng liên minh vì có những lợi ích, nhu cầu và mục tiêu chung, dù vị trí và lợi ích cụ thể không hoàn toàn đồng nhất. Chọn A (K-2021, Chương 5, mục II.2).",
       "source_refs": [
         "SRC008"
       ],
@@ -12561,7 +12561,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 19): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Giáo trình phân tích quan hệ giai cấp trong thời kỳ quá độ vừa có mâu thuẫn, đấu tranh, vừa có liên minh và xu hướng xích lại gần nhau; đây là hai mặt cùng tồn tại của quan hệ giai cấp. Chọn A (K-2021, Chương 5, mục I và II).",
       "source_refs": [
         "SRC008"
       ],
@@ -12609,7 +12609,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 20): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Cơ cấu xã hội là tổng thể các cộng đồng người và các quan hệ xã hội hình thành từ sự tác động qua lại giữa họ; phương án B diễn đạt đúng khái niệm (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -12657,7 +12657,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 21): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Định nghĩa cơ cấu xã hội - giai cấp tập trung vào hệ thống giai cấp, tầng lớp và quan hệ sở hữu, quản lý sản xuất, địa vị chính trị - xã hội; chọn A (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -12705,7 +12705,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 22): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Giáo trình khẳng định cơ cấu xã hội - giai cấp giữ vị trí trung tâm trong hệ thống cơ cấu xã hội vì gắn trực tiếp với sở hữu, tổ chức sản xuất và địa vị xã hội; chọn C (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -12849,7 +12849,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 25): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Văn kiện Đại hội XIII được giáo trình trích dẫn yêu cầu phát triển đội ngũ doanh nhân lớn mạnh về số lượng, chất lượng, đạo đức và năng lực quản trị; chỗ trống là “đội ngũ doanh nhân”, chọn D (K-2021, Chương 5, mục III.1).",
       "source_refs": [
         "SRC008"
       ],
@@ -12898,7 +12898,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 26): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Giáo trình xác định giai cấp công nhân Việt Nam là giai cấp lãnh đạo cách mạng thông qua đội tiên phong là Đảng Cộng sản Việt Nam; chọn B (K-2021, Chương 5, mục III.1).",
       "source_refs": [
         "SRC008"
       ],
@@ -12946,7 +12946,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 27): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Giai cấp công nhân được nêu là lực lượng đi đầu trong công nghiệp hóa, hiện đại hóa đất nước và là lực lượng nòng cốt trong liên minh; chọn B (K-2021, Chương 5, mục III.1).",
       "source_refs": [
         "SRC008"
       ],
@@ -12994,7 +12994,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 28): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Đẩy mạnh công nghiệp hóa, hiện đại hóa đồng thời giải quyết quan hệ giữa tăng trưởng với tiến bộ, công bằng xã hội là một phương hướng xây dựng cơ cấu xã hội - giai cấp; chọn A (K-2021, Chương 5, mục III.2.b).",
       "source_refs": [
         "SRC008"
       ],
@@ -13042,7 +13042,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 29): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Nội dung kinh tế của liên minh là hợp tác giữa công nghiệp, nông nghiệp, dịch vụ, khoa học - công nghệ và các lực lượng liên quan để phát triển nền kinh tế; chọn B (K-2021, Chương 5, mục II.2.a).",
       "source_refs": [
         "SRC008"
       ],
@@ -13091,7 +13091,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 30): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Xây dựng Nhà nước pháp quyền xã hội chủ nghĩa và hoàn thiện nền dân chủ xã hội chủ nghĩa thuộc nội dung chính trị của liên minh; chọn C (K-2021, Chương 5, mục II.2.a).",
       "source_refs": [
         "SRC008"
       ],
@@ -13140,7 +13140,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 31): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Định nghĩa cơ cấu xã hội nhấn mạnh các cộng đồng người và toàn bộ quan hệ xã hội do sự tác động qua lại của họ tạo nên; chọn A (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -13336,7 +13336,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 35): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Cơ cấu xã hội - giai cấp là bộ phận cơ bản, quan trọng vì liên quan trực tiếp đến sở hữu tư liệu sản xuất, tổ chức lao động, quyền lực và phân phối lợi ích; chọn A (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -13432,7 +13432,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 37): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Giáo trình xác định cơ cấu xã hội - giai cấp giữ vị trí trung tâm trong hệ thống cơ cấu xã hội; chọn C (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -13480,7 +13480,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 38): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Mô tả trong câu hỏi trùng với định nghĩa cơ cấu xã hội - giai cấp: các giai cấp, tầng lớp và quan hệ sở hữu, quản lý sản xuất, địa vị chính trị - xã hội; chọn D (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -13528,7 +13528,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 39): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Quan hệ về sở hữu tư liệu sản xuất, tổ chức quản lý và địa vị chính trị - xã hội là nội dung đặc trưng của cơ cấu xã hội - giai cấp; chọn D (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -13576,7 +13576,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 40): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Muốn xây dựng chính sách phù hợp với từng giai cấp, tầng lớp cần căn cứ vào cơ cấu xã hội - giai cấp; chọn D (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -13624,7 +13624,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 41): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Giáo trình nêu các quy luật về biến đổi cơ cấu xã hội - giai cấp gắn với cơ cấu kinh tế, tính đa dạng và quan hệ vừa đấu tranh vừa liên minh. Tác động dân số, tôn giáo có thể ảnh hưởng nhưng không phải một quy luật cơ bản được liệt kê trong câu hỏi; chọn D (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -13672,7 +13672,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 42): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Sự tồn tại nhiều hình thức sở hữu và nhiều thành phần kinh tế là cơ sở kinh tế làm xuất hiện nhiều giai cấp, tầng lớp trong thời kỳ quá độ; chọn A (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -13720,7 +13720,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 43): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Trong cơ cấu xã hội - giai cấp thời kỳ quá độ ở Việt Nam, giai cấp công nhân giữ vai trò chủ đạo, lãnh đạo và đi đầu trong công nghiệp hóa, hiện đại hóa; chọn A (K-2021, Chương 5, mục III.1).",
       "source_refs": [
         "SRC008"
       ],
@@ -13768,7 +13768,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 44): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Liên minh giai cấp, tầng lớp được định nghĩa là sự liên kết, hợp tác, hỗ trợ giữa các giai cấp, tầng lớp nhằm thực hiện nhu cầu và lợi ích chung; chọn B (K-2021, Chương 5, mục II.2).",
       "source_refs": [
         "SRC008"
       ],
@@ -13816,7 +13816,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 45): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Giáo trình nêu cơ cấu xã hội - giai cấp biến đổi gắn liền và bị quy định bởi sự biến đổi của cơ cấu kinh tế; chọn B (K-2021, Chương 5, mục I).",
       "source_refs": [
         "SRC008"
       ],
@@ -13864,7 +13864,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 47): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "V.I. Lênin gọi chuyên chính vô sản là một hình thức đặc biệt của liên minh giai cấp giữa giai cấp vô sản và đông đảo những tầng lớp lao động không phải vô sản. Với thứ tự phương án hiện tại, đáp án là B (K-2021, Chương 5, tr. 176–177).",
       "source_refs": [
         "SRC008"
       ],
@@ -13912,7 +13912,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình CNXH khoa học K-2021, Chương 5: Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 49): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh. (tr. 165–194).",
+      "explanation": "Giáo trình dẫn lại luận điểm của Mác và Ăngghen rằng nông dân là “người bạn đồng minh tự nhiên” của giai cấp công nhân trong đấu tranh chống áp bức, bóc lột; chọn B (K-2021, Chương 5, mục II).",
       "source_refs": [
         "SRC008"
       ],
@@ -14056,7 +14056,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Đặc trưng của chủ nghĩa xã hội ở Việt Nam khẳng định các dân tộc trong cộng đồng Việt Nam bình đẳng, đoàn kết, tôn trọng và giúp nhau cùng phát triển; chỗ trống là “dân tộc” (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -14104,7 +14104,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Các dân tộc Việt Nam có bản sắc văn hóa riêng, cùng làm phong phú nền văn hóa Việt Nam thống nhất; không phải mỗi dân tộc đều có lãnh thổ, nhà nước hay chế độ chính trị riêng (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -14200,7 +14200,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Đoàn kết dân tộc phải đi cùng đấu tranh chống kỳ thị, phân biệt và tư tưởng chia rẽ; không xóa bỏ bản sắc hay quyền độc lập của các dân tộc (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -14248,7 +14248,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Giáo trình nêu ở phương Tây, dân tộc hình thành khi phương thức sản xuất tư bản chủ nghĩa được xác lập thay thế phương thức phong kiến; chọn tư bản chủ nghĩa (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -14344,7 +14344,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Cương lĩnh dân tộc của chủ nghĩa Mác - Lênin gồm bình đẳng dân tộc, quyền tự quyết và liên hiệp công nhân tất cả các dân tộc. “Liên hiệp tất cả các dân tộc” không phải nguyên tắc được nêu; chọn C (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -14392,7 +14392,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Việt Nam hiện có 54 dân tộc theo Danh mục các thành phần dân tộc Việt Nam; chọn B.",
       "source_refs": [
         "SRC008"
       ],
@@ -14440,7 +14440,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Thực hiện bình đẳng dân tộc đòi hỏi khắc phục chênh lệch về trình độ phát triển kinh tế, văn hóa giữa các dân tộc, tạo điều kiện phát triển đồng đều hơn; chọn A (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -14488,7 +14488,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Lênin nêu hai xu hướng khách quan: các cộng đồng dân cư tách ra thành dân tộc độc lập và các dân tộc xích lại, liên hiệp với nhau; chọn A (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -14536,7 +14536,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Xu hướng liên hiệp dân tộc gắn với phát triển lực lượng sản xuất, khoa học - công nghệ và nhu cầu giao lưu, liên kết kinh tế, văn hóa, chính trị; chọn A (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -14566,25 +14566,25 @@
       "options": [
         {
           "id": "A",
-          "text": "Địa bàn cư trú của dân tộc"
+          "text": "Cộng đồng về ngôn ngữ."
         },
         {
           "id": "B",
-          "text": "Trình độ phát triển của dân tộc"
+          "text": "Cộng đồng về văn hóa."
         },
         {
           "id": "C",
-          "text": "Bản sắc văn hóa của dân tộc"
+          "text": "Ý thức tự giác tộc người."
         },
         {
           "id": "D",
-          "text": "Chế độ chính trị của dân tộc"
+          "text": "Địa bàn cư trú chung."
         }
       ],
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6, tr. 199–200. Đã sửa đáp án từ bản nhập sai: giáo trình xác định cộng đồng ngôn ngữ là tiêu chí cơ bản để phân biệt các tộc người; ý thức tự giác tộc người là tiêu chí quan trọng nhất để phân định.",
+      "explanation": "Giáo trình phân biệt rõ: cộng đồng về ngôn ngữ là tiêu chí cơ bản để phân biệt các tộc người; ý thức tự giác tộc người là tiêu chí quan trọng nhất và có vị trí quyết định đối với sự tồn tại, phát triển của mỗi tộc người. Không được nhầm hai tiêu chí này (K-2021, Chương 6, tr. 199–200).",
       "source_refs": [
         "SRC008"
       ],
@@ -14632,7 +14632,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Thị tộc là hình thức cộng đồng người xuất hiện trong xã hội cộng sản nguyên thủy, trước bộ lạc, bộ tộc và dân tộc; chọn A (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -14680,7 +14680,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Lãnh thổ chung là đặc trưng của dân tộc theo nghĩa rộng (Nation), không phải một trong ba tiêu chí cơ bản của dân tộc - tộc người theo nghĩa hẹp. Ba tiêu chí là ngôn ngữ, văn hóa và ý thức tự giác tộc người; chọn A (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -14706,7 +14706,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Dân tộc là gì?",
+      "content": "Theo nghĩa hẹp (Ethnie), dân tộc được hiểu là gì?",
       "options": [
         {
           "id": "A",
@@ -14718,7 +14718,7 @@
         },
         {
           "id": "C",
-          "text": "Là hình thức cộng đồng người ra đời trên cơ sở quan hệ lãnh thổ, kinh tế, văn hóa, chính trị"
+          "text": "Cộng đồng tộc người có chung ý thức tự giác tộc người, ngôn ngữ và văn hóa."
         },
         {
           "id": "D",
@@ -14728,7 +14728,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Theo nghĩa hẹp, dân tộc (Ethnie) là cộng đồng tộc người hình thành trong lịch sử, có mối liên hệ bền vững và chung ý thức tự giác tộc người, ngôn ngữ, văn hóa. Không đồng nhất khái niệm này với dân tộc theo nghĩa rộng (Nation) (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -14776,7 +14776,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Chống áp bức, bóc lột và đặc quyền giữa các dân tộc là nội dung thực hiện nguyên tắc các dân tộc hoàn toàn bình đẳng; chọn A (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -14810,7 +14810,7 @@
         },
         {
           "id": "B",
-          "text": "Quyền làm chủ của mỗi dân tộc"
+          "text": "Quyền tự quyết định con đường phát triển và chế độ chính trị của dân tộc mình."
         },
         {
           "id": "C",
@@ -14824,7 +14824,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Quyền dân tộc tự quyết là quyền tự quyết định con đường phát triển và chế độ chính trị của dân tộc mình; quyền này phải được xem xét trên lập trường giai cấp công nhân và không được lợi dụng để can thiệp, chia rẽ (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -14872,7 +14872,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Can thiệp công việc nội bộ hoặc lợi dụng quyền tự quyết để ly khai, chia rẽ đi ngược nguyên tắc dân tộc tự quyết được hiểu đúng đắn; chọn B (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -14920,7 +14920,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Khi xem xét và giải quyết quyền tự quyết dân tộc, giáo trình yêu cầu đứng vững trên lập trường giai cấp công nhân; chọn B (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -14968,7 +14968,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Nguyên tắc liên hiệp công nhân tất cả các dân tộc thể hiện bản chất quốc tế của giai cấp công nhân; chọn C (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -15016,7 +15016,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Sự liên hiệp công nhân tất cả các dân tộc là cơ sở để thực hiện đúng đắn quyền bình đẳng và quyền tự quyết dân tộc; chọn C (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -15064,7 +15064,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Khắc phục chênh lệch về trình độ phát triển kinh tế, văn hóa là điều kiện thực chất để bảo đảm bình đẳng giữa các dân tộc; chọn A (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -15112,7 +15112,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Quyền lợi và nghĩa vụ ngang nhau, không phụ thuộc quy mô dân số hay trình độ phát triển, là nội dung của nguyên tắc bình đẳng dân tộc; chọn A (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -15160,7 +15160,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Không dân tộc nào có đặc quyền, đặc lợi về kinh tế, chính trị, văn hóa hay ngôn ngữ là nội dung của bình đẳng dân tộc; chọn A (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -15208,7 +15208,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Đấu tranh chống phân biệt chủng tộc và bá quyền nước lớn là biểu hiện thực hiện nguyên tắc các dân tộc hoàn toàn bình đẳng; chọn A (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -15256,7 +15256,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Giáo trình định nghĩa tôn giáo là niềm tin của con người tồn tại với hệ thống quan niệm và hoạt động gồm đối tượng tôn thờ, giáo lý, giáo luật, lễ nghi và tổ chức; chọn A (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -15304,7 +15304,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Yêu cầu có quan điểm lịch sử - cụ thể khi xem xét và giải quyết vấn đề tôn giáo là một quan điểm của chủ nghĩa Mác - Lênin; chọn A (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -15352,7 +15352,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Theo định nghĩa của giáo trình, tôn giáo là hình thái ý thức xã hội phản ánh hiện thực khách quan một cách hoang đường, hư ảo; chọn B (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -15448,7 +15448,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Tính lịch sử thể hiện ở việc tôn giáo hình thành, tồn tại, phát triển và biến đổi theo điều kiện kinh tế - xã hội, lịch sử cụ thể; chọn B (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -15478,7 +15478,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Từ sự bất lực của con người trước những lực lượng tự nhiên và xã hội"
+          "text": "Từ sự bất lực, sợ hãi của con người trước các sức mạnh tự nhiên chưa được nhận thức và chế ngự."
         },
         {
           "id": "B",
@@ -15496,7 +15496,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Nguồn gốc tự nhiên của tôn giáo gắn với sự bất lực, sợ hãi của con người trước các sức mạnh tự nhiên mà họ chưa nhận thức và chế ngự được. Cần phân biệt nguồn gốc này với nguồn gốc kinh tế - xã hội, nhận thức và tâm lý (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -15544,7 +15544,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Tôn giáo mang tính quần chúng vì là nơi sinh hoạt văn hóa, tinh thần của một bộ phận nhân dân và đáp ứng nhu cầu tinh thần của họ; chọn A (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -15592,7 +15592,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Tôn giáo chỉ mang tính chính trị khi xã hội đã phân chia giai cấp, xuất hiện khác biệt và đối kháng về lợi ích giai cấp; chọn B (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -15640,7 +15640,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Giáo trình nêu tôn giáo mang tính quần chúng vì ngoài số lượng tín đồ đông đảo, nó còn phản ánh khát vọng của người lao động về một xã hội tự do, bình đẳng, bác ái; chọn C (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -15689,7 +15689,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Các nguồn gốc của tôn giáo được phân tích gồm tự nhiên, kinh tế - xã hội, nhận thức và tâm lý; chính trị không phải một nguồn gốc độc lập trong hệ phân loại này; chọn B (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -15737,7 +15737,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Việc khoa học chưa lý giải được nhiều hiện tượng phản ánh giới hạn trong nhận thức của con người, thuộc nguồn gốc nhận thức của tôn giáo; chọn D (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -15779,13 +15779,13 @@
         },
         {
           "id": "D",
-          "text": "Kinh tế"
+          "text": "Kinh tế - xã hội."
         }
       ],
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Sự khác biệt về lợi ích kinh tế giữa các giai cấp, tầng lớp trong nền kinh tế nhiều thành phần thuộc nguồn gốc kinh tế - xã hội của sự tồn tại tôn giáo (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -15833,7 +15833,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Khi niềm tin, lối sống và phong tục tôn giáo được truyền qua nhiều thế hệ, đó là biểu hiện của nguồn gốc tâm lý; chọn A (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -15881,7 +15881,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Nguồn gốc tâm lý gắn với việc tôn giáo trở thành niềm tin, phong tục, tập quán của một bộ phận nhân dân; chọn B (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -15977,7 +15977,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Thờ cúng tổ tiên là một hình thức tín ngưỡng truyền thống; không đồng nhất tín ngưỡng với mê tín hoặc dị đoan; chọn C (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -16026,7 +16026,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Một nguyên tắc giải quyết vấn đề tôn giáo là củng cố đoàn kết toàn dân tộc và đoàn kết đồng bào theo các tôn giáo khác nhau; chọn C (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -16074,7 +16074,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Phân biệt hai mặt chính trị và tư tưởng của tôn giáo là một quan điểm của chủ nghĩa Mác - Lênin khi giải quyết vấn đề tôn giáo; chọn B (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -16122,7 +16122,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Theo chủ nghĩa Mác - Lênin, tôn giáo là một hình thái ý thức xã hội; chọn C (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -16170,7 +16170,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Nguyên tắc tôn trọng, bảo đảm tự do tín ngưỡng và không tín ngưỡng cấm mọi hành vi cưỡng ép, ngăn cản hoặc xâm phạm quyền lựa chọn tôn giáo; chọn A (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -16196,7 +16196,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Chính sách tôn giáo của Đảng và Nhà nước ta nhằm mục đích...",
+      "content": "Nguyên tắc nào yêu cầu Nhà nước tôn trọng lựa chọn theo, đổi hoặc không theo tôn giáo của mỗi người?",
       "options": [
         {
           "id": "A",
@@ -16218,7 +16218,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Nguyên tắc tôn trọng, bảo đảm quyền tự do tín ngưỡng và không tín ngưỡng yêu cầu mỗi người được tự do theo đạo, đổi đạo hoặc không theo đạo; không cá nhân hay tổ chức nào được cưỡng ép hoặc ngăn cản lựa chọn đó (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -16252,7 +16252,7 @@
         },
         {
           "id": "B",
-          "text": "Sự tín ngưỡng trong tôn giáo"
+          "text": "Sự khác biệt về niềm tin giữa người có tín ngưỡng, người không theo tôn giáo và giữa những người theo các tôn giáo khác nhau."
         },
         {
           "id": "C",
@@ -16266,7 +16266,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Mặt tư tưởng phản ánh sự khác biệt về niềm tin, mức độ tin giữa người có tín ngưỡng, người không theo tôn giáo và giữa những người theo các tôn giáo khác nhau; đây là mâu thuẫn không mang tính đối kháng (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -16314,7 +16314,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Trình tự phát triển của các hình thức cộng đồng người là thị tộc, bộ lạc, bộ tộc, dân tộc; chọn C (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -16746,7 +16746,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Dân tộc theo nghĩa rộng có lãnh thổ ổn định, kinh tế thống nhất, ngôn ngữ chung, văn hóa và tâm lý chung, nhà nước chung; việc mỗi vùng dùng ngôn ngữ riêng không phải đặc trưng thống nhất; chọn B (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -16794,7 +16794,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Lãnh thổ xác định không gian sinh tồn và vị trí địa lý của dân tộc, gồm vùng đất, vùng trời, vùng biển; chọn A (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -16842,7 +16842,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Lãnh thổ là yếu tố thể hiện chủ quyền của dân tộc trong tương quan với các quốc gia - dân tộc khác; chọn B (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -16890,7 +16890,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Giáo trình xác định bảo vệ chủ quyền quốc gia là nghĩa vụ và trách nhiệm cao nhất của mỗi thành viên dân tộc; chọn D (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -16938,7 +16938,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Phương thức sinh hoạt kinh tế chung là đặc trưng quan trọng nhất, tạo cơ sở gắn kết và duy trì tính thống nhất, ổn định, bền vững của dân tộc theo nghĩa rộng; chọn B (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -16986,7 +16986,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Ngôn ngữ chung là công cụ giao tiếp giữa các thành viên của dân tộc; tính thống nhất ngôn ngữ là một đặc trưng chủ yếu của dân tộc theo nghĩa rộng; chọn C (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -17034,7 +17034,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Văn hóa dân tộc biểu hiện qua tâm lý, tính cách, phong tục, tập quán và lối sống, tạo nên bản sắc riêng; chọn A (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -17082,7 +17082,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Theo nghĩa rộng, các thành viên và cộng đồng tộc người trong một dân tộc chịu sự quản lý của một nhà nước độc lập; chọn B (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -17130,7 +17130,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Nhà nước là đặc trưng cho thể chế chính trị của dân tộc và đại diện dân tộc trong quan hệ với các quốc gia khác; chọn C (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -17178,7 +17178,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Ý thức tự giác tộc người là tiêu chí quan trọng nhất để phân định một tộc người và có vị trí quyết định đối với sự tồn tại, phát triển của tộc người đó; chọn A (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -17227,7 +17227,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Sự trưởng thành của ý thức dân tộc và ý thức về quyền sống thúc đẩy cộng đồng dân cư tách ra để hình thành dân tộc độc lập; chọn B (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -17323,7 +17323,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Xu hướng tách ra thành dân tộc độc lập biểu hiện trong các phong trào giải phóng dân tộc chống áp bức, bóc lột của chủ nghĩa thực dân, đế quốc; chọn D (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -17349,7 +17349,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Sự thống nhất những lợi ích về kinh tế, chính trị, văn hoá, xã hội... là nguyên nhân dẫn tới xu hướng hình thành....",
+      "content": "Sự thống nhất những lợi ích về kinh tế, chính trị, văn hóa và xã hội là nguyên nhân dẫn tới xu hướng hình thành cộng đồng nào?",
       "options": [
         {
           "id": "A",
@@ -17371,7 +17371,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Sự thống nhất lợi ích kinh tế, chính trị, văn hóa và xã hội tạo nhu cầu các dân tộc liên hiệp, xích lại gần nhau; chọn A (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -17420,7 +17420,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Sự phát triển lực lượng sản xuất, khoa học - công nghệ và giao lưu kinh tế, văn hóa làm xuất hiện nhu cầu xóa bỏ rào cản giữa các dân tộc; chọn C (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -17446,7 +17446,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "REMEMBER",
-      "content": "Điền từ ngữ thích hợp vào chỗ trống: Bàn về hai xu hướng khách quan của sự phát triển dân tộc, V.I. Lênin đã viết: “Trong quá trình phát triển của .... có hai xu hướng......trong vấn đề..... Cả hai xu hướng đó là quy luật của chủ nghĩatư bản”. .......",
+      "content": "Điền các cụm từ còn thiếu trong luận điểm của V.I. Lênin về hai xu hướng khách quan của sự phát triển dân tộc: “Trong quá trình phát triển của ______ có hai xu hướng ______ trong vấn đề ______. Cả hai xu hướng đó là quy luật ______ của chủ nghĩa tư bản.”",
       "options": [
         {
           "id": "A",
@@ -17468,7 +17468,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6, tr. 202–203. Câu điền khuyết phản ánh hai xu hướng khách quan trong quá trình phát triển của chủ nghĩa tư bản về vấn đề dân tộc.",
+      "explanation": "Giáo trình trình bày hai xu hướng khách quan trong sự phát triển dân tộc dưới chủ nghĩa tư bản là xu hướng tách ra thành dân tộc độc lập và xu hướng liên hiệp dân tộc; câu trích dẫn điền lần lượt “chủ nghĩa tư bản, lịch sử, dân tộc, phổ biến” (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -17516,7 +17516,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Giáo trình nêu độc lập dân tộc là mục tiêu chính trị chủ yếu của các quốc gia trong thời đại ngày nay; chọn A (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -17543,7 +17543,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Cương lĩnh dân tộc của chủ nghĩa Mác — Lênỉn thể hiện quan điểm, lập trường của chủ thể nào dưới đây trong giải quyết quan hệ dân tộc?",
+      "content": "Cương lĩnh dân tộc của chủ nghĩa Mác — Lênin thể hiện quan điểm, lập trường của chủ thể nào dưới đây trong giải quyết quan hệ dân tộc?",
       "options": [
         {
           "id": "A",
@@ -17565,7 +17565,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Cương lĩnh dân tộc của chủ nghĩa Mác - Lênin thể hiện lập trường của giai cấp công nhân trong giải quyết quan hệ dân tộc; chọn D (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -17613,7 +17613,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Nguyên tắc đầu tiên trong Cương lĩnh dân tộc là các dân tộc hoàn toàn bình đẳng; tiếp theo là quyền tự quyết và liên hiệp công nhân tất cả các dân tộc; chọn B (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -17661,7 +17661,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Quyền lợi và nghĩa vụ ngang nhau, không phụ thuộc quy mô hay trình độ phát triển, là nội dung của nguyên tắc bình đẳng dân tộc; chọn A (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -17709,7 +17709,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Quyền bình đẳng dân tộc cần được thể chế hóa trong công pháp quốc tế và pháp luật quốc gia; chọn A (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -17757,7 +17757,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Khắc phục chênh lệch phát triển và tạo điều kiện tiến bộ cho các dân tộc là điều kiện bảo đảm bình đẳng thực chất; chọn C (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -17805,7 +17805,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Chống phân biệt chủng tộc, bá quyền và áp bức giữa các quốc gia là biểu hiện của quyền bình đẳng dân tộc trong quan hệ quốc tế; chọn D (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -17854,7 +17854,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Quyền tự do lựa chọn con đường phát triển và chế độ chính trị là nội dung của quyền dân tộc tự quyết; chọn B (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -17902,7 +17902,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Việc xem xét quyền tự quyết cần đứng vững trên lập trường giai cấp công nhân; chọn A (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -17950,7 +17950,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Khi xem xét quyền tự quyết, cần ủng hộ phong trào dân tộc tiến bộ và chống lợi dụng vấn đề dân tộc để can thiệp, chia rẽ; chọn B (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -17998,7 +17998,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Lợi ích thống nhất của công nhân ở dân tộc áp bức và bị áp bức là cơ sở khách quan của nguyên tắc liên hiệp công nhân tất cả các dân tộc; chọn D (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -18046,7 +18046,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Để thực hiện quyền bình đẳng và tự quyết đúng đắn, cần đứng vững trên lập trường giai cấp công nhân; chọn C (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -18072,7 +18072,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Nội dung nào dưới đây trong Cưomg lĩnh dân tộc của chủ nghĩa Mác - Lênin không chỉ là lời kêu gọi mà còn là giải pháp hữu hiệu đảm bảo việc thực hiện quyền bình đẳng và quyền tự quyết dân tộc?",
+      "content": "Nội dung nào dưới đây trong Cương lĩnh dân tộc của chủ nghĩa Mác - Lênin không chỉ là lời kêu gọi mà còn là giải pháp hữu hiệu đảm bảo việc thực hiện quyền bình đẳng và quyền tự quyết dân tộc?",
       "options": [
         {
           "id": "A",
@@ -18094,7 +18094,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Liên hiệp công nhân tất cả các dân tộc là giải pháp thực tiễn để bảo đảm thực hiện quyền bình đẳng và tự quyết, không chỉ là lời kêu gọi; chọn B (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -18142,7 +18142,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6: nội dung thuộc phần dân tộc hoặc tôn giáo tương ứng (tr. 196–237).",
+      "explanation": "Nguyên tắc liên hiệp công nhân tất cả các dân tộc liên kết các nội dung của Cương lĩnh thành chỉnh thể và bảo đảm thực hiện chúng; chọn D (K-2021, Chương 6).",
       "source_refs": [
         "SRC008"
       ],
@@ -18940,11 +18940,11 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Gia đình được hình thành bởi hai mối quan hệ cơ bản đó là…",
+      "content": "Gia đình được hình thành, duy trì và củng cố chủ yếu dựa trên những quan hệ nào?",
       "options": [
         {
           "id": "A",
-          "text": "quan hệ họ hàng và quan hệ huyết thống"
+          "text": "Quan hệ hôn nhân, huyết thống và nuôi dưỡng."
         },
         {
           "id": "B",
@@ -18960,9 +18960,9 @@
         }
       ],
       "correct_answer": [
-        "C"
+        "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Gia đình được hình thành, duy trì và củng cố chủ yếu trên cơ sở hôn nhân, huyết thống và nuôi dưỡng; đáp án A nêu đủ ba cơ sở (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -19010,7 +19010,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Quan hệ hôn nhân giữa vợ và chồng là cơ sở pháp lý nền tảng, từ đó hình thành các quan hệ gia đình khác; chọn A (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -19058,7 +19058,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Quan hệ huyết thống là quan hệ giữa những người có cùng dòng máu, phát sinh từ quan hệ sinh thành trong gia đình; chọn D (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -19107,7 +19107,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Quan hệ huyết thống là mối liên hệ tự nhiên bền chặt giữa các thành viên, tiêu biểu là quan hệ cha mẹ - con cái, ông bà - cháu và anh chị em; chọn C (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -19155,7 +19155,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Quan hệ hôn nhân là quan hệ pháp lý và tình cảm giữa vợ và chồng; chọn B (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -19182,7 +19182,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Quan hệ huyết thống trong gia đình chính là quan hệ giữa…",
+      "content": "Một biểu hiện cơ bản của quan hệ huyết thống trong gia đình là quan hệ giữa…",
       "options": [
         {
           "id": "A",
@@ -19204,7 +19204,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Quan hệ huyết thống phát sinh từ quan hệ sinh thành, tiêu biểu là quan hệ cha mẹ với con cái; giáo trình cũng nêu các quan hệ ông bà - cháu và anh chị em; chọn A (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -19252,7 +19252,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Quyền, nghĩa vụ và trách nhiệm của các thành viên được điều chỉnh đồng thời bởi quy định pháp luật và chuẩn mực đạo lý trong gia đình; chọn C (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -19300,7 +19300,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Quan hệ cha mẹ nuôi - con nuôi được pháp luật công nhận khi việc nhận nuôi được thực hiện đầy đủ thủ tục pháp lý theo quy định; chọn B (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -19735,7 +19735,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Gia đình là cộng đồng đặc biệt, là tế bào của xã hội, tổ ấm và cầu nối giữa cá nhân với xã hội; không thể giản lược vị trí của gia đình thành một bộ phận của làng xã; chọn nhận định này là không đúng (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -19783,7 +19783,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Giáo trình khẳng định gia đình có vai trò quyết định đối với sự tồn tại, vận động và phát triển của xã hội; chọn phương án nêu đúng vai trò này (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -19831,7 +19831,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Gia đình không chỉ tham gia sản xuất tư liệu sinh hoạt mà còn tái sản xuất ra bản thân con người, bảo đảm sự tiếp nối của xã hội; chọn A (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -19879,7 +19879,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Theo lập luận của Ăngghen được giáo trình dẫn, xã hội được quyết định bởi sản xuất tư liệu sinh hoạt và sản xuất ra bản thân con người; gia đình thực hiện vai trò nền tảng ở cả hai phương diện; chọn C (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -19927,7 +19927,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Hồ Chí Minh khẳng định: “Hạt nhân của xã hội là gia đình”; chọn D (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -19970,13 +19970,13 @@
         },
         {
           "id": "D",
-          "text": "gia đình"
+          "text": "Cộng đồng xã hội."
         }
       ],
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Gia đình là môi trường xã hội đầu tiên và gần gũi nhất, nơi cá nhân được yêu thương, nuôi dưỡng, chăm sóc và hình thành nhân cách; nhà trường, dòng họ và cộng đồng có vai trò hỗ trợ nhưng không thay thế được môi trường gia đình (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -20025,7 +20025,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Gia đình là cộng đồng xã hội đầu tiên mà mỗi cá nhân sinh sống, học cách ứng xử và hình thành các quan hệ xã hội; chọn D (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -20074,7 +20074,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Các chức năng cơ bản của gia đình gồm tái sản xuất con người, nuôi dưỡng - giáo dục, kinh tế - tiêu dùng và duy trì tình cảm; xây dựng quy định của địa phương không phải chức năng cơ bản của gia đình; chọn đáp án này (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -20122,7 +20122,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Tái sản xuất ra con người là chức năng đặc thù của gia đình, không cộng đồng nào có thể thay thế hoàn toàn; chọn B (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -20170,7 +20170,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Chức năng tái sản xuất ra con người đáp ứng nhu cầu tâm sinh lý, duy trì nòi giống, cung cấp sức lao động và bảo đảm sự trường tồn của xã hội; chọn C (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -20218,7 +20218,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Việc tái sản xuất ra con người tác động đến mật độ dân cư, quy mô dân số và nguồn lực lao động; chất lượng nguồn lực còn chịu ảnh hưởng của điều kiện kinh tế, văn hóa, xã hội; chọn C (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -20266,7 +20266,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Nuôi dưỡng, giáo dục thể hiện tình cảm và trách nhiệm của cha mẹ với con cái, đồng thời là trách nhiệm của gia đình đối với xã hội; chọn D (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -20314,7 +20314,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Chức năng nuôi dưỡng, giáo dục có ảnh hưởng sâu sắc đến sự hình thành nhân cách, đạo đức và lối sống của mỗi người; chọn A (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -20362,7 +20362,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Thông qua nuôi dưỡng và giáo dục, gia đình góp phần đào tạo thế hệ trẻ và nâng cao chất lượng nguồn lao động; chọn C (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -20410,7 +20410,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Thực hiện tốt chức năng nuôi dưỡng, giáo dục đòi hỏi cha mẹ có kiến thức cơ bản, tương đối toàn diện để chăm sóc và hướng dẫn con; chọn D (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -20458,7 +20458,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Đặc thù của gia đình mà các đơn vị kinh tế khác không có được là tham gia sản xuất và tái sản xuất sức lao động cho xã hội; chọn B (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -20506,7 +20506,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Chức năng tổ chức tiêu dùng bao gồm sử dụng hợp lý thu nhập và thời gian nhàn rỗi để bảo đảm đời sống vật chất, tinh thần và môi trường văn hóa lành mạnh; chọn A (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -20555,7 +20555,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Gia đình thực hiện chức năng kinh tế và tổ chức tiêu dùng để bảo đảm nguồn sống và đáp ứng nhu cầu vật chất, tinh thần của các thành viên; chọn B (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -20603,7 +20603,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Chức năng kinh tế và tổ chức tiêu dùng tạo nguồn lực để tổ chức đời sống, nuôi dạy con cái và đóng góp vào phát triển xã hội; chọn D (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -20651,7 +20651,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Chức năng thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm bao gồm đáp ứng nhu cầu tình cảm, văn hóa, tinh thần và chăm sóc người ốm, người già, trẻ em; chọn C (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -20699,7 +20699,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Cơ sở kinh tế - xã hội để xây dựng gia đình trong thời kỳ quá độ là sự phát triển lực lượng sản xuất cùng quan hệ sản xuất mới xã hội chủ nghĩa tương ứng; chọn A (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -20747,7 +20747,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Giáo trình xác định chế độ tư hữu về tư liệu sản xuất là nguồn gốc sâu xa của sự thống trị nam giới và bất bình đẳng trong gia đình; chọn C (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -20795,7 +20795,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Sự thống trị của người đàn ông trong gia đình là kết quả của sự thống trị về kinh tế; khi cơ sở kinh tế đó bị xóa bỏ, nguồn gốc của sự thống trị cũng dần mất đi; chọn A (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -20843,7 +20843,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Việc thiết lập chính quyền nhà nước của giai cấp công nhân và nhân dân lao động thuộc cơ sở chính trị để xây dựng gia đình trong thời kỳ quá độ; chọn B (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -20891,7 +20891,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Giáo trình nhấn mạnh vai trò của Nhà nước và hệ thống pháp luật trong việc xóa bỏ hủ tục, bảo vệ quyền bình đẳng và giải phóng phụ nữ; chọn Nhà nước (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -20917,7 +20917,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Nội dung nào dưới đây thể hiện rõ nhất vai trò của nhà nước xã hội chủ nghĩa trong việc đảm bảo lợi ích công dân, lợi ích của các thành viên trong gia đinh, đảm bảo sự bình đẳng giới, chính sách dân số?",
+      "content": "Nội dung nào dưới đây thể hiện rõ nhất vai trò của nhà nước xã hội chủ nghĩa trong việc đảm bảo lợi ích công dân, lợi ích của các thành viên trong gia đình, đảm bảo sự bình đẳng giới, chính sách dân số?",
       "options": [
         {
           "id": "A",
@@ -20939,7 +20939,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Vai trò của Nhà nước được thể hiện qua hệ thống pháp luật và chính sách xã hội bảo đảm quyền, lợi ích của công dân, bình đẳng giới và chính sách dân số; chọn C (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -20988,7 +20988,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Phát triển lực lượng sản xuất và xây dựng quan hệ sản xuất xã hội chủ nghĩa tương ứng là cơ sở kinh tế - xã hội của việc xây dựng gia đình; chọn D (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -21036,7 +21036,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Hôn nhân tự nguyện, một vợ một chồng, bình đẳng và được pháp luật bảo vệ là biểu hiện của chế độ hôn nhân tiến bộ; chọn A (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -21085,7 +21085,7 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Hôn nhân tự nguyện phải xuất phát từ tình yêu, không phải sự ép buộc hay lợi ích áp đặt; chọn A (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -21134,7 +21134,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Quyền tự do lựa chọn người kết hôn là biểu hiện trực tiếp của nguyên tắc hôn nhân tự nguyện; chọn B (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -21183,7 +21183,7 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Giáo trình dẫn luận điểm của Engels rằng chế độ một vợ một chồng trong xã hội có giai cấp gắn với sự thắng thế của chế độ tư hữu đối với chế độ công hữu nguyên thủy; chọn B (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -21232,7 +21232,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Vợ và chồng có quyền lợi, nghĩa vụ ngang nhau trong các vấn đề gia đình là biểu hiện của nguyên tắc bình đẳng vợ chồng; chọn C (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -21280,7 +21280,7 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, phần khái niệm/vị trí/chức năng gia đình hoặc cơ sở xây dựng gia đình (tr. 239–258).",
+      "explanation": "Hôn nhân được bảo đảm về mặt pháp lý khi được đăng ký và được cơ quan có thẩm quyền công nhận theo quy định pháp luật; chọn D (K-2021, Chương 7).",
       "source_refs": [
         "SRC008"
       ],
@@ -21547,11 +21547,11 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Luật Hôn nhân và Gia đình ban hành năm 2000 ở Việt Nam được sửa đổi vào năm…",
+      "content": "Luật Hôn nhân và Gia đình năm 2000 được thay thế bằng luật ban hành năm nào?",
       "options": [
         {
           "id": "A",
-          "text": "7."
+          "text": "2007."
         },
         {
           "id": "B",
@@ -21569,7 +21569,7 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Luật số 52/2014/QH13 được ban hành năm 2014 và thay thế Luật Hôn nhân và gia đình số 22/2000/QH10 từ 01/01/2015.",
+      "explanation": "Luật Hôn nhân và Gia đình số 52/2014/QH13 được Quốc hội thông qua năm 2014 và thay thế Luật số 22/2000/QH10; vì vậy đáp án là C. Đây là luật thay thế, không chỉ là sửa đổi luật năm 2000.",
       "source_refs": [
         "SRC012"
       ],
