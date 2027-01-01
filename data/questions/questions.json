@@ -34,11 +34,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Chủ nghĩa xã hội khoa học là một trong ba bộ phận cấu thành chủ nghĩa Mác - Lênin theo nghĩa hẹp; nghiên cứu những quy luật và tính quy luật chính trị - xã hội của quá trình phát sinh, hình thành và phát triển hình thái kinh tế - xã hội cộng sản chủ nghĩa. Không nên diễn đạt là lý luận 'dựa trên phép thử thực tiễn'.",
+      "explanation": "Giáo trình xác định CNXH khoa học theo nghĩa hẹp là một trong ba bộ phận cấu thành chủ nghĩa Mác – Lênin; nội dung nghiên cứu là những quy luật và tính quy luật chính trị – xã hội của quá trình phát sinh, hình thành và phát triển hình thái kinh tế – xã hội cộng sản chủ nghĩa (Giáo trình 2021, tr. 11).",
       "source_refs": [
-        "SRC001"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "khái niệm",
         "nhập môn",
@@ -240,11 +240,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Ba tiền đề lý luận trực tiếp của chủ nghĩa Mác nói chung, tạo cơ sở lý luận cho sự hình thành chủ nghĩa xã hội khoa học, là triết học cổ điển Đức, kinh tế chính trị học cổ điển Anh và chủ nghĩa xã hội không tưởng phê phán Pháp - Anh. Cần phân biệt các tiền đề lý luận này với các bộ phận cấu thành chủ nghĩa Mác.",
+      "explanation": "Ba tiền đề tư tưởng lý luận trực tiếp là triết học cổ điển Đức, kinh tế chính trị học cổ điển Anh và chủ nghĩa xã hội không tưởng phê phán Pháp; đây là các tiền đề lý luận, không phải ba bộ phận cấu thành chủ nghĩa Mác – Lênin (Giáo trình 2021, tr. 13–15).",
       "source_refs": [
-        "SRC001"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "nguồn cội",
         "sự ra đời",
@@ -3039,11 +3039,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 1): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Giáo trình nêu chủ nghĩa Mác – Lênin gồm ba bộ phận hợp thành: triết học, kinh tế chính trị học và chủ nghĩa xã hội khoa học (Giáo trình 2021, tr. 11, 18).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -3065,33 +3065,33 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Học thuyết giá trị thặng dư là phát kiến vĩ đại của",
+      "content": "Học thuyết giá trị thặng dư là phát kiến vĩ đại thứ mấy của C. Mác và Ph. Ăngghen?",
       "options": [
         {
           "id": "A",
-          "text": "Mác và của Ph.Ăngghen trong?"
+          "text": "Thứ nhất"
         },
         {
           "id": "B",
-          "text": "triết học Mác — Lênin"
+          "text": "Thứ hai"
         },
         {
           "id": "C",
-          "text": "kinh tế chính trị Mác - Lênin"
+          "text": "Thứ ba"
         },
         {
           "id": "D",
-          "text": "chủ nghĩa xã hội khoa học D. chủ nghĩa xã hội hiện thực"
+          "text": "Thứ tư"
         }
       ],
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 2): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án B. Học thuyết giá trị thặng dư là phát kiến vĩ đại thứ hai của C. Mác và Ph. Ăngghen; nó luận chứng về phương diện kinh tế sự diệt vong của chủ nghĩa tư bản và sự ra đời tất yếu của chủ nghĩa xã hội (Giáo trình 2021, tr. 17).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -3136,11 +3136,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 3): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Trong phương thức sản xuất tư bản chủ nghĩa, mâu thuẫn chính trị – xã hội cơ bản thể hiện thành đối kháng giữa giai cấp tư sản và giai cấp vô sản/công nhân (Giáo trình 2021, tr. 12).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -3163,33 +3163,33 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Nội dung nào dưới đây là phát kiến vĩ đại của",
+      "content": "Phát kiến vĩ đại thứ ba của C. Mác và Ph. Ăngghen là gì?",
       "options": [
         {
           "id": "A",
-          "text": "Mác và Ph. Ăngghen trong chủ nghĩa xã hội khoa học?"
-        },
-        {
-          "id": "B",
           "text": "Chủ nghĩa duy vật lịch sử"
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Học thuyết giá trị thặng dư"
         },
         {
+          "id": "C",
+          "text": "Phép biện chứng duy vật"
+        },
+        {
           "id": "D",
-          "text": "Phép biện chứng duy vật D. Học thuyết về sứ mệnh lịch sử thế giới của giai cấp công nhân"
+          "text": "Học thuyết về sứ mệnh lịch sử toàn thế giới của giai cấp công nhân"
         }
       ],
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 4): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án D. Phát kiến vĩ đại thứ ba của C. Mác và Ph. Ăngghen là phát hiện sứ mệnh lịch sử toàn thế giới của giai cấp công nhân (Giáo trình 2021, tr. 17).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -3234,11 +3234,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 5): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án C. Ba bộ phận cấu thành chủ nghĩa Mác – Lênin là triết học Mác – Lênin, kinh tế chính trị học Mác – Lênin và chủ nghĩa xã hội khoa học (Giáo trình 2021, tr. 11, 18).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -3272,7 +3272,7 @@
         },
         {
           "id": "C",
-          "text": "Chủ nghĩa xã hội khoa học 3"
+          "text": "Chủ nghĩa xã hội khoa học"
         },
         {
           "id": "D",
@@ -3282,11 +3282,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 6): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án D. Chủ nghĩa xã hội hiện thực không phải là một trong ba bộ phận lý luận cấu thành chủ nghĩa Mác – Lênin; ba bộ phận là triết học, kinh tế chính trị học và chủ nghĩa xã hội khoa học (Giáo trình 2021, tr. 11, 18).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -3330,11 +3330,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 7): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án C. Mâu thuẫn kinh tế cơ bản là giữa lực lượng sản xuất ngày càng mang tính xã hội hóa với quan hệ sản xuất dựa trên chế độ chiếm hữu tư nhân tư bản chủ nghĩa về tư liệu sản xuất (Giáo trình 2021, tr. 12).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -3379,11 +3379,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 10): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Chủ nghĩa xã hội khoa học là một trong ba bộ phận cấu thành chủ nghĩa Mác – Lênin theo nghĩa hẹp, không phải một nguồn gốc hay tiền đề lý luận của chủ nghĩa Mác (Giáo trình 2021, tr. 11).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -3477,11 +3477,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 14): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án C. Các nhà xã hội chủ nghĩa không tưởng phê phán chưa phát hiện được quy luật vận động của chủ nghĩa tư bản, chưa xác định được lực lượng xã hội có khả năng thực hiện sự chuyển biến cách mạng và chưa chỉ ra được biện pháp hiện thực để xây dựng xã hội mới (Giáo trình 2021, tr. 14–15).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -3526,11 +3526,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 15): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án B. Các phong trào công nhân ở Anh, Pháp và Đức trong những năm 30–40 thế kỷ XIX cho thấy giai cấp công nhân đã xuất hiện như một lực lượng chính trị độc lập với yêu sách kinh tế, chính trị riêng (Giáo trình 2021, tr. 12).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -3574,11 +3574,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 16): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án B. Ba nguồn gốc lý luận trực tiếp của chủ nghĩa Mác là triết học cổ điển Đức, kinh tế chính trị học cổ điển Anh và chủ nghĩa xã hội không tưởng phê phán Pháp (Giáo trình 2021, tr. 13–15).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -3622,11 +3622,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 17): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Đối tượng nghiên cứu của chủ nghĩa xã hội khoa học là những quy luật và tính quy luật chính trị – xã hội của quá trình phát sinh, hình thành và phát triển hình thái kinh tế – xã hội cộng sản chủ nghĩa (Giáo trình 2021, tr. 11).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -3670,11 +3670,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 20): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án B. Trong phạm vi môn học, các quy luật chính trị – xã hội được nghiên cứu gắn với quá trình phát sinh, hình thành và phát triển hình thái kinh tế – xã hội cộng sản chủ nghĩa; các quan hệ giai cấp, tầng lớp là một nội dung quan trọng của lĩnh vực này. Câu hỏi được giữ ở mức khái quát theo cách diễn đạt của ngân hàng (Giáo trình 2021, tr. 11–12).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -3719,11 +3719,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 21): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Luận điểm của V.I. Lênin nhấn mạnh vai trò lịch sử thế giới của giai cấp vô sản/giai cấp công nhân trong việc xây dựng xã hội xã hội chủ nghĩa; nội dung này phù hợp với phần giáo trình trình bày phát kiến về sứ mệnh lịch sử toàn thế giới của giai cấp công nhân (Giáo trình 2021, tr. 17).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -3745,33 +3745,33 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "CNDV lịch sử là phát kiến vĩ đại của",
+      "content": "Chủ nghĩa duy vật lịch sử là phát kiến vĩ đại thứ mấy của C. Mác và Ph. Ăngghen?",
       "options": [
         {
           "id": "A",
-          "text": "Mác và Ph. Ăngghen trong …?"
+          "text": "Thứ nhất"
         },
         {
           "id": "B",
-          "text": "Triết học Mác – Lênin"
+          "text": "Thứ hai"
         },
         {
           "id": "C",
-          "text": "Kinh tế chính trị Mác - Lênin"
+          "text": "Thứ ba"
         },
         {
           "id": "D",
-          "text": "Chủ nghĩa xã hội khoa học D. Chủ nghĩa xã hội hiện thực"
+          "text": "Thứ tư"
         }
       ],
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 22): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Chủ nghĩa duy vật lịch sử là phát kiến vĩ đại thứ nhất của C. Mác và Ph. Ăngghen; học thuyết giá trị thặng dư là phát kiến thứ hai, còn sứ mệnh lịch sử thế giới của giai cấp công nhân là phát kiến thứ ba (Giáo trình 2021, tr. 17).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -3816,11 +3816,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 24): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Phong trào Hiến chương của người lao động ở Anh (1836–1848) là một trong những phong trào công nhân tiêu biểu trong điều kiện kinh tế – xã hội dẫn tới sự ra đời của chủ nghĩa xã hội khoa học (Giáo trình 2021, tr. 12).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -3864,11 +3864,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 25): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án B. Giáo trình đặt điều kiện kinh tế – xã hội cho sự ra đời của chủ nghĩa xã hội khoa học vào những năm 40 thế kỷ XIX, khi đại công nghiệp phát triển và phong trào công nhân ngày càng có tính tổ chức, chính trị (Giáo trình 2021, tr. 12–13).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -3890,33 +3890,33 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Tiền đề lý luận trực tiếp ra đời chủ nghĩa xã hội khoa học là gì?",
+      "content": "Ba tiền đề lý luận trực tiếp của sự ra đời chủ nghĩa xã hội khoa học là gì?",
       "options": [
         {
           "id": "A",
-          "text": "Chủ nghĩa duy vật lịch sử và chủ nghĩa duy vật biện chứng"
+          "text": "Triết học cổ điển Đức; kinh tế chính trị học cổ điển Anh; chủ nghĩa xã hội không tưởng phê phán Pháp"
         },
         {
           "id": "B",
-          "text": "Chủ nghĩa duy tâm khách quan và chủ nghĩa duy tâm chủ quan"
+          "text": "Chủ nghĩa duy vật lịch sử; học thuyết giá trị thặng dư; học thuyết sứ mệnh lịch sử giai cấp công nhân"
         },
         {
           "id": "C",
-          "text": "Chủ nghĩa duy vật siêu hình"
+          "text": "Chủ nghĩa duy tâm Đức; kinh tế học hiện đại; chủ nghĩa xã hội hiện thực"
         },
         {
           "id": "D",
-          "text": "Chủ nghĩa xã hội không tưởng Pháp"
+          "text": "Triết học Mác – Lênin; kinh tế chính trị Mác – Lênin; chủ nghĩa xã hội khoa học"
         }
       ],
       "correct_answer": [
-        "D"
+        "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 26): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Các tiền đề lý luận trực tiếp không chỉ gồm chủ nghĩa xã hội không tưởng Pháp mà còn có triết học cổ điển Đức và kinh tế chính trị học cổ điển Anh; vì vậy câu hỏi đã được sửa để hỏi đủ cả ba tiền đề (Giáo trình 2021, tr. 13–15).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -3938,33 +3938,33 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Vai trò của",
+      "content": "Vai trò của C. Mác và Ph. Ăngghen đối với chủ nghĩa xã hội khoa học được thể hiện như thế nào?",
       "options": [
         {
           "id": "A",
-          "text": "Mác và Ph. Ăngghen đối với chủ nghĩa xã hội được biểu hiện như thế nào?"
-        },
-        {
-          "id": "B",
           "text": "Đưa chủ nghĩa xã hội từ không tưởng trở thành khoa học"
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Đưa chủ nghĩa xã hội từ lý luận thành hiện thực"
         },
         {
+          "id": "C",
+          "text": "Đưa chủ nghĩa xã hội hiện thực từ một nước trở thành hệ thống"
+        },
+        {
           "id": "D",
-          "text": "Đưa chủ nghĩa xã hội hiện thực từ một nước trở thành hệ thống D. Đưa chủ nghĩa xã hội từ Đức sang Anh"
+          "text": "Đưa chủ nghĩa xã hội từ Đức sang Anh"
         }
       ],
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 27): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. C. Mác và Ph. Ăngghen đã kế thừa các hạt nhân hợp lý của tư tưởng xã hội chủ nghĩa không tưởng, khắc phục những hạn chế lý luận và xây dựng chủ nghĩa xã hội thành một học thuyết khoa học (Giáo trình 2021, tr. 14–18).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -4009,11 +4009,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 28): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án B. Một hạn chế cơ bản của chủ nghĩa xã hội không tưởng phê phán là không phát hiện được lực lượng xã hội tiên phong có khả năng thực hiện sự chuyển biến cách mạng từ chủ nghĩa tư bản lên chủ nghĩa cộng sản: giai cấp công nhân (Giáo trình 2021, tr. 14–15).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -4036,33 +4036,33 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Học thuyết sứ mệnh lịch sử của GCCN là phát kiến vĩ đại của",
+      "content": "Học thuyết về sứ mệnh lịch sử toàn thế giới của giai cấp công nhân là phát kiến vĩ đại thứ mấy của C. Mác và Ph. Ăngghen?",
       "options": [
         {
           "id": "A",
-          "text": "Mác và Ph. Ăngghen trong …?"
+          "text": "Thứ nhất"
         },
         {
           "id": "B",
-          "text": "Triết học Mác – Lênin"
+          "text": "Thứ hai"
         },
         {
           "id": "C",
-          "text": "Kinh tế chính trị Mác - Lênin"
+          "text": "Thứ ba"
         },
         {
           "id": "D",
-          "text": "Chủ nghĩa xã hội khoa học D. Chủ nghĩa xã hội hiện thực"
+          "text": "Thứ tư"
         }
       ],
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 29): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án C. Học thuyết về sứ mệnh lịch sử toàn thế giới của giai cấp công nhân là phát kiến vĩ đại thứ ba của C. Mác và Ph. Ăngghen (Giáo trình 2021, tr. 17).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -4085,7 +4085,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Vai trò của V.I. Lênin đối với chủ nghĩa xã hội biểu hiện như thế nào? 7",
+      "content": "Vai trò của V.I. Lênin đối với chủ nghĩa xã hội biểu hiện như thế nào?",
       "options": [
         {
           "id": "A",
@@ -4107,11 +4107,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 30): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Giáo trình xác định công lao của V.I. Lênin là vận dụng, phát triển và hiện thực hóa chủ nghĩa xã hội khoa học; dấu mốc tiêu biểu là Nhà nước Xôviết – nhà nước xã hội chủ nghĩa đầu tiên – ra đời năm 1917 (Giáo trình 2021, tr. 22–23).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -4204,11 +4204,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 33): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án D. Triết học cổ điển Đức thuộc tiền đề tư tưởng lý luận, không phải điều kiện kinh tế – xã hội. Các điều kiện kinh tế – xã hội gồm sự phát triển đại công nghiệp, mâu thuẫn giữa lực lượng sản xuất xã hội hóa với quan hệ sản xuất tư bản chủ nghĩa và đấu tranh giữa giai cấp công nhân với giai cấp tư sản (Giáo trình 2021, tr. 12–15).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -4252,11 +4252,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 35): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án B. Tuyên ngôn của Đảng Cộng sản được công bố tháng 2 năm 1848 và được giáo trình xem là tác phẩm đánh dấu sự hình thành về cơ bản lý luận chủ nghĩa Mác, trong đó có chủ nghĩa xã hội khoa học (Giáo trình 2021, tr. 18).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -4286,7 +4286,7 @@
         },
         {
           "id": "B",
-          "text": "Thuyết Hoài nghi 8"
+          "text": "Thuyết Hoài nghi"
         },
         {
           "id": "C",
@@ -4300,11 +4300,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 36): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án D. Học thuyết tế bào là một trong các tiền đề khoa học tự nhiên được giáo trình nêu cùng với học thuyết tiến hóa và định luật bảo toàn, chuyển hóa năng lượng (Giáo trình 2021, tr. 13).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -4348,11 +4348,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 37): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Tuyên ngôn của Đảng Cộng sản được xem là cương lĩnh chính trị, kim chỉ nam hành động của phong trào cộng sản và công nhân quốc tế (Giáo trình 2021, tr. 18).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -4397,11 +4397,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 38): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Giáo trình dẫn nguyên văn nhận định của V.I. Lênin: “Học thuyết của Mác là học thuyết vạn năng vì nó là một học thuyết chính xác” (Giáo trình 2021, tr. 21).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -4445,11 +4445,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 40): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án B. Ba bộ phận lý luận cơ bản của chủ nghĩa Mác – Lênin là triết học Mác – Lênin, kinh tế chính trị học Mác – Lênin và chủ nghĩa xã hội khoa học (Giáo trình 2021, tr. 11, 18).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -4493,11 +4493,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 41): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Trước Cách mạng Tháng Mười Nga, V.I. Lênin đã xây dựng lý luận về đảng cách mạng kiểu mới của giai cấp công nhân, gồm các nguyên tắc tổ chức, cương lĩnh và sách lược hoạt động (Giáo trình 2021, tr. 23).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -4584,17 +4584,17 @@
         },
         {
           "id": "D",
-          "text": "Tầng lớp 10"
+          "text": "Tầng lớp"
         }
       ],
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 48): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Giáo trình trích lời kêu gọi của V.I. Lênin: “Vô sản tất cả các nước và các dân tộc bị áp bức, đoàn kết lại!” (Giáo trình 2021, tr. 26).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -4639,11 +4639,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 50): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A. Giáo trình ghi nhận cách mạng công nghiệp hoàn thành ở nước Anh vào những năm 40 của thế kỷ XIX và từ đó lan sang Pháp, Đức; vì vậy Anh là quốc gia khởi đầu trong các lựa chọn (Giáo trình 2021, tr. 12).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
