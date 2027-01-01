@@ -99,7 +99,7 @@ function viewDashboard() {
   }).join("");
   const recent = state.attempts.slice(0, 5).map((a) => `<li><b>${a.mode === "exam" ? "Thi" : "Luyện"}</b> — ${a.items.filter((i) => i.correct === true).length}/${a.items.length} đúng — ${new Date(a.finishedAt).toLocaleString("vi-VN")}</li>`).join("") || "<li class='muted'>Chưa có lượt làm nào.</li>";
   return `<div class="grid cols-4">
-    <div class="card"><div class="small muted">Câu hỏi</div><div class="stat">${data.questions.length}</div><div class="small muted">đã đối chiếu giáo trình 2019</div></div>
+    <div class="card"><div class="small muted">Câu hỏi</div><div class="stat">${data.questions.length}</div><div class="small muted">${data.questions.filter((q) => q.verification_status === "VERIFIED_TEXTBOOK").length} VERIFIED_TEXTBOOK · ${data.questions.filter((q) => q.verification_status === "NEEDS_REVIEW").length} NEEDS_REVIEW</div></div>
     <div class="card"><div class="small muted">Lượt làm</div><div class="stat">${stats.attempts}</div><div class="small muted">${stats.questionsAnswered} câu đã trả lời</div></div>
     <div class="card"><div class="small muted">Độ chính xác</div><div class="stat">${stats.accuracy === null ? "—" : pct(stats.accuracy)}</div><div class="small muted">${stats.correct} đúng / ${stats.incorrect} sai</div></div>
     <div class="card"><div class="small muted">Thời gian học</div><div class="stat">${Math.round(stats.timeMs / 60000)} <span class="small">phút</span></div><div class="small muted">${stats.attempts} lượt</div></div>
