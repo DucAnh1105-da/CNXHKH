@@ -4539,9 +4539,9 @@
         }
       ],
       "correct_answer": [
-        "A"
+        "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 47): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đáp án A trong ngân hàng nhập ban đầu không đúng: Đồng minh những người cộng sản gắn với C. Mác và Ph. Ăngghen; V.I. Lênin gắn với việc thành lập Quốc tế III (Quốc tế Cộng sản). Đã sửa đáp án sang D nhưng vẫn giữ NEEDS_REVIEW cho đến khi bổ sung được nguồn sơ cấp/nguồn lịch sử trực tiếp.",
       "source_refs": [
         "SRC004"
       ],
