@@ -28,6 +28,7 @@
       "id": "T1",
       "title": "Dân tộc, cộng đồng các dân tộc và chính sách dân tộc",
       "video_ids": [
+        "VIDEO019",
         "VIDEO021",
         "VIDEO022",
         "VIDEO023"
@@ -147,9 +148,7 @@
     {
       "id": "T3",
       "title": "Đại đoàn kết và vấn đề dân tộc - tôn giáo ở Việt Nam",
-      "video_ids": [
-        "VIDEO019"
-      ],
+      "video_ids": [],
       "sections": [
         {
           "title": "Định nghĩa",
