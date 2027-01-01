@@ -364,11 +364,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Gracchus Babeuf gắn với phong trào Cộng hòa bình đẳng ở Pháp cuối thế kỷ XVIII và tư tưởng về chuyên chính cách mạng của những người lao động. Không nên ghi ông là nhà cách mạng đầu thế kỷ XIX hoặc đồng nhất tư tưởng của ông với chủ nghĩa xã hội khoa học đã hình thành sau này.",
+      "explanation": "Đối chiếu tư liệu về Âm mưu Bình đẳng của Babeuf: Babeuf chủ trương khởi nghĩa quần chúng bình dân và thiết lập nền chuyên chính cách mạng trong giai đoạn chuyển tiếp; không đồng nhất tư tưởng này với CNXH khoa học.",
       "source_refs": [
-        "SRC001"
+        "SRC023"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_MULTI_SOURCE",
       "tags": [
         "lịch sử tư tưởng",
         "Babeuf",
@@ -3406,7 +3406,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Trong phương thức sản xuất tư bản chủ nghĩa, mâu thuẫn sâu sắc giữa lực lượng sản xuất với quan hệ sản xuất bộc lộ qua cuộc khủng hoảng kinh tế lần thứ nhất vào năm...",
+      "content": "Cuộc khủng hoảng công nghiệp đầu tiên bao trùm toàn bộ nền kinh tế nước Anh diễn ra vào năm nào?",
       "options": [
         {
           "id": "A",
@@ -3428,11 +3428,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 11): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã sửa câu hỏi để tránh khẳng định quá rộng rằng đây là cuộc khủng hoảng kinh tế đầu tiên của toàn bộ chủ nghĩa tư bản; nguồn xác nhận đây là cuộc khủng hoảng công nghiệp đầu tiên bao trùm toàn bộ nền kinh tế Anh.",
       "source_refs": [
-        "SRC004"
+        "SRC024"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_MULTI_SOURCE",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -13189,11 +13189,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 32): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam mô tả cơ cấu xã hội - nghề nghiệp là hệ quả của phát triển sản xuất, ngành nghề và phân công lao động xã hội.",
       "source_refs": [
-        "SRC004"
+        "SRC025"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_OFFICIAL",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -13238,11 +13238,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 33): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Pháp lệnh 21/2004/PL-UBTVQH11 định nghĩa tổ chức tôn giáo là tập hợp người cùng tin theo hệ thống giáo lý, giáo luật, lễ nghi và có cơ cấu tổ chức.",
       "source_refs": [
-        "SRC004"
+        "SRC026"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_OFFICIAL",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -16628,7 +16628,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Sự ra đời của dân tộc chủ yếu do tác động của các yếu tố kinh tế, chính trị, văn hoá từ bên ngoài, yếu tố tộc người mờ nhạt là nội dung thể hiện sự ra đời của các dân tộc ở...",
+      "content": "Quá trình hình thành quốc gia dân tộc Hoa Kỳ thường được mô tả là kiểu dân tộc công dân, có nguồn gốc thuộc địa - di cư và không dựa chủ yếu trên một quan hệ huyết thống/tộc người đồng nhất. Nhận định này phù hợp với khu vực nào?",
       "options": [
         {
           "id": "A",
@@ -16650,11 +16650,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH06, câu 68): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã giới hạn câu hỏi vào trường hợp Bắc Mỹ/Hoa Kỳ, tránh khái quát cho toàn bộ châu Mỹ. Nguồn học thuật mô tả nguồn gốc di cư - thuộc địa và tính chất dân tộc công dân của Bắc Mỹ.",
       "source_refs": [
-        "SRC004"
+        "SRC029"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_MULTI_SOURCE",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -16676,7 +16676,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Sự hình thành của một số dân tộc ở đâu dưới đây có sự tham gia của nhóm người nhập cư từ châu Âu và châu lục khác trong quá trình xâm lược thuộc địa của chủ nghĩa đế quốc, thực dân?",
+      "content": "Quá trình hình thành các quốc gia như Hoa Kỳ và Canada gắn với các dòng người nhập cư từ châu Âu và các châu lục khác trong bối cảnh thuộc địa hóa. Đây là khu vực nào?",
       "options": [
         {
           "id": "A",
@@ -16698,11 +16698,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH06, câu 69): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã sửa câu hỏi để nêu ví dụ cụ thể ở Bắc Mỹ, tránh đáp án mơ hồ vì các xã hội định cư ở châu Đại Dương cũng có lịch sử nhập cư châu Âu.",
       "source_refs": [
-        "SRC004"
+        "SRC029"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_MULTI_SOURCE",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -18722,11 +18722,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH06, câu 111): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Nguồn lịch sử chính thức của Chính phủ Việt Nam xác định nhà nước và cộng đồng quốc gia Việt Nam hình thành từ rất sớm, trước khi phương thức sản xuất tư bản chủ nghĩa xuất hiện.",
       "source_refs": [
-        "SRC004"
+        "SRC030"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_OFFICIAL",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -18770,11 +18770,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH06, câu 112): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Nguồn lịch sử chính thức nhấn mạnh nền nông nghiệp lúa nước, văn hóa làng xã và đấu tranh chống thiên tai, ngoại xâm trong quá trình hình thành nhà nước/cộng đồng Việt Nam; không nêu việc hình thành thị trường dân tộc thống nhất như điều kiện quyết định.",
       "source_refs": [
-        "SRC004"
+        "SRC030"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_OFFICIAL",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -18914,11 +18914,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH06, câu 117): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Tạp chí Cộng sản xác định lòng yêu nước là thành tố hàng đầu trong hệ giá trị quốc gia Việt Nam, phù hợp với đáp án B.",
       "source_refs": [
-        "SRC004"
+        "SRC031"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_OFFICIAL",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -19326,7 +19326,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Một cộng đồng người sống chung trong một không gian xác định thường được sử dụng ở góc độ quản lý nhân khẩu là nội dung thể hiện khái niệm…",
+      "content": "Trong Tổng điều tra dân số và nhà ở, đơn vị có thể gồm một người sống riêng hoặc nhóm người ăn ở cùng nhau được gọi là gì?",
       "options": [
         {
           "id": "A",
@@ -19348,11 +19348,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 9): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Định nghĩa đơn vị hộ trong Tổng điều tra dân số 2019 cho phép hộ chỉ có một người hoặc nhiều người ăn ở cùng nhau, không nhất thiết có quan hệ huyết thống.",
       "source_refs": [
-        "SRC004"
+        "SRC028"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_OFFICIAL",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -19375,7 +19375,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Gia đình tập thể là hình thức gia đình tồn tại trong hình thái kinh tế xã hội..",
+      "content": "Theo lý thuyết Morgan được Engels trình bày, các hình thức hôn phối theo nhóm (gia đình huyết tộc, Punaluan) thuộc bối cảnh xã hội nào?",
       "options": [
         {
           "id": "A",
@@ -19397,11 +19397,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 10): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã thay thuật ngữ chung 'gia đình tập thể' bằng mô tả hôn phối theo nhóm trong lý thuyết Morgan - Engels; văn bản gắn các hình thức gia đình này với giai đoạn xã hội nguyên thủy.",
       "source_refs": [
-        "SRC004"
+        "SRC027"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_MULTI_SOURCE",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -19423,7 +19423,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Gia đình mà những người chồng sống theo chế độ nhiều vợ và vợ của họ cũng sống theo chế độ nhiều chồng con cái là con chung của cả hai bên là đặc trưng của…",
+      "content": "Theo Engels, gia đình Punaluan có đặc trưng nào?",
       "options": [
         {
           "id": "A",
@@ -19435,7 +19435,7 @@
         },
         {
           "id": "C",
-          "text": "gia đình tập thể"
+          "text": "Một nhóm phụ nữ và một nhóm đàn ông có quan hệ hôn phối chung trong phạm vi nhóm, với những quy tắc loại trừ quan hệ giữa anh chị em."
         },
         {
           "id": "D",
@@ -19445,11 +19445,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 11): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã định danh chính xác hình thức Punaluan thay cho khái niệm mơ hồ 'gia đình tập thể'; nội dung dựa trên mô tả trong tác phẩm của Engels.",
       "source_refs": [
-        "SRC004"
+        "SRC027"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_MULTI_SOURCE",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -19471,7 +19471,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Trong hình thức gia đình tập thể, việc xác định dòng dõi chủ yếu dựa vào…",
+      "content": "Trong hình thức gia đình theo dòng mẹ được Engels mô tả, dòng dõi được xác định chủ yếu theo huyết thống của ai?",
       "options": [
         {
           "id": "A",
@@ -19493,11 +19493,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 12): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Engels mô tả nhóm huyết thống được xác định theo dòng nữ; dòng dõi mẹ là căn cứ xác định quan hệ huyết thống trong hình thức này.",
       "source_refs": [
-        "SRC004"
+        "SRC027"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_MULTI_SOURCE",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -19519,7 +19519,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Quyền thừa kế tài sản trong gia đình tập thể căn cứ vào huyết thống của người mẹ bởi vì..",
+      "content": "Việc xác định dòng dõi theo mẹ trong hình thức gia đình thời kỳ đầu xuất phát từ lý do nào?",
       "options": [
         {
           "id": "A",
@@ -19541,11 +19541,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 13): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã chuyển cách diễn đạt sai lệch về 'quyền thừa kế' thành câu hỏi về xác định dòng dõi; trong hôn phối theo nhóm, quan hệ cha con chưa thể xác định chắc chắn như về sau.",
       "source_refs": [
-        "SRC004"
+        "SRC027"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_MULTI_SOURCE",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -19579,7 +19579,7 @@
         },
         {
           "id": "C",
-          "text": "mẫu quyền dựa trên cơ sở kinh tế tập thể gia đình cộng sản"
+          "text": "Quan hệ hôn phối theo nhóm và dòng dõi được xác định theo mẹ."
         },
         {
           "id": "D",
@@ -19589,11 +19589,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 14): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã bỏ nhận định không chuẩn xác 'mẫu quyền dựa trên kinh tế tập thể gia đình cộng sản'; thay bằng hai đặc trưng được văn bản Engels mô tả trực tiếp.",
       "source_refs": [
-        "SRC004"
+        "SRC027"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_MULTI_SOURCE",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -19615,7 +19615,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "sự xuất hiện của chế độ tư hữu và lao động của nam giới ngày càng được đề cao trong xã hội là nguyên nhân dẫn tới…",
+      "content": "Theo giáo trình, chế độ một vợ một chồng xuất hiện sớm trong lịch sử xã hội loài người gắn với sự thắng lợi của chế độ nào?",
       "options": [
         {
           "id": "A",
@@ -19623,7 +19623,7 @@
         },
         {
           "id": "B",
-          "text": "gia đình cá thể"
+          "text": "Chế độ tư hữu đối với chế độ công hữu nguyên thủy."
         },
         {
           "id": "C",
@@ -19637,11 +19637,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 15): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Giáo trình Chương 7 nêu hôn nhân một vợ một chồng xuất hiện sớm khi chế độ tư hữu thắng thế chế độ công hữu nguyên thủy; tr. 263.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -19664,33 +19664,33 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Theo quan điểm của",
+      "content": "Theo C. Mác và Ph. Ăngghen, chế độ một vợ một chồng trong xã hội có tư hữu được thiết lập nhằm bảo đảm điều gì?",
       "options": [
         {
           "id": "A",
-          "text": "Mác và Ph.Ăngghen, gia đình một vợ một chồng dựa trên quyền thống trị của người chồng nhằm chủ đích là làm cho con cái sinh ra phải có cha đẻ rõ ràng không ai tranh cãi được và sự rõ ràng ấy là cần thiết vì những người con đó sau này sẽ được hưởng tài sản của cha với tư cách là…"
+          "text": "Bảo đảm quyền tự do hôn nhân bình đẳng cho cả nam và nữ."
         },
         {
           "id": "B",
-          "text": "người con chính thống"
+          "text": "Duy trì chế độ hôn nhân tập thể."
         },
         {
           "id": "C",
-          "text": "người con nối dõi"
+          "text": "Xác định chắc chắn cha đẻ để con cái trở thành người thừa kế tài sản của người cha."
         },
         {
           "id": "D",
-          "text": "người thừa kế trực tiếp D. người thừa kế gián tiếp"
+          "text": "Bảo vệ quyền thừa kế theo dòng mẹ."
         }
       ],
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 16): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã khôi phục câu hỏi bị OCR ghép cả nội dung vào phương án A và sửa đáp án. Giáo trình trích Engels: chế độ một vợ một chồng gắn với việc chuyển của cải cho con của người đàn ông; tr. 263–264.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -21307,7 +21307,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Yếu tố nào dưới đây giữ vai trò quyết định tới việc thúc đẩy tăng trưởng về kinh tế, tăng thu nhập của cá nhân, là cơ sở cho việc củng cố và duy trì bền vững của gia đình ở Việt Nam?",
+      "content": "Theo giáo trình, điều gì làm gia đình trở thành một đơn vị tiêu dùng quan trọng của xã hội?",
       "options": [
         {
           "id": "A",
@@ -21319,7 +21319,7 @@
         },
         {
           "id": "C",
-          "text": "Nền kinh tế thị trường định hướng xã hội chủ nghĩa ngày càng phát triển."
+          "text": "Sự phát triển của kinh tế hàng hóa và nguồn thu nhập bằng tiền của gia đình tăng lên."
         },
         {
           "id": "D",
@@ -21329,11 +21329,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 50): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã sửa phương án C theo đúng quan hệ nhân quả được giáo trình nêu: kinh tế hàng hóa phát triển và thu nhập bằng tiền của gia đình tăng lên làm gia đình trở thành đơn vị tiêu dùng quan trọng; Chương 7, tr. 263–264.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
