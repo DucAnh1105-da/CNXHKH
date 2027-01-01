@@ -91,11 +91,24 @@ Concrete changes:
 
 After the update, CH04 has 57 questions marked `VERIFIED_TEXTBOOK` and one question marked `NEEDS_REVIEW`. The source caveat remains: SRC008 is a third-party mirror of the 2021 edition and has not been proven identical to the user's Drive file.
 
+
+### CH01 question-bank review (2027-01-01)
+
+The 37 CH01 questions previously marked `NEEDS_REVIEW` were reviewed against the K-2021 comparison copy (SRC008). Thirty-three items were rewritten or clarified, with explanations tied to the printed pages in the first chapter, and promoted to `VERIFIED_TEXTBOOK`. Four remain pending because the textbook mirror does not directly settle the claim or because an independent historical source is still required:
+- `CNXHKH_CH01_0009`: Babeuf quotation/attribution; retain pending until a primary or reliable historical source is added.
+- `CNXHKH_EXT_CH01_011`: date of the first capitalist economic crisis (1825); not directly established in the consulted textbook passage.
+- `CNXHKH_EXT_CH01_031`: “central and starting category” wording; requires a precise course/textbook source rather than an imported answer key.
+- `CNXHKH_EXT_CH01_047`: corrected the answer from A (League of Communists) to D (Third International/Communist International) for Lenin, but retained `NEEDS_REVIEW` pending a direct historical source.
+
+Malformed stems/options were repaired for `CNXHKH_EXT_CH01_002`, `_004`, `_022`, `_026`, `_027` and `_029`: these now ask clearly about the three great discoveries or the three theoretical antecedents. The answer key for `_029` was corrected to the third discovery (the historical mission of the working class); `_026` now lists all three theoretical antecedents rather than presenting only French utopian socialism as the full answer. OCR debris in several imported options was also removed.
+
+After this pass, CH01 has 39 questions marked `VERIFIED_TEXTBOOK` and four marked `NEEDS_REVIEW` (43 total). The 33 newly checked items cite SRC008; pending items are not promoted merely because the imported source contains an answer key.
+
 ### Verification-status changes
 
 - Total active questions: **463**.
-- `VERIFIED_TEXTBOOK`: **106**.
-- `NEEDS_REVIEW`: **357**.
+- `VERIFIED_TEXTBOOK`: **139**.
+- `NEEDS_REVIEW`: **324**.
 - Fifteen corrected items without sufficient direct source verification were downgraded from `VERIFIED_TEXTBOOK` to `NEEDS_REVIEW` in the earlier pass rather than being represented as fully textbook-verified.
 - Forty-seven CH04 imported questions were individually checked against the K-2021 online comparison copy (SRC008); one CH04 item remains pending. This does not establish that the mirror is byte-identical to the user's Drive PDF.
 - The remaining imported questions have not all been individually answer-verified; their answer keys remain provisional and must not be treated as validated.
@@ -114,7 +127,7 @@ These checks validate data structure, **not the academic correctness of every an
 
 - **CH04:** the 48 previously pending imported questions were reviewed against the accessible K-2021 mirror. Forty-seven were corrected/annotated and promoted to `VERIFIED_TEXTBOOK`; one quotation-completion item (EXT_CH04_024) remains `NEEDS_REVIEW` because its exact wording was not confirmed in the textbook text. The chapter theory file itself still needs a separate full editorial pass, especially the Vietnamese rule-of-law-state section.
 - **CH01–CH07:** this is a targeted correction pass, not a line-by-line verification of every paragraph, formula, date, or assertion. The exact Drive PDF should be compared before declaring full edition-level verification.
-- **Question bank:** current inventory is 463 questions: 106 labelled `VERIFIED_TEXTBOOK` and 357 labelled `NEEDS_REVIEW`. The 106 include 47 CH04 items newly checked against SRC008; earlier inherited verification labels are not a blanket certification of every item.
+- **Question bank:** current inventory is 463 questions: 139 labelled `VERIFIED_TEXTBOOK` and 324 labelled `NEEDS_REVIEW`. The 106 include 47 CH04 items newly checked against SRC008; earlier inherited verification labels are not a blanket certification of every item.
 - **Videos:** previously identified curriculum/video mapping discrepancies (including VIDEO002 and CH06 records) remain outside this content correction. No video IDs or playlist order were changed.
 
 ## 5. Validation and deployment status
@@ -129,6 +142,7 @@ These checks validate data structure, **not the academic correctness of every an
 
 1. Obtain or verify the exact Drive PDF (or an official HCMUT/course source) to establish edition identity and page references.
 2. Complete a full editorial review of CH04 theory and resolve the remaining `CNXHKH_EXT_CH04_024` quotation item against a primary quotation source.
-3. Audit the remaining 357 `NEEDS_REVIEW` questions individually; separately sample and revalidate inherited `VERIFIED_TEXTBOOK` entries. Do not bulk-promote statuses.
+3. Resolve the four remaining CH01 pending items (`CNXHKH_CH01_0009`, `CNXHKH_EXT_CH01_011`, `_031`, `_047`) against appropriate historical/primary sources.
+4. Audit the remaining 324 `NEEDS_REVIEW` questions individually; separately sample and revalidate inherited `VERIFIED_TEXTBOOK` entries. Do not bulk-promote statuses.
 4. Run `npm run verify` in a repository checkout/CI environment and resolve any failures before merging.
 5. Audit video-to-topic associations without reordering the source playlist.
