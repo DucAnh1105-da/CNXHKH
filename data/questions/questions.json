@@ -1041,7 +1041,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Việt Nam phát triển nền kinh tế thị trường định hướng XHCN với nhiều hình thức sở hữu, nhiều thành phần kinh tế; các quyền sở hữu hợp pháp được pháp luật bảo hộ."
+          "text": "Nền kinh tế hàng hóa nhiều thành phần định hướng XHCN, vận hành theo cơ chế thị trường có sự quản lý của Nhà nước, với sự đa dạng về hình thức sở hữu."
         },
         {
           "id": "B",
@@ -1059,11 +1059,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Không khẳng định giản lược rằng trong nền kinh tế Việt Nam hiện nay 'sở hữu công là sở hữu chủ yếu' nếu không nêu rõ căn cứ và phạm vi. Cần mô tả nền kinh tế thị trường định hướng XHCN với nhiều hình thức sở hữu, nhiều thành phần kinh tế và quyền sở hữu hợp pháp được pháp luật bảo hộ.",
+      "explanation": "Đã đối chiếu Giáo trình K-2021, Chương 3, tr. 111–112: kinh tế nhiều thành phần, đa dạng hình thức sở hữu và cơ chế thị trường có sự quản lý của Nhà nước.",
       "source_refs": [
-        "SRC001"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "kinh tế",
         "cơ sở",
@@ -11816,7 +11816,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Xu hướng biến đổi của giai cấp nông dân Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội là gì?",
+      "content": "Một biểu hiện chuyển dịch nghề nghiệp của một bộ phận nông dân Việt Nam trong thời kỳ quá độ là gì?",
       "options": [
         {
           "id": "A",
@@ -11828,7 +11828,7 @@
         },
         {
           "id": "C",
-          "text": "Giai cấp nông dân chuyển dịch trở thành một bộ phận của giai cấp công nhân"
+          "text": "Một bộ phận nông dân chuyển sang làm công nhân trong các khu công nghiệp hoặc dịch vụ có tính chất công nghiệp."
         },
         {
           "id": "D",
@@ -11838,11 +11838,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 4): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã sửa cách diễn đạt khái quát quá mức thành một biểu hiện cụ thể. Giáo trình K-2021, Chương 5, tr. 181–182, nêu một bộ phận nông dân chuyển vào khu công nghiệp/dịch vụ có tính công nghiệp và trở thành công nhân.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -16360,11 +16360,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH06, câu 62): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã đối chiếu Giáo trình K-2021, Chương 6, tr. 196: phương thức sản xuất, điều kiện kinh tế - xã hội và sự phát triển của ý thức tộc người góp phần tạo nên sự khác nhau về quá trình hình thành dân tộc giữa các khu vực.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
