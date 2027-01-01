@@ -138,6 +138,7 @@ tr:hover td { background: color-mix(in srgb, var(--panel-2) 60%, transparent); }
 .exam-nav { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
 .exam-nav button { padding: 8px; border-radius: 8px; border: 1px solid var(--border); background: var(--panel); color: var(--text); cursor: pointer; }
 .exam-nav .answered { background: color-mix(in srgb, var(--accent-2) 25%, transparent); }
+.exam-nav .has-answer { box-shadow: inset 0 -3px 0 var(--accent-2); }
 .exam-nav .marked { outline: 2px solid var(--warn); }
 .exam-nav .wrong { background: color-mix(in srgb, var(--bad) 18%, transparent); }
 .exam-nav .right { background: color-mix(in srgb, var(--good) 18%, transparent); }
@@ -159,11 +160,32 @@ svg.chart { width: 100%; height: auto; display: block; }
 @media (max-width: 980px) {
   .app { grid-template-columns: 1fr; }
   .sidebar { position: fixed; inset: 0 auto 0 0; width: 270px; transform: translateX(-100%); transition: transform .2s ease; z-index: 300; }
-  .sidebar.open { transform: translateX(0); }
+   .sidebar.open { transform: translateX(0); }
+  .theory-layout, .video-layout { grid-template-columns: minmax(0, 1fr) !important; }
+  .theory-layout > div:last-child, .video-layout > div:last-child { min-width: 0; }
+  .toolbar .input, .toolbar select { width: 100%; min-width: 0; }
+  .topbar h1 { font-size: 18px; }
+  .topbar-right { gap: 6px; }
+  .topbar-right .pill { display: none; }
   .mobile-only { display: inline-grid; place-items: center; }
   .cols-2, .cols-3, .cols-4 { grid-template-columns: 1fr; }
   .exam-layout { grid-template-columns: 1fr; }
   .view { padding: 16px 14px 60px; }
   .topbar { padding: 12px 14px; }
   .kv { grid-template-columns: 1fr; }
+}
+
+:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
+.sidebar-backdrop { display: none; }
+@media (max-width: 980px) {
+  .sidebar-backdrop { position: fixed; inset: 0; z-index: 299; border: 0; padding: 0; background: rgba(15, 23, 42, .42); }
+  body.menu-open .sidebar-backdrop { display: block; }
+}
+@media (max-width: 520px) {
+  .topbar { align-items: flex-start; }
+  .topbar > div:first-child { display: flex; align-items: center; gap: 8px; }
+  .topbar-right .btn { padding: 7px 9px; font-size: 12px; }
+  .question { padding: 11px; }
+  .question .q-head { flex-direction: column; }
+  .video-meta { align-items: flex-start; }
 }

@@ -22,6 +22,18 @@ const chapterQuestions = (id) => data.questions.filter((x) => x.chapter_id === i
 const topicKey = (qObj) => `${qObj.chapter_id}:${qObj.topic}`;
 const videoById = (id) => data.videos.find((v) => v.video_id === id);
 const byId = (id) => data.questions.find((x) => x.id === id);
+const normalizeSearch = (value) => String(value ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase().trim();
+const questionTypeLabel = (type) => ({ SINGLE_CHOICE: "Một đáp án", MULTIPLE_CHOICE: "Nhiều đáp án", TRUE_FALSE: "Đúng / sai", FILL_BLANK: "Điền khuyết", SHORT_ANSWER: "Tự luận ngắn" }[type] || type || "Chưa phân loại");
+const difficultyLabel = (level) => ({ EASY: "Cơ bản", MEDIUM: "Trung bình", HARD: "Nâng cao", ADVANCED: "Chuyên sâu" }[level] || level || "Chưa phân loại");
+const verificationLabel = (status) => ({ VERIFIED_TEXTBOOK: "Đã đối chiếu giáo trình", VERIFIED_MULTI_SOURCE: "Đã đối chiếu nhiều nguồn", VERIFIED_OFFICIAL: "Có nguồn chính thống", NEEDS_REVIEW: "Cần rà soát", UNVERIFIED: "Chưa xác minh", CONFLICTED: "Nguồn chưa thống nhất" }[status] || "Chưa có trạng thái");
+const youtubeEmbedId = (url) => {
+  try {
+    const parsed = new URL(url);
+    if (parsed.hostname.includes("youtu.be")) return parsed.pathname.slice(1);
+    if (parsed.hostname.includes("youtube.com")) return parsed.searchParams.get("v") || parsed.pathname.split("/").filter(Boolean).pop();
+  } catch {}
+  return "";
+};
 
 function applyTheme(theme) {
   const activeTheme = theme === "dark" ? "dark" : "light";
@@ -89,6 +101,7 @@ function route() {
   }
   app.innerHTML = html;
   pageTitle.textContent = title;
+  closeMobileMenu();
   updateChrome();
   if (path === "exam") startExamTimer();
   if (path === "practice") startPracticeTimer();
@@ -110,7 +123,7 @@ function viewDashboard() {
   }).join("");
   const recent = state.attempts.slice(0, 5).map((a) => `<li><b>${a.mode === "exam" ? "Thi" : "Luyện"}</b> — ${a.items.filter((i) => i.correct === true).length}/${a.items.length} đúng — ${new Date(a.finishedAt).toLocaleString("vi-VN")}</li>`).join("") || "<li class='muted'>Chưa có lượt làm nào.</li>";
   return `<div class="grid cols-4">
-    <div class="card"><div class="small muted">Câu hỏi</div><div class="stat">${data.questions.length}</div><div class="small muted">${data.questions.filter((q) => q.verification_status === "VERIFIED_TEXTBOOK").length} VERIFIED_TEXTBOOK · ${data.questions.filter((q) => q.verification_status === "NEEDS_REVIEW").length} NEEDS_REVIEW</div></div>
+    <div class="card"><div class="small muted">Câu hỏi</div><div class="stat">${data.questions.length}</div><div class="small muted">${data.questions.filter((q) => q.verification_status === "VERIFIED_TEXTBOOK").length} câu có đối chiếu giáo trình · ${data.questions.filter((q) => q.verification_status === "NEEDS_REVIEW").length} câu cần rà soát</div></div>
     <div class="card"><div class="small muted">Lượt làm</div><div class="stat">${stats.attempts}</div><div class="small muted">${stats.questionsAnswered} câu đã trả lời</div></div>
     <div class="card"><div class="small muted">Độ chính xác</div><div class="stat">${stats.accuracy === null ? "—" : pct(stats.accuracy)}</div><div class="small muted">${stats.correct} đúng / ${stats.incorrect} sai</div></div>
     <div class="card"><div class="small muted">Thời gian học</div><div class="stat">${Math.round(stats.timeMs / 60000)} <span class="small">phút</span></div><div class="small muted">${stats.attempts} lượt</div></div>
@@ -131,10 +144,11 @@ function viewDashboard() {
 /* ---------------- THEORY ---------------- */
 function viewTheory(params) {
   const chapters = data.curriculum.chapters;
-  const selected = params.get("chapter") || chapters[0].id;
+  const requestedChapter = params.get("chapter") || chapters[0].id;
+  const selected = chapter(requestedChapter) ? requestedChapter : chapters[0].id;
   const ch = chapter(selected);
-  const q = new URLSearchParams(location.hash.split("?")[1] || "");
-  const topicId = q.get("topic") || ch.topics[0].id;
+  const queryParams = new URLSearchParams(location.hash.split("?")[1] || "");
+  const topicId = queryParams.get("topic") || ch.topics[0].id;
   const topic = ch.topics.find((t) => t.id === topicId) || ch.topics[0];
   const theory = window.__theoryCache?.[selected] || null;
   if (!theory) {
@@ -144,12 +158,12 @@ function viewTheory(params) {
     }).catch((err) => toast("Lỗi tải lý thuyết: " + err.message));
   }
   const done = state.completedTopics.includes(`${selected}:${topic.id}`);
-  const search = q.get("q") || "";
+  const search = queryParams.get("q") || "";
   const filter = (s) => !search || (s || "").toLowerCase().includes(search.toLowerCase());
 
   const chaptersNav = chapters.map((c) => `<a class="toc ${c.id === selected ? "" : ""}" href="#/theory?chapter=${c.id}"><span>${esc(c.title)}</span><span class="idx">${c.topics.length} mục</span></a>`).join("");
 
-  let body = `<div class="grid" style="grid-template-columns:280px 1fr;gap:16px">
+  let body = `<div class="grid theory-layout" style="grid-template-columns:280px 1fr;gap:16px">
     <div><div class="card"><h4>Chương</h4><div class="toc">${chaptersNav}</div></div></div>
     <div>
       <div class="card">
@@ -164,12 +178,11 @@ function viewTheory(params) {
         <div class="card-header"><h4>${esc(topic.title)}</h4>
           <button class="btn small" data-action="complete-topic" data-chapter="${selected}" data-topic="${topic.id}">${done ? "Đã hoàn thành ✓" : "Đánh dấu hoàn thành"}</button>
         </div>
-        <p class="small muted">Video: ${topic.video_ids?.length ? topic.video_ids.map((id) => `<a href="#/videos?video=${id}">${id}</a>`).join(" ") : "Chưa có video cho mục này"}.</p>
+        <p class="small muted">Video: ${topic.video_ids?.length ? topic.video_ids.map((id) => `<a href="#/videos?chapter=${selected}&video=${id}">${id}</a>`).join(" ") : "Chưa có video cho mục này"}.</p>
         ${theory ? theoryHTML(theory, topic, search) : `<div class="muted-center" style="padding:30px">Đang tải nội dung...</div>`}
       </div>
     </div>
   </div>`;
-  setTimeout(() => { const s = q("theory-search"); if (s) { s.value = search; s.focus(); } }, 0);
   return `<div class="card" style="margin-bottom:14px"><h4>Tóm tắt chương</h4><p>${esc(ch.summary)}</p></div>${body}`;
 }
 
@@ -202,14 +215,15 @@ function theoryHTML(theory, topic, search) {
 /* ---------------- VIDEOS ---------------- */
 function viewVideos(params) {
   const chapters = data.curriculum.chapters;
-  const selected = params.get("chapter") || chapters[0].id;
+  const requestedChapter = params.get("chapter") || chapters[0].id;
+  const selected = chapter(requestedChapter) ? requestedChapter : chapters[0].id;
   const ch = chapter(selected);
   const videos = data.videos.filter((v) => v.chapter_id === selected);
   const current = params.get("video") && videoById(params.get("video"))?.chapter_id === selected ? videoById(params.get("video")) : videos[0];
   const idx = videos.findIndex((v) => v.video_id === current?.video_id);
   const done = state.completedVideos.includes(current?.video_id);
   const chaptersNav = chapters.map((c) => `<a class="toc" href="#/videos?chapter=${c.id}"><span>${esc(c.title)}</span><span class="idx">${data.videos.filter((v) => v.chapter_id === c.id).length}</span></a>`).join("");
-  return `<div class="grid" style="grid-template-columns:280px 1fr;gap:16px">
+  return `<div class="grid video-layout" style="grid-template-columns:280px 1fr;gap:16px">
     <div class="card"><h4>Chương</h4><div class="toc">${chaptersNav}</div></div>
     <div>
       <div class="card">
@@ -220,7 +234,7 @@ function viewVideos(params) {
             <button class="btn small" data-action="video-next" ${idx < 0 || idx >= videos.length - 1 ? "disabled" : ""}>Sau ▶</button>
           </div>
         </div>
-        ${current ? `<div class="video-wrap" style="margin-top:12px"><iframe src="https://www.youtube.com/embed/${current.youtube_url.split("v=")[1]}?rel=0" title="${esc(current.title)}" allowfullscreen></iframe></div>
+        ${current ? `<div class="video-wrap" style="margin-top:12px"><iframe src="https://www.youtube.com/embed/${esc(youtubeEmbedId(current.youtube_url))}?rel=0" title="${esc(current.title)}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
           <div class="video-meta"><span>Playlist #${current.playlist_order}</span><span>${esc(current.note || "")}</span>
           <button class="btn small" data-action="complete-video" data-id="${current.video_id}">${done ? "Đã xem ✓" : "Đánh dấu đã xem"}</button>
           <a class="btn small" href="${current.youtube_url}" target="_blank" rel="noopener">Mở trên YouTube</a></div>
@@ -251,11 +265,11 @@ function viewBank(params) {
     `<option value="ALL" ${chapterId === "ALL" ? "selected" : ""}>Tất cả chương</option>` + chapters.map((c) => `<option value="${c.id}" ${chapterId === c.id ? "selected" : ""}>${esc(c.title)}</option>`).join("")
   ];
   const topicOpts = [`<option value="">Mọi chủ đề</option>`].concat(topics.map((t) => `<option value="${esc(t)}" ${filters.topic === t ? "selected" : ""}>${esc(t)}</option>`));
-  const diffOpts = [`<option value="">Mọi mức độ</option>`, "EASY", "MEDIUM", "HARD", "ADVANCED"].map((d) => `<option value="${d}" ${filters.difficulty === d ? "selected" : ""}>${d}</option>`).join("");
-  const typeOpts = [`<option value="">Mọi loại</option>`, "SINGLE_CHOICE", "MULTIPLE_CHOICE", "TRUE_FALSE", "FILL_BLANK", "SHORT_ANSWER"].map((t) => `<option value="${t}" ${filters.type === t ? "selected" : ""}>${t}</option>`).join("");
-  const verOpts = [`<option value="">Mọi trạng thái</option>`, "VERIFIED_TEXTBOOK", "VERIFIED_MULTI_SOURCE", "NEEDS_REVIEW", "UNVERIFIED", "CONFLICTED"].map((t) => `<option value="${t}" ${filters.verification_status === t ? "selected" : ""}>${t}</option>`).join("");
+  const diffOpts = [`<option value="">Mọi mức độ</option>`, "EASY", "MEDIUM", "HARD", "ADVANCED"].map((d) => `<option value="${d}" ${filters.difficulty === d ? "selected" : ""}>${difficultyLabel(d)}</option>`).join("");
+  const typeOpts = [`<option value="">Mọi loại</option>`, "SINGLE_CHOICE", "MULTIPLE_CHOICE", "TRUE_FALSE", "FILL_BLANK", "SHORT_ANSWER"].map((t) => `<option value="${t}" ${filters.type === t ? "selected" : ""}>${questionTypeLabel(t)}</option>`).join("");
+  const verOpts = [`<option value="">Mọi trạng thái</option>`, "VERIFIED_TEXTBOOK", "VERIFIED_MULTI_SOURCE", "VERIFIED_OFFICIAL", "NEEDS_REVIEW", "UNVERIFIED", "CONFLICTED"].map((t) => `<option value="${t}" ${filters.verification_status === t ? "selected" : ""}>${verificationLabel(t)}</option>`).join("");
   return `<div class="card">
-    <div class="row between"><h4>Ngân hàng câu hỏi (${pool.length}/${data.questions.length})</h4>
+    <div class="row between"><h4>Ngân hàng câu hỏi (<span id="bank-count" aria-live="polite">${pool.length}/${data.questions.length}</span>)</h4>
       <button class="btn small" data-action="shuffle-bank">🔀 Trộn thứ tự câu hỏi</button>
     </div>
     <div class="toolbar">
@@ -264,9 +278,9 @@ function viewBank(params) {
       <select class="input" data-filter="difficulty">${diffOpts}</select>
       <select class="input" data-filter="type">${typeOpts}</select>
       <select class="input" data-filter="verification_status">${verOpts}</select>
-      <input class="input" id="bank-search" placeholder="Tìm nội dung..." value="${esc(q.get("q") || "")}" />
+      <input class="input" id="bank-search" type="search" aria-label="Tìm trong ngân hàng câu hỏi" placeholder="Tìm câu hỏi, chủ đề, đáp án (có thể bỏ dấu)..." value="${esc(q.get("q") || "")}" />
     </div>
-    <div class="small muted" style="margin-bottom:8px">Mức độ: ${["EASY", "MEDIUM", "HARD", "ADVANCED"].map((d) => `<span class="tag">${d}</span>`).join("")}</div>
+    <div class="small muted" style="margin-bottom:8px">Mức độ: ${["EASY", "MEDIUM", "HARD", "ADVANCED"].map((d) => `<span class="tag">${difficultyLabel(d)}</span>`).join("")}</div>
     <div id="bank-list">${renderBankList(pool)}</div>
   </div>`;
 }
@@ -275,7 +289,7 @@ function renderBankList(pool) {
   if (!pool.length) return `<p class="muted-center">Không có câu hỏi phù hợp.</p>`;
   return pool.map((item) => `
     <div class="question" data-qid="${item.id}">
-      <div class="q-head"><div><b>${esc(item.id)}</b> · ${esc(item.chapter_id)} · <span class="tag">${esc(item.type)}</span><span class="tag">${esc(item.difficulty)}</span><span class="tag">${esc(item.verification_status)}</span></div>
+      <div class="q-head"><div><b>${esc(item.id)}</b> · ${esc(item.chapter_id)} · <span class="tag">${esc(questionTypeLabel(item.type))}</span><span class="tag">${esc(difficultyLabel(item.difficulty))}</span><span class="tag">${esc(verificationLabel(item.verification_status))}</span></div>
       <button class="btn small" data-action="toggle-bookmark" data-id="${item.id}">${state.bookmarks.includes(item.id) ? "✓ Đã đánh dấu" : "☆ Đánh dấu"}</button></div>
       <p>${esc(item.content)}</p>
       <div class="options">${item.options.map((o) => `<label class="option"><input type="radio" name="opt-${item.id}" value="${o.id}" disabled /> <span><b>${o.id}.</b> ${esc(o.text)}</span></label>`).join("")}</div>
@@ -333,8 +347,7 @@ function practiceSessionHTML() {
   const idx = session.index;
   const item = session.items[idx];
   if (!item) return `<div class="card">Kết thúc. <a class="btn" href="#/practice">Luyện lại</a></div>`;
-  const selected = session.answers[idx];
-  const graded = (item.selected || []).length > 0;
+  const graded = !!item.graded || session.finished || (session.immediate && !item.multi && (item.selected || []).length > 0);
   if (session.finished) return practiceReviewHTML();
   return `<div class="card">
     <div class="row between"><div><span class="pill">${esc(session.mode === "exam" ? "Thi" : "Luyện tập")}</span> <span class="pill">${idx + 1}/${session.items.length}</span>
@@ -354,7 +367,8 @@ function practiceSessionHTML() {
         return `<label class="${cls}"><input type="${item.multi ? "checkbox" : "radio"}" name="ans" data-action="answer" data-index="${idx}" data-opt="${i}" ${graded ? "disabled" : ""} ${isSelected ? "checked" : ""} /> <span><b>${o.id}.</b> ${esc(o.text)}</span></label>`;
       }).join("")}
     </div>
-    ${graded ? `<div class="feedback ${isCorrectLocal(item) ? "good" : "bad"}">${isCorrectLocal(item) ? "Đúng." : "Sai."} <span class="small">Đáp án: ${item.correctIds.join(", ")}</span><div class="exp">${esc(item.explanation)}</div></div>` : `<div class="small muted" style="margin-top:8px">Chọn phương án để xem kết luận ${session.immediate ? "ngay" : "cuối bài"}.</div>`}
+    ${graded ? `<div class="feedback ${isCorrectLocal(item) ? "good" : "bad"}">${isCorrectLocal(item) ? "Đúng." : "Sai."} <span class="small">Đáp án: ${item.correctIds.join(", ")}</span><div class="exp">${esc(item.explanation)}</div></div>` : `<div class="small muted" style="margin-top:8px">${item.multi && session.immediate ? "Chọn đủ các phương án rồi bấm Chấm câu trả lời." : "Chọn phương án để xem kết luận " + (session.immediate ? "ngay" : "cuối bài") + "."}</div>`}
+    ${item.multi && session.immediate && !graded ? `<button class="btn primary" style="margin-top:10px" data-action="grade-answer" ${(item.selected || []).length ? "" : "disabled"}>Chấm câu trả lời</button>` : ""}
     <div class="row between" style="margin-top:12px">
       <button class="btn" data-action="practice-prev" ${idx === 0 ? "disabled" : ""}>◀ Trước</button>
       <span class="small muted"><span id="practice-timer">${session.timerMin ? `Đồng hồ: ${fmtTime(session.endTime - Date.now())}` : "Không giới hạn"}</span></span>
@@ -375,7 +389,8 @@ function fmtTime(ms) {
 
 function practiceReviewHTML() {
   const graded = gradeSession({ ...session, items: session.items.map((it) => ({ ...it, correct: isCorrectLocal(it) })) });
-  const wrong = graded.items.map((it, i) => ({ it, i })).filter(({ it }) => it.correct === false);
+  const reviewItems = graded.items.map((it, i) => ({ it, i })).filter(({ it }) => it.correct !== true);
+  const unanswered = graded.items.filter((it) => !(it.selected || []).length).length;
   return `<div class="card">
     <h4>Kết quả luyện tập</h4>
     <div class="grid cols-4" style="margin-top:10px">
@@ -389,8 +404,8 @@ function practiceReviewHTML() {
       <button class="btn" data-action="practice-review">Xem câu sai</button>
       <a class="btn" href="#/bank">Về ngân hàng</a>
     </div>
-    <h4 style="margin-top:16px">Câu sai / chưa trả lời (${wrong.length})</h4>
-    ${wrong.length ? wrong.map(({ it }) => `<div class="question"><p>${esc(it.content)}</p><div class="options">${it.options.map((o, j) => { const ok = it.correctIndices.includes(j); const sel = (it.selected || []).includes(j); return `<label class="option ${ok ? "correct" : sel ? "wrong" : ""}"><input type="${it.multi ? "checkbox" : "radio"}" disabled ${sel ? "checked" : ""} /> <span><b>${o.id}.</b> ${esc(o.text)}</span></label>`; }).join("")}</div><p class="small">Đáp án: ${it.correctIds.join(", ")}. ${esc(it.explanation)}</p></div>`).join("") : `<p class="muted">Chưa có câu nào sai. Tuyệt vời!</p>`}
+    <h4 style="margin-top:16px">Câu cần xem lại (${reviewItems.length}) · ${unanswered} câu chưa trả lời</h4>
+    ${reviewItems.length ? reviewItems.map(({ it }) => `<div class="question"><div class="row between"><b>${esc(it.questionId)}</b><span class="badge ${it.correct === false ? "bad" : "warn"}">${it.correct === false ? "Sai" : "Chưa trả lời"}</span></div><p>${esc(it.content)}</p><div class="options">${it.options.map((o, j) => { const ok = it.correctIndices.includes(j); const sel = (it.selected || []).includes(j); return `<label class="option ${ok ? "correct" : sel ? "wrong" : ""}"><input type="${it.multi ? "checkbox" : "radio"}" disabled ${sel ? "checked" : ""} /> <span><b>${o.id}.</b> ${esc(o.text)}</span></label>`; }).join("")}</div><p class="small">Đáp án: ${it.correctIds.join(", ")}. ${esc(it.explanation)}</p></div>`).join("") : `<p class="muted">Không có câu cần xem lại. Tuyệt vời!</p>`}
   </div>`;
 }
 
@@ -430,7 +445,7 @@ function examSessionHTML() {
       </div>
     </div>
     <div class="card"><h4>Điều hướng</h4><div class="exam-nav" id="exam-nav">
-      ${session.items.map((it, i) => `<button data-action="exam-go" data-index="${i}" class="${i === idx ? "answered" : ""} ${it.flagged ? "marked" : ""} ${it.selected !== null && it.correct === true ? "right" : ""} ${it.selected !== null && it.correct === false ? "wrong" : ""}">${i + 1}</button>`).join("")}
+      ${session.items.map((it, i) => `<button data-action="exam-go" data-index="${i}" class="${i === idx ? "answered" : ""} ${it.flagged ? "marked" : ""} ${(it.selected || []).length ? "has-answer" : ""}">${i + 1}</button>`).join("")}
     </div>
     <div class="small muted" style="margin-top:10px">Đánh dấu: vàng · Đúng: xanh · Sai: đỏ</div>
     <button class="btn danger small" style="margin-top:10px" data-action="submit-exam">Nộp bài</button>
@@ -445,12 +460,12 @@ function examResultsHTML() {
     <div class="grid cols-4" style="margin-top:10px">
       <div class="card"><div class="small muted">Điểm</div><div class="stat">${pct1(graded.percent)}</div></div>
       <div class="card"><div class="small muted">Đúng / sai</div><div class="stat">${graded.correct}/${graded.incorrect}</div></div>
-      <div class="card"><div class="small muted">Chưa trả lời</div><div class="stat">${graded.items.filter((i) => i.selected === null || i.selected === undefined).length}</div></div>
+      <div class="card"><div class="small muted">Chưa trả lời</div><div class="stat">${graded.items.filter((i) => !(i.selected || []).length).length}</div></div>
       <div class="card"><div class="small muted">Thời gian</div><div class="stat">${fmtTime(Date.now() - session.startedAt)}</div></div>
     </div>
     <div class="row" style="margin-top:12px"><button class="btn primary" data-action="exam-again">Làm lại</button><a class="btn" href="#/stats">Thống kê</a></div>
     <h4 style="margin-top:16px">Chi tiết từng câu</h4>
-    ${graded.items.map((it, i) => `<div class="question"><div class="row between"><b>Câu ${i + 1}</b> <span class="badge ${it.correct === true ? "good" : "bad"}">${it.correct === true ? "Đúng" : it.selected === null || it.selected === undefined ? "Chưa trả lời" : "Sai"}</span></div>
+    ${graded.items.map((it, i) => `<div class="question"><div class="row between"><b>Câu ${i + 1}</b> <span class="badge ${it.correct === true ? "good" : !(it.selected || []).length ? "warn" : "bad"}">${it.correct === true ? "Đúng" : !(it.selected || []).length ? "Chưa trả lời" : "Sai"}</span></div>
       <div class="options">${it.options.map((o, j) => { const ok = it.correctIndices.includes(j); const sel = (it.selected || []).includes(j); return `<label class="option ${ok ? "correct" : sel ? "wrong" : ""}"><input type="${it.multi ? "checkbox" : "radio"}" disabled ${sel ? "checked" : ""} /> <span><b>${o.id}.</b> ${esc(o.text)}</span></label>`; }).join("")}</div>
       <p class="small">Đáp án: ${it.correctIds.join(", ")} · ${esc(it.explanation)}</p></div>`).join("")}
   </div>`;
@@ -485,7 +500,7 @@ function viewStats() {
   const stats = overallStats(state);
   const ts = topicStats(state, Object.fromEntries(data.questions.map((x) => [x.id, x])));
   const chapterRows = data.curriculum.chapters.map((c) => {
-    const items = state.attempts.flatMap((a) => a.items || []).filter((i) => byId(i.questionId)?.chapter_id === c.id);
+    const items = state.attempts.flatMap((a) => a.items || []).filter((i) => byId(i.questionId)?.chapter_id === c.id && (Array.isArray(i.selected) ? i.selected.length > 0 : i.selected !== null && i.selected !== undefined));
     const correct = items.filter((i) => i.correct === true).length;
     const total = items.length;
     return `<tr><td>${esc(c.id)}</td><td>${total}</td><td>${correct}</td><td>${total ? pct1((correct / total) * 100) : "—"}</td><td>${progressBar(total ? (correct / total) * 100 : 0)}</td></tr>`;
@@ -568,12 +583,29 @@ function startPracticeTimer() {
 }
 
 /* ---------------- ACTIONS ---------------- */
-async function handleClick(e) {
+async function closeMobileMenu() {
+  q("sidebar")?.classList.remove("open");
+  document.body.classList.remove("menu-open");
+  q("menu-toggle")?.setAttribute("aria-expanded", "false");
+}
+
+function handleClick(e) {
   const el = e.target.closest("[data-action]");
   if (!el) return;
   const action = el.dataset.action;
   try {
     switch (action) {
+      case "menu-toggle": {
+        const opening = !q("sidebar")?.classList.contains("open");
+        q("sidebar")?.classList.toggle("open", opening);
+        document.body.classList.toggle("menu-open", opening);
+        q("menu-toggle")?.setAttribute("aria-expanded", String(opening));
+        break;
+      }
+      case "close-menu": {
+        closeMobileMenu();
+        break;
+      }
       case "toggle-theme": {
         const nextTheme = state.settings.theme === "dark" ? "light" : "dark";
         state = updateSettings(state, { theme: nextTheme });
@@ -675,16 +707,25 @@ async function handleClick(e) {
         session.items = items.items;
         session.answers = new Array(session.items.length).fill(null);
         location.hash = "#/practice/session";
+        route();
+        break;
+      }
+      case "grade-answer": {
+        if (!session || session.finished) return;
+        const item = session.items[session.index];
+        if (!item || !item.multi || !(item.selected || []).length) return;
+        item.graded = true;
+        route();
         break;
       }
       case "answer": {
-        if (!session) return;
+        if (!session || session.finished) return;
         const idx = Number(el.dataset.index);
         const container = el.closest(".options");
         const checked = [...(container?.querySelectorAll("input:checked") || [])].map((x) => Number(x.dataset.opt));
         session.items[idx].selected = checked;
         session.answers[idx] = checked;
-        if (session.immediate) {
+        if (session.immediate && !session.items[idx].multi) {
           route();
         } else {
           app.innerHTML = practiceSessionHTML();
@@ -867,6 +908,9 @@ function bind() {
       const params = new URLSearchParams(location.hash.split("?")[1] || "");
       if (key === "chapter_id") params.set("chapter", t.value === "ALL" ? "" : t.value);
       else params.set(key.replace("_id", ""), value);
+      const searchValue = q("bank-search")?.value || "";
+      if (searchValue) params.set("q", searchValue);
+      else params.delete("q");
       if (!params.get("topic") && key !== "topic") params.delete("topic");
       location.hash = `#/bank?${params.toString()}`;
     }
@@ -882,6 +926,22 @@ function bind() {
     }
   });
   document.addEventListener("input", (e) => {
+    if (e.target.id === "bank-search") {
+      const term = normalizeSearch(e.target.value);
+      const filters = [...document.querySelectorAll("[data-filter]")].reduce((acc, el) => {
+        const key = el.dataset.filter;
+        acc[key] = key === "chapter_id" && el.value === "ALL" ? "" : el.value;
+        return acc;
+      }, {});
+      const pool = filterQuestions(data.questions, filters).filter((item) => {
+        const haystack = normalizeSearch([item.id, item.chapter_id, item.topic, item.content, ...item.options.map((o) => o.text)].join(" "));
+        return !term || haystack.includes(term);
+      });
+      const list = q("bank-list");
+      if (list) list.innerHTML = renderBankList(pool);
+      const count = q("bank-count");
+      if (count) count.textContent = `${pool.length}/${data.questions.length}`;
+    }
     if (e.target.id === "theory-search") {
       const value = e.target.value;
       const params = new URLSearchParams(location.hash.split("?")[1] || "");

@@ -36,10 +36,11 @@
         <button class="link-btn" id="theme-toggle" data-action="toggle-theme" type="button" aria-pressed="false">Chế độ tối</button>
       </div>
     </aside>
+    <button class="sidebar-backdrop" type="button" data-action="close-menu" aria-label="Đóng menu"></button>
     <main class="main" id="main">
       <header class="topbar">
         <div>
-          <button class="icon-btn mobile-only" id="menu-toggle" type="button" aria-label="Mở menu">☰</button>
+          <button class="icon-btn mobile-only" id="menu-toggle" data-action="menu-toggle" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="sidebar">☰</button>
           <h1 id="page-title">Dashboard</h1>
         </div>
         <div class="topbar-right">

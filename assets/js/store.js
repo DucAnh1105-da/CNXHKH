@@ -55,8 +55,8 @@ export function resetState(state) {
 }
 
 export function recordAttempt(state, attempt) {
-  const next = { ...state, attempts: [attempt, ...state.attmpts || state.attempts].slice(0, 500), lastPractice: attempt.finishedAt };
-  return next;
+  const attempts = Array.isArray(state.attempts) ? state.attempts : [];
+  return { ...state, attempts: [attempt, ...attempts].slice(0, 500), lastPractice: attempt.finishedAt };
 }
 
 export function toggleItem(list, id) {
@@ -93,6 +93,7 @@ export function topicStats(state, questionLookup) {
     for (const it of a.items || []) {
       const q = questionLookup[it.questionId];
       if (!q) continue;
+      if (it.correct !== true && it.correct !== false) continue;
       const key = `${q.chapter_id}:${q.topic}`;
       push(key, it.correct);
     }
@@ -107,7 +108,8 @@ export function topicStats(state, questionLookup) {
 
 export function overallStats(state) {
   const attempts = state.attempts;
-  const answered = attempts.reduce((s, a) => s + (a.items || []).filter((i) => i.selected !== null && i.selected !== undefined).length, 0);
+  const hasAnswer = (item) => Array.isArray(item.selected) ? item.selected.length > 0 : item.selected !== null && item.selected !== undefined;
+  const answered = attempts.reduce((s, a) => s + (a.items || []).filter(hasAnswer).length, 0);
   const correct = attempts.reduce((s, a) => s + (a.items || []).filter((i) => i.correct === true).length, 0);
   const incorrect = attempts.reduce((s, a) => s + (a.items || []).filter((i) => i.correct === false).length, 0);
   const timeMs = attempts.reduce((s, a) => s + Math.max(0, (a.finishedAt || 0) - (a.startedAt || 0)), 0);
@@ -118,7 +120,7 @@ export function overallStats(state) {
     incorrect,
     accuracy: answered ? Math.round((correct / answered) * 1000) / 10 : null,
     timeMs,
-    questionsAnswered: new Set(attempts.flatMap((a) => (a.items || []).map((i) => i.questionId))).size,
+    questionsAnswered: new Set(attempts.flatMap((a) => (a.items || []).filter(hasAnswer).map((i) => i.questionId))).size,
   };
 }
 
