@@ -18841,7 +18841,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Nội dung nào dưới đây không phản ánh đúng đặc điểm của các dân tộc ở nước ta?",
+      "content": "Nội dung nào dưới đây không phản ánh đúng đặc điểm của các dân tộc ở Việt Nam?",
       "options": [
         {
           "id": "A",
@@ -18857,17 +18857,17 @@
         },
         {
           "id": "D",
-          "text": "Mỗi dân tộc đều có bản sắc văn hoá riêng. Câu 116. Đặc điểm nào dưới đây của dân tộc Việt Nam vừa tạo cơ sở cho sự đoàn kết, thống nhất hữu cơ giữa các dân tộc, vừa tiềm ẩn nguy cơ của những mâu thuẫn, thậm chí sự kì thị hoặc xung đột trong quan hệ dân tộc? 77 A. Các dân tộc Việt Nam có địa bàn cư trú đan xen. B. Các dân tộc Việt Nam có trình độ phát triển khác nhau. C. Các dân tộc Việt Nam có tinh thần yêu nước. D. Các dân tộc Việt Nam có ý thức cộng đồng cao."
+          "text": "Mỗi dân tộc đều có bản sắc văn hóa riêng."
         }
       ],
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH06, câu 115): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Không phải mọi dân tộc đều có tiếng nói và chữ viết riêng. Giáo trình lưu ý có tộc người không còn sử dụng ngôn ngữ mẹ đẻ và dùng ngôn ngữ khác làm công cụ giao tiếp; xem phần đặc trưng dân tộc - tộc người, tr. 199–200.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -21728,6 +21728,47 @@
         "question_no": 58,
         "answer_key": true
       }
+    },
+    {
+      "id": "CNXHKH_EXT_CH06_116",
+      "chapter_id": "CH06",
+      "topic": "Dân tộc, cộng đồng các dân tộc và chính sách dân tộc",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "cognitive_level": "UNDERSTAND",
+      "content": "Đặc điểm nào của các dân tộc Việt Nam vừa tạo điều kiện tăng cường hiểu biết, giao lưu và giúp đỡ nhau, vừa có thể làm nảy sinh mâu thuẫn, xung đột trong quá trình sinh sống?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các dân tộc có địa bàn cư trú đan xen."
+        },
+        {
+          "id": "B",
+          "text": "Các dân tộc có trình độ phát triển kinh tế, văn hóa, xã hội không đều."
+        },
+        {
+          "id": "C",
+          "text": "Các dân tộc có truyền thống đoàn kết lâu đời."
+        },
+        {
+          "id": "D",
+          "text": "Mỗi dân tộc có bản sắc văn hóa riêng."
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "explanation": "Giáo trình nêu cư trú đan xen vừa tạo thuận lợi cho giao lưu, giúp đỡ và phát triển, vừa có thể phát sinh mâu thuẫn, xung đột; Chương 6, tr. 207–208.",
+      "source_refs": [
+        "SRC008"
+      ],
+      "verification_status": "VERIFIED_TEXTBOOK",
+      "status": "ACTIVE",
+      "tags": [
+        "dân tộc",
+        "đặc điểm dân tộc Việt Nam",
+        "tách câu OCR"
+      ]
     }
   ]
 }
