@@ -2545,33 +2545,33 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Mô hình gia đình hiện đại được coi là:",
+      "content": "Theo giáo trình, xu hướng phổ biến về cấu trúc gia đình Việt Nam hiện đại là gì?",
       "options": [
         {
           "id": "A",
-          "text": "Gia đình bình đẳng, tiến bộ, hạnh phúc; các thành viên tôn trọng, chia sẻ trách nhiệm và tạo điều kiện phát triển cho nhau."
+          "text": "Gia đình hạt nhân quy mô nhỏ, phổ biến với hai thế hệ cha mẹ và con cái."
         },
         {
           "id": "B",
-          "text": "Gia đình độc đoán, người trụ sở quyết định tuyệt đối."
+          "text": "Gia đình phụ quyền nhiều thế hệ là hình thức duy nhất."
         },
         {
           "id": "C",
-          "text": "Gia đình chỉ có vai trò sinh sản."
+          "text": "Gia đình chỉ còn chức năng tái sản xuất con người."
         },
         {
           "id": "D",
-          "text": "Gia đình không có trách nhiệm với con cái."
+          "text": "Gia đình không còn thực hiện chức năng nuôi dưỡng, giáo dục."
         }
       ],
       "correct_answer": [
         "A"
       ],
-      "explanation": "Không dùng 'gia đình mở' như tên một mô hình gia đình hiện đại khi chưa định nghĩa thuật ngữ. Nội dung cốt lõi cần nhấn mạnh là bình đẳng, tiến bộ, hạnh phúc, tôn trọng và chia sẻ trách nhiệm.",
+      "explanation": "Đã sửa câu hỏi định tính 'mô hình hiện đại' thành xu hướng cấu trúc được giáo trình nêu trực tiếp: gia đình hạt nhân hai thế hệ, quy mô nhỏ ngày càng phổ biến (Chương 7, tr. 263).",
       "source_refs": [
-        "SRC001"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "gia đình",
         "mô hình",
@@ -5197,33 +5197,33 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Chọn phương án đúng nhất: Trong chủ nghĩa tư bản, giai cấp công nhân hiện đại có nguồn gốc từ [...].",
+      "content": "Theo giáo trình, giai cấp công nhân hiện đại là sản phẩm của quá trình nào?",
       "options": [
         {
           "id": "A",
-          "text": "Giai cấp nông dân"
+          "text": "Sự phát triển của nền đại công nghiệp tư bản chủ nghĩa."
         },
         {
           "id": "B",
-          "text": "Thợ thủ công"
+          "text": "Sự phát triển của sản xuất nông nghiệp tự cấp."
         },
         {
           "id": "C",
-          "text": "Tiểu chủ"
+          "text": "Sự phục hồi của thủ công nghiệp gia đình."
         },
         {
           "id": "D",
-          "text": "Cả A, B, C"
+          "text": "Sự hình thành các tầng lớp tiểu chủ độc lập."
         }
       ],
       "correct_answer": [
-        "D"
+        "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 14): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã sửa câu hỏi nhập từ ngân hàng ngoài thành câu hỏi bám sát giáo trình. Chương 2 nêu giai cấp vô sản là sản phẩm của nền đại công nghiệp; công nhân công nghiệp là sản phẩm của công nghiệp hiện đại.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -7919,17 +7919,17 @@
         },
         {
           "id": "D",
-          "text": "Xã hội xã hội chủ nghĩa thực hiện xóa bỏ chế độ tư hữu tư bản chủ nghĩa"
+          "text": "Từng bước xác lập chế độ công hữu đối với tư liệu sản xuất chủ yếu, tiến tới xóa bỏ quan hệ tư hữu tư bản chủ nghĩa."
         }
       ],
       "correct_answer": [
         "D"
       ],
-      "explanation": "Luận điểm này cần hiểu là chủ nghĩa xã hội hướng tới xóa bỏ chế độ tư hữu tư bản chủ nghĩa về tư liệu sản xuất chủ yếu, không phải xóa bỏ mọi hình thức sở hữu hay sản xuất hàng hóa.",
+      "explanation": "Đã sửa phương án D để phản ánh đúng tính chất từng bước: giáo trình lưu ý không thể thủ tiêu chế độ tư hữu ngay lập tức ở giai đoạn đầu; mục tiêu là từng bước xác lập công hữu đối với tư liệu sản xuất chủ yếu.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -12801,11 +12801,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 24): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Giáo trình Chương 5 xác định giai cấp nông dân là chủ thể của quá trình phát triển, xây dựng nông thôn mới (tr. 181–182).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -13287,11 +13287,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 34): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Định nghĩa mô tả cộng đồng tộc người/dân tộc theo nghĩa hẹp; giáo trình Chương 6 nêu cộng đồng tộc người hình thành trong lịch sử, gắn kết bền vững bởi ý thức tự giác, ngôn ngữ và văn hóa.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -16388,33 +16388,33 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Ở các nước phương Tây, dân tộc ra đời vào khoảng...",
+      "content": "Theo giáo trình, ở phương Tây, dân tộc xuất hiện khi nào?",
       "options": [
         {
           "id": "A",
-          "text": "thế kỉ XI."
+          "text": "Khi phương thức sản xuất tư bản chủ nghĩa được xác lập thay thế phương thức sản xuất phong kiến."
         },
         {
           "id": "B",
-          "text": "thế kỉ XII."
+          "text": "Khi phương thức sản xuất phong kiến mới hình thành."
         },
         {
           "id": "C",
-          "text": "thế kỉ XIII."
+          "text": "Khi chế độ công xã nguyên thủy xuất hiện."
         },
         {
           "id": "D",
-          "text": "thế kỉ XV."
+          "text": "Khi chủ nghĩa xã hội được xác lập."
         }
       ],
       "correct_answer": [
-        "D"
+        "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH06, câu 63): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã thay mốc thế kỷ không được giáo trình nêu bằng điều kiện lịch sử được trình bày trực tiếp ở Chương 6, tr. 195–196.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -16532,33 +16532,33 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Sự phát triển của phương thức sản xuất châu Á, của chế độ sở hữu công cộng về ruộng đất là yếu tố quyết định nhất dẫn tới sự ra đời của các dân tộc ở...",
+      "content": "Theo giáo trình, dân tộc ở phương Đông được hình thành trên cơ sở nào?",
       "options": [
         {
           "id": "A",
-          "text": "phương Đông."
+          "text": "Một nền văn hóa, tâm lý dân tộc tương đối chín muồi và cộng đồng kinh tế đạt mức nhất định nhưng còn kém phát triển, phân tán."
         },
         {
           "id": "B",
-          "text": "khu vực Đông Bắc Á."
+          "text": "Phương thức sản xuất tư bản chủ nghĩa đã thay thế phương thức phong kiến."
         },
         {
           "id": "C",
-          "text": "khu vực Đông Nam Á."
+          "text": "Sự thống nhất hoàn toàn về ngôn ngữ viết và tôn giáo."
         },
         {
           "id": "D",
-          "text": "khu vực Tây Á."
+          "text": "Sự xuất hiện của nhà nước liên bang hiện đại."
         }
       ],
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH06, câu 66): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã thay mô tả 'phương thức sản xuất châu Á/chế độ sở hữu công cộng' vốn không được nêu trong đoạn giáo trình bằng mô tả chính xác về quá trình hình thành dân tộc phương Đông ở Chương 6, tr. 195–196.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -17265,7 +17265,7 @@
         },
         {
           "id": "C",
-          "text": "Sự độc lập về lựa chọn chế độ chính trị."
+          "text": "Tách ra thành lập một cộng đồng dân tộc độc lập, tự quyết định vận mệnh của mình."
         },
         {
           "id": "D",
@@ -17275,11 +17275,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH06, câu 81): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã sửa phương án C theo mô tả trực tiếp của giáo trình về xu hướng tách ra hình thành cộng đồng dân tộc độc lập và quyền tự quyết.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -18409,7 +18409,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Tháng 5/1946, trước khi sang Pháp, Chủ tịch Hồ Chí Minh đã dặn cụ Huỳnh Thúc Kháng “Dĩ bất biến, ứng vạn biến” - lấy điều không đổi ứng phó với vạn điều thay đổi để thực hiện điều không đổi. Điều không đổi được mà Chủ tịch Hồ Chí Minh nói đến ở đây là...",
+      "content": "Trong tư tưởng Hồ Chí Minh, nguyên tắc “dĩ bất biến” gắn với mục tiêu cốt lõi nào?",
       "options": [
         {
           "id": "A",
@@ -18417,7 +18417,7 @@
         },
         {
           "id": "B",
-          "text": "độc lập dân tộc và chủ nghĩa xã hội."
+          "text": "Độc lập dân tộc gắn liền với chủ nghĩa xã hội."
         },
         {
           "id": "C",
@@ -18431,11 +18431,12 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH06, câu 105): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã chuyển câu hỏi từ diễn giải quá hẹp về lời dặn năm 1946 sang luận điểm nhất quán trong tư tưởng Hồ Chí Minh: độc lập dân tộc gắn liền với chủ nghĩa xã hội.",
       "source_refs": [
-        "SRC004"
+        "SRC014",
+        "SRC015"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_OFFICIAL",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -21690,33 +21691,33 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Gia đình có ba thế hệ cùng chung sống dưới một mái nhà được gọi là…",
+      "content": "Theo giáo trình, gia đình truyền thống Việt Nam trước đây có thể có bao nhiêu thế hệ cùng chung sống dưới một mái nhà?",
       "options": [
         {
           "id": "A",
-          "text": "gia đình tập thể."
+          "text": "Hai thế hệ."
         },
         {
           "id": "B",
-          "text": "tứ đại đồng đường."
+          "text": "Chỉ ba thế hệ."
         },
         {
           "id": "C",
-          "text": "tam đại đồng đường."
+          "text": "Ba đến bốn thế hệ."
         },
         {
           "id": "D",
-          "text": "gia đình hạt nhân. 90 ĐÁP ÁN"
+          "text": "Năm thế hệ."
         }
       ],
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 58): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã sửa thuật ngữ dân gian không có trong giáo trình thành câu hỏi bám sát nội dung: gia đình truyền thống có thể có ba, bốn thế hệ cùng chung sống (Chương 7, tr. 263).",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
