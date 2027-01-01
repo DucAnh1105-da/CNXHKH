@@ -1,4 +1,4 @@
-import { loadState, saveState, defaultState, resetState, recordAttempt, setCompletedTopic, setCompletedVideo, setBookmark, updateSettings, topicStats, overallStats, exportData, importData, toggleItem } from "./store.js";
+import { loadState, saveState, defaultState, resetState, recordAttempt, setCompletedTopic, setCompletedVideo, setLastTheory, setBookmark, updateSettings, topicStats, overallStats, exportData, importData, toggleItem } from "./store.js";
 import { buildSession, gradeSession, selectAnswer, summarizeAttempt, filterQuestions, uniqueValues, shuffle, isCorrectItem } from "./quiz.js";
 
 const app = document.getElementById("view");
@@ -114,9 +114,12 @@ function viewDashboard() {
   const chapters = data.curriculum.chapters.map((c) => {
     const qs = chapterQuestions(c.id);
     const done = state.completedTopics.filter((t) => t.startsWith(`${c.id}:`)).length;
+    const savedTopic = state.lastTheory?.chapterId === c.id ? c.topics.find((t) => t.id === state.lastTheory.topicId) : null;
+    const nextTopic = savedTopic || c.topics.find((t) => !state.completedTopics.includes(`${c.id}:${t.id}`)) || c.topics[0];
+    const nextLabel = state.completedTopics.includes(`${c.id}:${nextTopic.id}`) ? "Ôn lại" : "Học tiếp";
     return `<div class="card">
       <div class="card-header"><div><h4>${esc(c.title)}</h4><div class="small muted">${qs.length} câu hỏi · ${c.topics.length} mục lý thuyết</div></div>
-      <a class="btn small" href="#/theory?chapter=${c.id}">Học tiếp</a></div>
+      <a class="btn small" href="#/theory?chapter=${c.id}&topic=${encodeURIComponent(nextTopic.id)}">${nextLabel}</a></div>
       <div class="small muted">${done}/${c.topics.length} mục đã hoàn thành</div>
       ${progressBar((done / Math.max(1, c.topics.length)) * 100)}
     </div>`;
@@ -148,8 +151,14 @@ function viewTheory(params) {
   const selected = chapter(requestedChapter) ? requestedChapter : chapters[0].id;
   const ch = chapter(selected);
   const queryParams = new URLSearchParams(location.hash.split("?")[1] || "");
-  const topicId = queryParams.get("topic") || ch.topics[0].id;
+  const savedTopic = state.lastTheory?.chapterId === selected ? ch.topics.find((t) => t.id === state.lastTheory.topicId) : null;
+  const firstIncomplete = ch.topics.find((t) => !state.completedTopics.includes(`${selected}:${t.id}`));
+  const topicId = queryParams.get("topic") || savedTopic?.id || firstIncomplete?.id || ch.topics[0].id;
   const topic = ch.topics.find((t) => t.id === topicId) || ch.topics[0];
+  if (state.lastTheory?.chapterId !== selected || state.lastTheory?.topicId !== topic.id) {
+    state = setLastTheory(state, selected, topic.id);
+    saveState(state);
+  }
   const theory = window.__theoryCache?.[selected] || null;
   if (!theory) {
     ensureTheory(selected).then(() => {
@@ -161,10 +170,22 @@ function viewTheory(params) {
   const search = queryParams.get("q") || "";
   const filter = (s) => !search || (s || "").toLowerCase().includes(search.toLowerCase());
 
-  const chaptersNav = chapters.map((c) => `<a class="toc ${c.id === selected ? "" : ""}" href="#/theory?chapter=${c.id}"><span>${esc(c.title)}</span><span class="idx">${c.topics.length} mục</span></a>`).join("");
+  const chaptersNav = chapters.map((c) => `<a class="toc ${c.id === selected ? "active" : ""}" href="#/theory?chapter=${c.id}"><span>${esc(c.title)}</span><span class="idx">${c.topics.length} mục</span></a>`).join("");
+  const topicNav = ch.topics.map((t, i) => {
+    const completed = state.completedTopics.includes(`${selected}:${t.id}`);
+    return `<a class="toc ${t.id === topic.id ? "active" : ""}" href="#/theory?chapter=${selected}&topic=${encodeURIComponent(t.id)}" aria-current="${t.id === topic.id ? "page" : "false"}"><span><span class="topic-index">${i + 1}.</span> ${esc(t.title)}</span><span class="idx">${completed ? "✓" : "○"}</span></a>`;
+  }).join("");
+  const topicIndex = ch.topics.findIndex((t) => t.id === topic.id);
+  const previousTopic = ch.topics[topicIndex - 1];
+  const nextTopic = ch.topics[topicIndex + 1];
+  const topicPager = `<div class="row between topic-pager">
+    <a class="btn small" href="#/theory?chapter=${selected}&topic=${encodeURIComponent(previousTopic?.id || topic.id)}" ${previousTopic ? "" : "aria-disabled=\"true\""}>${previousTopic ? "← Chủ đề trước" : "Đầu chương"}</a>
+    <span class="small muted">Chủ đề ${topicIndex + 1}/${ch.topics.length}</span>
+    <a class="btn small primary" href="#/theory?chapter=${selected}&topic=${encodeURIComponent(nextTopic?.id || topic.id)}" ${nextTopic ? "" : "aria-disabled=\"true\""}>${nextTopic ? "Chủ đề tiếp →" : "Hết chương"}</a>
+  </div>`;
 
   let body = `<div class="grid theory-layout" style="grid-template-columns:280px 1fr;gap:16px">
-    <div><div class="card"><h4>Chương</h4><div class="toc">${chaptersNav}</div></div></div>
+    <div><div class="card"><h4>Chương</h4><div class="toc">${chaptersNav}</div><h4 class="topic-nav-heading">Chủ đề trong chương</h4><div class="toc topic-nav">${topicNav}</div></div></div>
     <div>
       <div class="card">
         <div class="card-header"><div><h3>${esc(ch.title)}</h3><div class="small muted">${esc(ch.description)}</div></div>
@@ -178,8 +199,10 @@ function viewTheory(params) {
         <div class="card-header"><h4>${esc(topic.title)}</h4>
           <button class="btn small" data-action="complete-topic" data-chapter="${selected}" data-topic="${topic.id}">${done ? "Đã hoàn thành ✓" : "Đánh dấu hoàn thành"}</button>
         </div>
-        <p class="small muted">Video: ${topic.video_ids?.length ? topic.video_ids.map((id) => `<a href="#/videos?chapter=${selected}&video=${id}">${id}</a>`).join(" ") : "Chưa có video cho mục này"}.</p>
+        <p class="small muted">Bài giảng: ${topic.video_ids?.length ? topic.video_ids.map((id) => { const video = videoById(id); return video ? `<a href="#/videos?chapter=${selected}&video=${id}">${esc(video.title)}</a>` : ""; }).filter(Boolean).join(" · ") : "Chưa có video liên kết cho mục này"}.</p>
+        ${topicPager}
         ${theory ? theoryHTML(theory, topic, search) : `<div class="muted-center" style="padding:30px">Đang tải nội dung...</div>`}
+        ${topicPager}
       </div>
     </div>
   </div>`;
