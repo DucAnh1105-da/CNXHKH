@@ -104,11 +104,28 @@ Malformed stems/options were repaired for `CNXHKH_EXT_CH01_002`, `_004`, `_022`,
 
 After this pass, CH01 has 41 questions marked `VERIFIED_TEXTBOOK` and four marked `NEEDS_REVIEW` (45 total). The 33 newly checked items cite SRC008; pending items are not promoted merely because the imported source contains an answer key.
 
+
+### CH02 question-bank review (2027-01-01)
+
+The 63 CH02 questions previously marked `NEEDS_REVIEW` were reviewed against the K-2021 comparison copy (SRC008), especially the textbook's printed pp. 43–53 (core concept, definition and characteristics of the working class; general historical mission; economic, political-social, and cultural-ideological contents; objective and subjective conditions) and pp. 54–62 (modern working class and the Vietnamese working class). Sixty-one items were corrected/clarified and promoted to `VERIFIED_TEXTBOOK`; two remain pending.
+
+Key corrections:
+- Repaired the malformed `CNXHKH_EXT_CH02_011` stem/options by asking which term is not a synonym used by Marx and Engels; “giai cấp tư sản” is the correct exception.
+- Reframed `CNXHKH_EXT_CH02_028` to avoid an unsupported claim that worker numbers necessarily always increase; it now tests the textbook's statement that development in quantity must be linked to development in quality.
+- Rewrote `CNXHKH_EXT_CH02_033` to test exploitation through appropriation of surplus value rather than the ambiguous “direct/indirect” wording.
+- Reworked `CNXHKH_EXT_CH02_050` so its options test the textbook's combined explanation of the working class's revolutionary role, rather than claiming it is always at the forefront of every movement.
+- Corrected `CNXHKH_EXT_CH02_058`: the question now explicitly asks for the three principal characteristics enumerated in the textbook's section on working-class characteristics (printed p. 47).
+- Removed OCR page-number debris and spelling distortions, and rewrote explanations with printed page references.
+
+Two items remain `NEEDS_REVIEW`: `CNXHKH_EXT_CH02_014` (the general historical origins of the modern working class are not sufficiently established by the specific passage checked) and `CNXHKH_EXT_CH02_061` (the claim that seizing state power is unambiguously the first step is too schematic without a more precise source/context).
+
+After this pass, CH02 contains 72 questions: 70 marked `VERIFIED_TEXTBOOK` and two marked `NEEDS_REVIEW`. The review uses SRC008, a third-party mirror of the 2021 textbook; it has not been proven identical to the user's Drive PDF.
+
 ### Verification-status changes
 
 - Total active questions: **463**.
-- `VERIFIED_TEXTBOOK`: **139**.
-- `NEEDS_REVIEW`: **324**.
+- `VERIFIED_TEXTBOOK`: **200**.
+- `NEEDS_REVIEW`: **263**.
 - Fifteen corrected items without sufficient direct source verification were downgraded from `VERIFIED_TEXTBOOK` to `NEEDS_REVIEW` in the earlier pass rather than being represented as fully textbook-verified.
 - Forty-seven CH04 imported questions were individually checked against the K-2021 online comparison copy (SRC008); one CH04 item remains pending. This does not establish that the mirror is byte-identical to the user's Drive PDF.
 - The remaining imported questions have not all been individually answer-verified; their answer keys remain provisional and must not be treated as validated.
@@ -127,7 +144,7 @@ These checks validate data structure, **not the academic correctness of every an
 
 - **CH04:** the 48 previously pending imported questions were reviewed against the accessible K-2021 mirror. Forty-seven were corrected/annotated and promoted to `VERIFIED_TEXTBOOK`; one quotation-completion item (EXT_CH04_024) remains `NEEDS_REVIEW` because its exact wording was not confirmed in the textbook text. The chapter theory file itself still needs a separate full editorial pass, especially the Vietnamese rule-of-law-state section.
 - **CH01–CH07:** this is a targeted correction pass, not a line-by-line verification of every paragraph, formula, date, or assertion. The exact Drive PDF should be compared before declaring full edition-level verification.
-- **Question bank:** current inventory is 463 questions: 139 labelled `VERIFIED_TEXTBOOK` and 324 labelled `NEEDS_REVIEW`. The 106 include 47 CH04 items newly checked against SRC008; earlier inherited verification labels are not a blanket certification of every item.
+- **Question bank:** current inventory is 463 questions: 200 labelled `VERIFIED_TEXTBOOK` and 263 labelled `NEEDS_REVIEW`. The 106 include 47 CH04 items newly checked against SRC008; earlier inherited verification labels are not a blanket certification of every item.
 - **Videos:** previously identified curriculum/video mapping discrepancies (including VIDEO002 and CH06 records) remain outside this content correction. No video IDs or playlist order were changed.
 
 ## 5. Validation and deployment status
@@ -143,6 +160,6 @@ These checks validate data structure, **not the academic correctness of every an
 1. Obtain or verify the exact Drive PDF (or an official HCMUT/course source) to establish edition identity and page references.
 2. Complete a full editorial review of CH04 theory and resolve the remaining `CNXHKH_EXT_CH04_024` quotation item against a primary quotation source.
 3. Resolve the four remaining CH01 pending items (`CNXHKH_CH01_0009`, `CNXHKH_EXT_CH01_011`, `_031`, `_047`) against appropriate historical/primary sources.
-4. Audit the remaining 324 `NEEDS_REVIEW` questions individually; separately sample and revalidate inherited `VERIFIED_TEXTBOOK` entries. Do not bulk-promote statuses.
+4. Audit the remaining 263 `NEEDS_REVIEW` questions individually; separately sample and revalidate inherited `VERIFIED_TEXTBOOK` entries. Do not bulk-promote statuses.
 4. Run `npm run verify` in a repository checkout/CI environment and resolve any failures before merging.
 5. Audit video-to-topic associations without reordering the source playlist.
