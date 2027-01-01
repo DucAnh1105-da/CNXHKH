@@ -23,6 +23,17 @@ const topicKey = (qObj) => `${qObj.chapter_id}:${qObj.topic}`;
 const videoById = (id) => data.videos.find((v) => v.video_id === id);
 const byId = (id) => data.questions.find((x) => x.id === id);
 
+function applyTheme(theme) {
+  const activeTheme = theme === "dark" ? "dark" : "light";
+  document.body.dataset.theme = activeTheme;
+  document.documentElement.style.colorScheme = activeTheme;
+  const toggle = q("theme-toggle");
+  if (toggle) {
+    toggle.textContent = activeTheme === "dark" ? "Chế độ sáng" : "Chế độ tối";
+    toggle.setAttribute("aria-pressed", String(activeTheme === "dark"));
+  }
+}
+
 function toast(msg) {
   const t = q("toast");
   t.textContent = msg;
@@ -563,6 +574,13 @@ async function handleClick(e) {
   const action = el.dataset.action;
   try {
     switch (action) {
+      case "toggle-theme": {
+        const nextTheme = state.settings.theme === "dark" ? "light" : "dark";
+        state = updateSettings(state, { theme: nextTheme });
+        saveState(state);
+        applyTheme(nextTheme);
+        break;
+      }
       case "complete-topic": {
         state = setCompletedTopic(state, `${el.dataset.chapter}:${el.dataset.topic}`, !state.completedTopics.includes(`${el.dataset.chapter}:${el.dataset.topic}`));
         saveState(state);
@@ -773,7 +791,7 @@ async function handleClick(e) {
           examSize: Number(q("set-size").value) || 20,
         });
         saveState(state);
-        document.body.dataset.theme = state.settings.theme;
+        applyTheme(state.settings.theme);
         toast("Đã lưu cài đặt");
         route();
         break;
@@ -835,6 +853,13 @@ function bind() {
   document.addEventListener("change", (e) => { if (e.target.id === "p-chapter") fillTopics(); });
   document.addEventListener("change", (e) => {
     const t = e.target;
+    if (t.id === "set-theme") {
+      state = updateSettings(state, { theme: t.checked ? "dark" : "light" });
+      saveState(state);
+      applyTheme(state.settings.theme);
+      toast(t.checked ? "Đã bật chế độ tối" : "Đã bật chế độ sáng");
+      return;
+    }
     if (t.matches("[data-filter]")) {
       const key = t.dataset.filter;
       const value = key === "chapter_id" && t.value === "ALL" ? "" : t.value;
@@ -882,7 +907,7 @@ function bind() {
       fetch("data/sources.json").then((r) => r.json()),
     ]);
     data = { curriculum: cur, questions: qData.questions, videos: vData.videos, sources: sData.sources };
-    document.body.dataset.theme = state.settings.theme || "light";
+    applyTheme(state.settings.theme);
     bind();
     window.addEventListener("hashchange", route);
     route();

@@ -1,4 +1,5 @@
 :root {
+  color-scheme: light;
   --bg: #f6f7f9;
   --panel: #ffffff;
   --panel-2: #eef1f6;
@@ -14,6 +15,7 @@
   --radius: 14px;
 }
 body[data-theme="dark"] {
+  color-scheme: dark;
   --bg: #10161d;
   --panel: #17202a;
   --panel-2: #1e2935;
