@@ -181,3 +181,17 @@ These checks validate data structure, **not the academic correctness of every an
 4. Audit the remaining 263 `NEEDS_REVIEW` questions individually; separately sample and revalidate inherited `VERIFIED_TEXTBOOK` entries. Do not bulk-promote statuses.
 4. Run `npm run verify` in a repository checkout/CI environment and resolve any failures before merging.
 5. Audit video-to-topic associations without reordering the source playlist.
+
+
+### CH05 question-bank review (2027-01-01)
+
+The 51 CH05 questions carrying `NEEDS_REVIEW` were checked against the online K-2021 textbook mirror, Chapter 5 (printed pp. 165–194). Forty-two items were promoted to `VERIFIED_TEXTBOOK` after checking the definitions of social structure and class structure, the position of class structure, the three regularities of its transformation, the worker–peasant–intellectual alliance, the Vietnamese class structure, and the political/economic/cultural dimensions of the alliance. Nine remain pending because the claim is not established precisely enough by the checked passage, the item relies on a policy quotation outside the relevant textbook discussion, or the quotation/answer needs independent confirmation.
+
+Corrections in this pass:
+- Corrected `CNXHKH_EXT_CH05_047`: Lenin's quoted “special form of alliance” defines the dictatorship of the proletariat; answer changed from A (State) to B (Dictatorship of the proletariat), consistent with the textbook's printed p. 174.
+- Removed OCR page-number debris from options, including trailing 46–55 and “ĐÁP ÁN”.
+- Rewrote explanations of promoted items to identify the K-2021 Chapter 5 comparison and printed page range.
+
+Pending items: `CNXHKH_EXT_CH05_004`, `_009`, `_023`, `_024`, `_032`, `_033`, `_034`, `_036`, and `_050`. In particular, do not assume the broad claim about the peasantry becoming part of the working class, a specific rural-development policy formulation, or the garbled Lenin quotation is verified solely from the imported answer key.
+
+After this pass, CH05 has 59 questions: 50 `VERIFIED_TEXTBOOK` and 9 `NEEDS_REVIEW`. The global bank contains 463 questions: 242 `VERIFIED_TEXTBOOK` and 221 `NEEDS_REVIEW`. The textbook source is a third-party online mirror, not a verified download of the user's Google Drive PDF; see the provenance caveat in section 1.
