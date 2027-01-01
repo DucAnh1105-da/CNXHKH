@@ -4156,11 +4156,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH01, câu 31): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 2, tr. 51–52. Giáo trình gọi sứ mệnh lịch sử thế giới của giai cấp công nhân là phạm trù trung tâm, nguyên lý xuất phát của chủ nghĩa xã hội khoa học.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -7005,11 +7005,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH02, câu 61): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 2, tr. 65–66. Nội dung chính trị - xã hội của sứ mệnh công nhân bao gồm giành quyền lực về tay giai cấp công nhân và nhân dân lao động, thiết lập nhà nước kiểu mới.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -12061,7 +12061,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Lợi ích của các giai cấp, tầng lớp trong liên minh đó luôn được đảm bảo"
+          "text": "Bảo đảm hài hòa lợi ích chính đáng của các giai cấp, tầng lớp trong liên minh."
         },
         {
           "id": "B",
@@ -12079,11 +12079,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 9): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 5, tr. 188–189. Đã sửa phương án thành đúng luận điểm giáo trình về bảo đảm hài hòa lợi ích giữa các giai cấp, tầng lớp.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -12751,11 +12751,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 23): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 5, tr. 165–166. Cơ cấu xã hội - giai cấp được xác định qua các quan hệ sở hữu tư liệu sản xuất, tổ chức quản lý sản xuất và địa vị chính trị - xã hội.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -13368,7 +13368,7 @@
         },
         {
           "id": "B",
-          "text": "Cơ cấu xã hội - dân số."
+          "text": "Cơ cấu xã hội - dân cư."
         },
         {
           "id": "C",
@@ -13382,11 +13382,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 36): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 5, tr. 165–166. Đã chuẩn hóa thuật ngữ phương án theo phân loại cơ cấu xã hội trong giáo trình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -13958,11 +13958,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH05, câu 50): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 5, tr. 176–177. Câu trích dẫn của V.I. Lênin về liên minh các đại biểu khoa học, giai cấp vô sản và giới kỹ thuật được nêu trực tiếp; nhấn mạnh vai trò đội ngũ trí thức.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -14150,11 +14150,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH06, câu 5): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6, tr. 195–196. Giáo trình xác định vấn đề dân tộc và đoàn kết dân tộc là vấn đề chiến lược cơ bản, lâu dài, đồng thời cấp bách.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -14294,11 +14294,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH06, câu 8): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 3, tr. 97–98. Giáo trình nêu chủ nghĩa xã hội bảo đảm bình đẳng, đoàn kết giữa các dân tộc.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -14580,13 +14580,13 @@
         }
       ],
       "correct_answer": [
-        "C"
+        "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH06, câu 15): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6, tr. 199–200. Đã sửa đáp án từ bản nhập sai: giáo trình xác định cộng đồng ngôn ngữ là tiêu chí cơ bản để phân biệt các tộc người; ý thức tự giác tộc người là tiêu chí quan trọng nhất để phân định.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -15376,7 +15376,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Chọn phương án đùng nhất: Tôn giáo ra đời khi nào?",
+      "content": "Tính chất chính trị của tôn giáo chỉ xuất hiện khi nào?",
       "options": [
         {
           "id": "A",
@@ -15384,7 +15384,7 @@
         },
         {
           "id": "B",
-          "text": "Tôn giáo xuất hiện khi xã hội có sự phân chia giai cấp và Nhà nước ra đời 63"
+          "text": "Khi xã hội đã phân chia giai cấp, có sự khác biệt và đối kháng về lợi ích giai cấp."
         },
         {
           "id": "C",
@@ -15398,11 +15398,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH06, câu 34): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6, tr. 220–221. Đã sửa câu hỏi và phương án B theo giáo trình: tôn giáo chưa mang tính chính trị khi xã hội chưa có giai cấp; tính chính trị xuất hiện khi có phân chia giai cấp và đối kháng lợi ích.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -15905,7 +15905,7 @@
       "type": "SINGLE_CHOICE",
       "difficulty": "MEDIUM",
       "cognitive_level": "UNDERSTAND",
-      "content": "Nguyên nhân cơ bản nào làm cho tôn giáo mang tính chính trị?",
+      "content": "Một nguyên nhân khiến tôn giáo mang tính chính trị là gì?",
       "options": [
         {
           "id": "A",
@@ -15927,11 +15927,11 @@
       "correct_answer": [
         "A"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH06, câu 49): A. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6, tr. 221. Đã giới hạn câu hỏi thành một nguyên nhân cụ thể; giáo trình nêu việc giai cấp bóc lột, thống trị sử dụng tôn giáo phục vụ lợi ích giai cấp.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -16456,11 +16456,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH06, câu 64): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6, tr. 195–196. Đáp án phù hợp với mô tả trong giáo trình về dân tộc phương Tây hình thành cùng sự xác lập phương thức sản xuất tư bản chủ nghĩa thay thế phương thức phong kiến.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -16504,11 +16504,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH06, câu 65): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6, tr. 195–196. Đáp án phù hợp với mô tả trong giáo trình về dân tộc phương Tây hình thành cùng sự xác lập phương thức sản xuất tư bản chủ nghĩa thay thế phương thức phong kiến.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -16600,11 +16600,11 @@
       "correct_answer": [
         "C"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH06, câu 67): C. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6, tr. 195–196. Đáp án phù hợp với mô tả trong giáo trình về dân tộc phương Tây hình thành cùng sự xác lập phương thức sản xuất tư bản chủ nghĩa thay thế phương thức phong kiến.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -17466,11 +17466,11 @@
       "correct_answer": [
         "D"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH06, câu 85): D. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 6, tr. 202–203. Câu điền khuyết phản ánh hai xu hướng khách quan trong quá trình phát triển của chủ nghĩa tư bản về vấn đề dân tộc.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -21360,7 +21360,7 @@
         },
         {
           "id": "B",
-          "text": "Tăng thu nhập của cá nhân trong gia đình."
+          "text": "Thu nhập bằng tiền của gia đình tăng lên."
         },
         {
           "id": "C",
@@ -21374,11 +21374,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 51): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, tr. 263–264. Đã chuẩn hóa phương án B theo nội dung giáo trình: sự phát triển kinh tế hàng hóa làm tăng nguồn thu nhập bằng tiền của gia đình.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
@@ -21662,11 +21662,11 @@
       "correct_answer": [
         "B"
       ],
-      "explanation": "Đáp án theo ngân hàng nguồn (SRC004, chương CH07, câu 57): B. Câu hỏi chưa được đối chiếu Giáo trình CNXH khoa học (Bộ GD&ĐT, bản sửa chữa 2019) — cần xác minh.",
+      "explanation": "Đã đối chiếu Giáo trình Chủ nghĩa xã hội khoa học K-2021, Chương 7, tr. 263. Giáo trình nêu gia đình đơn còn gọi là gia đình hạt nhân.",
       "source_refs": [
-        "SRC004"
+        "SRC008"
       ],
-      "verification_status": "NEEDS_REVIEW",
+      "verification_status": "VERIFIED_TEXTBOOK",
       "tags": [
         "external",
         "nguồn:nganhang_450",
