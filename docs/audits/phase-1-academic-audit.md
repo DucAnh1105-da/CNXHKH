@@ -102,7 +102,7 @@ The 37 CH01 questions previously marked `NEEDS_REVIEW` were reviewed against the
 
 Malformed stems/options were repaired for `CNXHKH_EXT_CH01_002`, `_004`, `_022`, `_026`, `_027` and `_029`: these now ask clearly about the three great discoveries or the three theoretical antecedents. The answer key for `_029` was corrected to the third discovery (the historical mission of the working class); `_026` now lists all three theoretical antecedents rather than presenting only French utopian socialism as the full answer. OCR debris in several imported options was also removed.
 
-After this pass, CH01 has 39 questions marked `VERIFIED_TEXTBOOK` and four marked `NEEDS_REVIEW` (43 total). The 33 newly checked items cite SRC008; pending items are not promoted merely because the imported source contains an answer key.
+After this pass, CH01 has 41 questions marked `VERIFIED_TEXTBOOK` and four marked `NEEDS_REVIEW` (45 total). The 33 newly checked items cite SRC008; pending items are not promoted merely because the imported source contains an answer key.
 
 ### Verification-status changes
 
