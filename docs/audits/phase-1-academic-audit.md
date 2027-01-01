@@ -121,6 +121,24 @@ Two items remain `NEEDS_REVIEW`: `CNXHKH_EXT_CH02_014` (the general historical o
 
 After this pass, CH02 contains 72 questions: 70 marked `VERIFIED_TEXTBOOK` and two marked `NEEDS_REVIEW`. The review uses SRC008, a third-party mirror of the 2021 textbook; it has not been proven identical to the user's Drive PDF.
 
+
+### CH03 question-bank review (2027-01-01)
+
+All 40 CH03 items carrying `NEEDS_REVIEW` were inspected. This pass prioritised repairing damaged imported questions and replacing answer-key-only explanations with substantive reasoning. Thirty-five explanations were rewritten or materially improved; eight question stems/option sets were reconstructed where OCR or field-boundary corruption had made the question unclear. The answer keys were adjusted where the reconstructed question made the intended concept explicit, including the lower/higher stage distinction and Marx's statement on bourgeois property.
+
+Notable repairs:
+- `CNXHKH_EXT_CH03_002`: reconstructed the split stem/options and replaced the unsupported “state-management level” distractor set with a question about the material/economic basis distinguishing the lower and higher stages. This remains pending because the exact criterion should be checked against the assigned textbook wording.
+- `CNXHKH_EXT_CH03_003` and `_004`: separated the question stems from the options and distinguished distribution according to labour in the lower stage from distribution according to needs in the higher stage.
+- `CNXHKH_EXT_CH03_017` and `_033`: repaired damaged Marx quotation questions; `_033` now asks about the political transition period and its state form rather than placing the author's name in an answer option.
+- `CNXHKH_EXT_CH03_021`: repaired the quotation on abolishing bourgeois property; the correct concept is bourgeois property, not capitalism as a general label.
+- `CNXHKH_EXT_CH03_026`: cleaned the 2045 national-development target question and its options.
+- `CNXHKH_EXT_CH03_037`: repaired OCR corruption in the Lenin quotation and clarified the phrase about not passing through all stages of capitalist development.
+- Removed trailing page-number/OCR fragments from CH03 stems and options.
+
+All 40 questions remain `NEEDS_REVIEW` in this pass. The repository's currently registered comparison source SRC008 was not yet checked page-by-page for CH03, and SRC004 is an imported question bank rather than an authoritative answer source. The revised explanations are editorial rationales, not a claim that every item has been textually verified. In particular, questions about the exact criterion for distinguishing stages, the wording of Marx/Lenin quotations, the forms of transition, and the attribution of political slogans require direct textbook or primary-source confirmation before promotion.
+
+After this pass CH03 contains 47 questions: seven were already marked `VERIFIED_TEXTBOOK` before this pass and 40 remain `NEEDS_REVIEW`. The overall bank remains 463 questions: 200 `VERIFIED_TEXTBOOK` and 263 `NEEDS_REVIEW`; no status was promoted during this CH03 cleanup.
+
 ### Verification-status changes
 
 - Total active questions: **463**.
