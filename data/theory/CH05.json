@@ -8,89 +8,254 @@
       "Giải thích công hữu, động lực xã hội, bình đẳng",
       "Liên hệ với thực tiễn Việt Nam"
     ],
-    "main_concepts": ["Giai cấp", "Tầng lớp", "Cơ cấu xã hội - giai cấp", "Liên minh", "Công hữu"],
-    "arguments": ["Cơ cấu xã hội - giai cấp là loại hình cơ bản, có vị trí quyết định", "Liên minh rộng rãi là cơ sở của CNXH"],
-    "prerequisites": ["Chương 2, Chương 3"]
+    "main_concepts": [
+      "Giai cấp",
+      "Tầng lớp",
+      "Cơ cấu xã hội - giai cấp",
+      "Liên minh",
+      "Công hữu"
+    ],
+    "arguments": [
+      "Cơ cấu xã hội - giai cấp là loại hình cơ bản, có vị trí quyết định",
+      "Liên minh rộng rãi là cơ sở của CNXH"
+    ],
+    "prerequisites": [
+      "Chương 2, Chương 3"
+    ]
   },
   "topics": [
     {
       "id": "T1",
       "title": "Giai cấp, tầng lớp và cơ cấu xã hội - giai cấp",
-      "video_ids": ["VIDEO015", "VIDEO016"],
-      "sections": [
-        { "title": "Định nghĩa", "content": "Giai cấp là nhóm người có quan hệ sở hữu, quản lý, lao động về tư liệu sản xuất. Tầng lớp là nhóm có vị trí, nghề nghiệp, thu nhập, tri thức, phong cách sống tương đối thống nhất." },
-        { "title": "Cơ sở lý luận", "content": "Quan điểm giai cấp của chủ nghĩa Mác - Lênin; cơ cấu xã hội và các loại hình cơ cấu." },
-        { "title": "Bối cảnh lịch sử", "content": "Sự phát triển sản xuất, CNH-HĐH, kinh tế nhiều thành phần làm cơ cấu giai cấp - tầng lớp biến đổi." },
-        { "title": "Đặc điểm", "content": "Giai cấp gắn sở hữu; tầng lớp linh hoạt hơn; cơ cấu biến đổi theo quy luật." },
-        { "title": "Phân loại", "content": "Các giai cấp, tầng lớp: công nhân, nông dân, tiểu tư sản, trí thức, doanh nhân, thanh niên, phụ nữ..." },
-        { "title": "Luận điểm quan trọng", "content": "Cơ cấu xã hội - giai cấp là loại hình cơ bản, chi phối các loại hình cơ cấu khác." },
-        { "title": "Quan hệ khái niệm", "content": "Giai cấp, tầng lớp, nhóm xã hội và cơ cấu xã hội liên hệ chặt chẽ." },
-        { "title": "Ý nghĩa thực tiễn", "content": "Căn cứ xây dựng chính sách, an sinh, đào tạo, liên minh." },
-        { "title": "Ví dụ, ứng dụng", "content": "Cơ cấu lao động, tầng lớp trung lưu, lao động tự do, doanh nhân." },
-        { "title": "Lỗi thường gặp", "content": "Đồng nhất giai cấp với nghề nghiệp; coi cơ cấu cố định." }
+      "video_ids": [
+        "VIDEO015",
+        "VIDEO016"
       ],
-      "key_points": ["Giai cấp: quan hệ TLSX", "Tầng lớp: vị trí, nghề nghiệp, thu nhập, tri thức", "Cơ cấu - giai cấp là cơ bản"],
-      "common_mistakes": ["Giai cấp = nghề nghiệp", "Cơ cấu không thay đổi"],
+      "sections": [
+        {
+          "title": "Định nghĩa",
+          "content": "Theo quan điểm của chủ nghĩa Mác - Lênin, giai cấp là những tập đoàn người to lớn khác nhau về địa vị trong một hệ thống sản xuất xã hội nhất định trong lịch sử, về quan hệ đối với tư liệu sản xuất, về vai trò trong tổ chức lao động xã hội và về cách thức, quy mô hưởng thụ của cải xã hội. Các quan hệ này gắn với việc tập đoàn này có thể chiếm đoạt lao động của tập đoàn khác. Không định nghĩa giai cấp chỉ bằng nghề nghiệp hoặc thu nhập."
+        },
+        {
+          "title": "Cơ sở lý luận",
+          "content": "Quan điểm giai cấp của chủ nghĩa Mác - Lênin; cơ cấu xã hội và các loại hình cơ cấu."
+        },
+        {
+          "title": "Bối cảnh lịch sử",
+          "content": "Sự phát triển sản xuất, CNH-HĐH, kinh tế nhiều thành phần làm cơ cấu giai cấp - tầng lớp biến đổi."
+        },
+        {
+          "title": "Đặc điểm",
+          "content": "Giai cấp gắn sở hữu; tầng lớp linh hoạt hơn; cơ cấu biến đổi theo quy luật."
+        },
+        {
+          "title": "Phân loại",
+          "content": "Các giai cấp, tầng lớp: công nhân, nông dân, tiểu tư sản, trí thức, doanh nhân, thanh niên, phụ nữ..."
+        },
+        {
+          "title": "Luận điểm quan trọng",
+          "content": "Cơ cấu xã hội - giai cấp là loại hình cơ bản, chi phối các loại hình cơ cấu khác."
+        },
+        {
+          "title": "Quan hệ khái niệm",
+          "content": "Giai cấp, tầng lớp, nhóm xã hội và cơ cấu xã hội liên hệ chặt chẽ."
+        },
+        {
+          "title": "Ý nghĩa thực tiễn",
+          "content": "Căn cứ xây dựng chính sách, an sinh, đào tạo, liên minh."
+        },
+        {
+          "title": "Ví dụ, ứng dụng",
+          "content": "Cơ cấu lao động, tầng lớp trung lưu, lao động tự do, doanh nhân."
+        },
+        {
+          "title": "Lỗi thường gặp",
+          "content": "Đồng nhất giai cấp với nghề nghiệp; coi cơ cấu cố định."
+        }
+      ],
+      "key_points": [
+        "Giai cấp được xác định qua địa vị trong hệ thống sản xuất xã hội",
+        "Các tiêu chí: quan hệ TLSX, vai trò tổ chức lao động, cách thức và quy mô hưởng thụ",
+        "Không đồng nhất giai cấp với nghề nghiệp hay tầng lớp"
+      ],
+      "common_mistakes": [
+        "Giai cấp = nghề nghiệp",
+        "Cơ cấu không thay đổi"
+      ],
       "exam_notes": "Hay hỏi khái niệm, phân biệt, vai trò của cơ cấu xã hội - giai cấp."
     },
     {
       "id": "T2",
       "title": "Liên minh giai cấp, tầng lớp và trí thức",
-      "video_ids": ["VIDEO017"],
-      "sections": [
-        { "title": "Định nghĩa", "content": "Liên minh giai cấp, tầng lớp là sự thống nhất lợi ích và hợp tác giữa các giai cấp, tầng lớp nhằm thực hiện mục tiêu chung. Trí thức là đội ngũ lao động sáng tạo, tạo tri thức và giá trị." },
-        { "title": "Cơ sở lý luận", "content": "Lợi ích, quan hệ sản xuất, vai trò của trí thức trong phát triển tri thức và kinh tế tri thức." },
-        { "title": "Bối cảnh lịch sử", "content": "Công nghiệp hóa, kinh tế tri thức, hội nhập đòi hỏi liên minh rộng và phát triển trí thức." },
-        { "title": "Đặc điểm", "content": "Linh hoạt, rộng rãi, gắn lợi ích thiết thực; trí thức có vai trò sáng tạo, chuyển giao tri thức." },
-        { "title": "Phân loại", "content": "Theo lĩnh vực (chính trị, kinh tế, văn hoá), theo quy mô, theo đối tượng." },
-        { "title": "Luận điểm quan trọng", "content": "CCP là hạt nhân, nhưng liên minh thành công cần sự tham gia của nhiều tầng lớp." },
-        { "title": "Quan hệ khái niệm", "content": "Liên minh gắn với Nhà nước, pháp luật, đào tạo, an sinh." },
-        { "title": "Ý nghĩa thực tiễn", "content": "Tăng nguồn lực, đồng thuận, đổi mới, phát triển." },
-        { "title": "Ví dụ, ứng dụng", "content": "Liên minh công - nông - trí thức, hợp tác xã, đào tạo nghề, nghiên cứu - ứng dụng." },
-        { "title": "Lỗi thường gặp", "content": "Coi liên minh chỉ là công nhân - nông dân; xem nhẹ trí thức." }
+      "video_ids": [
+        "VIDEO017"
       ],
-      "key_points": ["Hạt nhân CCP + mở rộng", "Trí thức - lao động sáng tạo", "Liên minh gắn lợi ích"],
-      "common_mistakes": ["Bỏ qua trí thức", "Tuyệt đối hóa hạt nhân"],
+      "sections": [
+        {
+          "title": "Định nghĩa",
+          "content": "Liên minh giai cấp, tầng lớp là sự thống nhất lợi ích và hợp tác giữa các giai cấp, tầng lớp nhằm thực hiện mục tiêu chung. Trí thức là đội ngũ lao động sáng tạo, tạo tri thức và giá trị."
+        },
+        {
+          "title": "Cơ sở lý luận",
+          "content": "Lợi ích, quan hệ sản xuất, vai trò của trí thức trong phát triển tri thức và kinh tế tri thức."
+        },
+        {
+          "title": "Bối cảnh lịch sử",
+          "content": "Công nghiệp hóa, kinh tế tri thức, hội nhập đòi hỏi liên minh rộng và phát triển trí thức."
+        },
+        {
+          "title": "Đặc điểm",
+          "content": "Linh hoạt, rộng rãi, gắn lợi ích thiết thực; trí thức có vai trò sáng tạo, chuyển giao tri thức."
+        },
+        {
+          "title": "Phân loại",
+          "content": "Theo lĩnh vực (chính trị, kinh tế, văn hoá), theo quy mô, theo đối tượng."
+        },
+        {
+          "title": "Luận điểm quan trọng",
+          "content": "CCP là hạt nhân, nhưng liên minh thành công cần sự tham gia của nhiều tầng lớp."
+        },
+        {
+          "title": "Quan hệ khái niệm",
+          "content": "Liên minh gắn với Nhà nước, pháp luật, đào tạo, an sinh."
+        },
+        {
+          "title": "Ý nghĩa thực tiễn",
+          "content": "Tăng nguồn lực, đồng thuận, đổi mới, phát triển."
+        },
+        {
+          "title": "Ví dụ, ứng dụng",
+          "content": "Liên minh công - nông - trí thức, hợp tác xã, đào tạo nghề, nghiên cứu - ứng dụng."
+        },
+        {
+          "title": "Lỗi thường gặp",
+          "content": "Coi liên minh chỉ là công nhân - nông dân; xem nhẹ trí thức."
+        }
+      ],
+      "key_points": [
+        "Hạt nhân CCP + mở rộng",
+        "Trí thức - lao động sáng tạo",
+        "Liên minh gắn lợi ích"
+      ],
+      "common_mistakes": [
+        "Bỏ qua trí thức",
+        "Tuyệt đối hóa hạt nhân"
+      ],
       "exam_notes": "Hay hỏi vai trò liên minh, trí thức, cơ sở của liên minh."
     },
     {
       "id": "T3",
       "title": "Công hữu, động lực xã hội, bình đẳng và cơ cấu ở Việt Nam",
-      "video_ids": ["VIDEO018", "VIDEO020"],
-      "sections": [
-        { "title": "Định nghĩa", "content": "Công hữu là sở hữu của toàn dân/tập thể; động lực xã hội là lực lượng thúc đẩy phát triển; bình đẳng là bình đẳng về quyền, phẩm giá, cơ hội, kèm thưởng theo lao động." },
-        { "title": "Cơ sở lý luận", "content": "Quan hệ sản xuất, sở hữu, động lực lịch sử, bình đẳng và công bằng." },
-        { "title": "Bối cảnh lịch sử", "content": "Kinh tế thị trường định hướng XHCN, nhiều thành phần, phân phối theo lao động và hiệu quả." },
-        { "title": "Đặc điểm", "content": "Công hữu chủ yếu nhưng có tư nhân hợp pháp; động lực đa dạng; bình đẳng không phải bình quân tuyệt đối." },
-        { "title": "Phân loại", "content": "Sở hữu công/tư nhân; động lực vật chất - tinh thần; bình đẳng pháp lý/xã hội/hiệu quả." },
-        { "title": "Luận điểm quan trọng", "content": "Công hữu là sở hữu chủ yếu, quyền sở hữu tư nhân hợp pháp được bảo đảm." },
-        { "title": "Quan hệ khái niệm", "content": "Công hữu, động lực, bình đẳng gắn với quan hệ sản xuất và thể chế." },
-        { "title": "Ý nghĩa thực tiễn", "content": "Định hướng chính sách kinh tế, an sinh, thu hút vốn, bảo vệ lao động." },
-        { "title": "Ví dụ, ứng dụng", "content": "Sở hữu toàn dân về đất đai, doanh nghiệp nhà nước, khuyến khích tư nhân, thưởng theo lao động." },
-        { "title": "Lỗi thường gặp", "content": "Coi ‘chỉ công hữu’ hoặc ‘chỉ tư nhân’; bình đẳng là bình quân." }
+      "video_ids": [
+        "VIDEO018",
+        "VIDEO020"
       ],
-      "key_points": ["Công hữu chủ yếu + tư nhân hợp pháp", "Động lực đa dạng", "Bình đẳng kèm thưởng theo lao động"],
-      "common_mistakes": ["Một cực giáo điều", "Bình quân tuyệt đối"],
+      "sections": [
+        {
+          "title": "Định nghĩa",
+          "content": "Công hữu là sở hữu của toàn dân/tập thể; động lực xã hội là lực lượng thúc đẩy phát triển; bình đẳng là bình đẳng về quyền, phẩm giá, cơ hội, kèm thưởng theo lao động."
+        },
+        {
+          "title": "Cơ sở lý luận",
+          "content": "Quan hệ sản xuất, sở hữu, động lực lịch sử, bình đẳng và công bằng."
+        },
+        {
+          "title": "Bối cảnh lịch sử",
+          "content": "Kinh tế thị trường định hướng XHCN, nhiều thành phần, phân phối theo lao động và hiệu quả."
+        },
+        {
+          "title": "Đặc điểm",
+          "content": "Trong thời kỳ quá độ ở Việt Nam tồn tại nhiều hình thức sở hữu và nhiều thành phần kinh tế; kinh tế nhà nước, kinh tế tập thể, kinh tế tư nhân và các khu vực khác cùng tồn tại, phát triển theo pháp luật. Không khẳng định cơ cấu sở hữu hiện hành chỉ bằng công thức 'công hữu chủ yếu' nếu không nêu rõ phạm vi lý luận, thời kỳ và căn cứ văn kiện."
+        },
+        {
+          "title": "Phân loại",
+          "content": "Sở hữu công/tư nhân; động lực vật chất - tinh thần; bình đẳng pháp lý/xã hội/hiệu quả."
+        },
+        {
+          "title": "Luận điểm quan trọng",
+          "content": "Cần phân biệt mục tiêu, đặc trưng lý luận của CNXH với cơ cấu sở hữu thực tế trong thời kỳ quá độ. Chính sách phát triển kinh tế Việt Nam thừa nhận nhiều hình thức sở hữu, nhiều thành phần kinh tế; đánh giá vai trò từng khu vực phải dựa trên văn kiện và bối cảnh thời điểm cụ thể."
+        },
+        {
+          "title": "Quan hệ khái niệm",
+          "content": "Công hữu, động lực, bình đẳng gắn với quan hệ sản xuất và thể chế."
+        },
+        {
+          "title": "Ý nghĩa thực tiễn",
+          "content": "Định hướng chính sách kinh tế, an sinh, thu hút vốn, bảo vệ lao động."
+        },
+        {
+          "title": "Ví dụ, ứng dụng",
+          "content": "Sở hữu toàn dân về đất đai, doanh nghiệp nhà nước, khuyến khích tư nhân, thưởng theo lao động."
+        },
+        {
+          "title": "Lỗi thường gặp",
+          "content": "Coi ‘chỉ công hữu’ hoặc ‘chỉ tư nhân’; bình đẳng là bình quân."
+        }
+      ],
+      "key_points": [
+        "Nhiều hình thức sở hữu, nhiều thành phần kinh tế trong thời kỳ quá độ",
+        "Phân biệt mô hình lý luận với thực tiễn Việt Nam",
+        "Bình đẳng không đồng nghĩa với bình quân"
+      ],
+      "common_mistakes": [
+        "Một cực giáo điều",
+        "Bình quân tuyệt đối"
+      ],
       "exam_notes": "Hay hỏi công hữu, động lực, bình đẳng, thực tiễn VN."
     }
   ],
-  "chapter_summary": "Giai cấp gắn quan hệ TLSX; tầng lớp gắn vị trí, nghề nghiệp, thu nhập, tri thức. Cơ cấu xã hội - giai cấp là loại hình cơ bản. Liên minh rộng rãi và trí thức là lực lượng quan trọng; công hữu chủ yếu, động lực đa dạng, bình đẳng kèm thưởng theo lao động.",
+  "chapter_summary": "Cơ cấu xã hội - giai cấp phản ánh địa vị và quan hệ của các tập đoàn người trong hệ thống sản xuất; đây là loại hình cơ cấu xã hội có vị trí quan trọng. Liên minh công nhân - nông dân - trí thức là nền tảng chính trị - xã hội quan trọng trong thời kỳ quá độ. Việt Nam có cơ cấu kinh tế nhiều hình thức sở hữu, nhiều thành phần kinh tế; cần phân biệt lý luận CNXH với thực tiễn chuyển đổi.",
   "key_concept_table": [
-    { "term": "Giai cấp", "definition": "Nhóm gắn quan hệ sở hữu, quản lý, lao động về TLSX" },
-    { "term": "Tầng lớp", "definition": "Nhóm gắn vị trí, nghề nghiệp, thu nhập, tri thức" },
-    { "term": "Liên minh", "definition": "Thống nhất lợi ích, hợp tác giữa các giai cấp, tầng lớp" },
-    { "term": "Công hữu", "definition": "Sở hữu của toàn dân/tập thể, là sở hữu chủ yếu" }
+    {
+      "term": "Giai cấp",
+      "definition": "Tập đoàn người khác nhau về địa vị trong hệ thống sản xuất, quan hệ với TLSX, vai trò tổ chức lao động và cách thức, quy mô hưởng thụ của cải xã hội."
+    },
+    {
+      "term": "Tầng lớp",
+      "definition": "Nhóm gắn vị trí, nghề nghiệp, thu nhập, tri thức"
+    },
+    {
+      "term": "Liên minh",
+      "definition": "Thống nhất lợi ích, hợp tác giữa các giai cấp, tầng lớp"
+    },
+    {
+      "term": "Công hữu",
+      "definition": "Hình thức sở hữu chung của toàn dân hoặc tập thể; cần đặt trong bối cảnh lý luận và thời kỳ lịch sử cụ thể, không đồng nhất với toàn bộ cơ cấu sở hữu hiện hành."
+    }
   ],
   "timeline": [
-    { "year": "1945", "event": "Nhà nước Việt Nam Dân chủ Cộng sản, tái tổ chức xã hội" },
-    { "year": "1986", "event": "Đổi mới, kinh tế nhiều thành phần" },
-    { "year": "2013", "event": "Hiến pháp, bảo đảm quyền sở hữu hợp pháp" },
-    { "year": "2020", "event": "Cơ cấu lại kinh tế, phát triển kinh tế số" }
+    {
+      "year": "1945",
+      "event": "Nhà nước Việt Nam Dân chủ Cộng sản, tái tổ chức xã hội"
+    },
+    {
+      "year": "1986",
+      "event": "Đổi mới, kinh tế nhiều thành phần"
+    },
+    {
+      "year": "2013",
+      "event": "Hiến pháp, bảo đảm quyền sở hữu hợp pháp"
+    },
+    {
+      "year": "2020",
+      "event": "Cơ cấu lại kinh tế, phát triển kinh tế số"
+    }
   ],
   "exam_prep": {
-    "facts": ["Giai cấp ≠ tầng lớp", "Cơ cấu - giai cấp là cơ bản"],
-    "distinctions": ["Công hữu ≠ chỉ công hữu", "Bình đẳng ≠ bình quân"],
-    "traps": ["Đồng nhất giai cấp với nghề", "Coi cơ cấu cố định"]
+    "facts": [
+      "Giai cấp ≠ tầng lớp",
+      "Cơ cấu - giai cấp là cơ bản"
+    ],
+    "distinctions": [
+      "Công hữu ≠ chỉ công hữu",
+      "Bình đẳng ≠ bình quân"
+    ],
+    "traps": [
+      "Đồng nhất giai cấp với nghề",
+      "Coi cơ cấu cố định"
+    ]
   },
-  "sources": ["SRC001"]
+  "sources": [
+    "SRC001"
+  ]
 }

@@ -60,7 +60,7 @@ test("real data: every type is present and every correct answer exists", () => {
   }
 });
 
-test("integration: original 74 preserved, 389 external valid, 16 repair, 150 pending separate", () => {
+test("integration: original 74 preserved, 389 external audited, 16 repair, 150 pending separate", () => {
   const backup = JSON.parse(fs.readFileSync(new URL("../data/external/questions_before_external.json", import.meta.url), "utf8"));
   const oldIds = new Set(backup.questions.map((q) => q.id));
   for (const id of oldIds) assert.ok(byId.has(id), `missing original question ${id}`);
@@ -74,7 +74,8 @@ test("integration: original 74 preserved, 389 external valid, 16 repair, 150 pen
   const external = qs.filter((q) => q.source_meta && q.source_meta.file === "nganhang_450.pdf");
   assert.equal(external.length, 389);
   for (const q of external) {
-    assert.equal(q.verification_status, "NEEDS_REVIEW");
+    assert.ok(["VERIFIED_TEXTBOOK", "VERIFIED_MULTI_SOURCE", "VERIFIED_OFFICIAL"].includes(q.verification_status), `${q.id}: imported question has not completed source verification`);
+    assert.ok(q.source_refs?.length, `${q.id}: missing verification source`);
     assert.ok(q.correct_answer.length >= 1, `${q.id}: missing answer`);
     for (const a of q.correct_answer) assert.ok(q.options.some((o) => o.id === a), `${q.id}: answer missing`);
   }

@@ -63,6 +63,222 @@
       "url": "https://chinhphu.vn/hien-phap-nam-2013/chuong-ii-quyen-con-nguoi-quyen-va-nghia-vu-co-ban-cua-cong-dan-10053009",
       "reliability": "HIGH",
       "notes": "Nguồn pháp lý đối chiếu quyền tự do tín ngưỡng, tôn giáo; các tôn giáo bình đẳng trước pháp luật và trách nhiệm tôn trọng, bảo hộ của Nhà nước."
+    },
+    {
+      "id": "SRC008",
+      "title": "Giáo trình Chủ nghĩa xã hội khoa học (Bộ Giáo dục và Đào tạo, Nhà xuất bản Chính trị quốc gia Sự thật, 2021; bản trực tuyến dùng để đối chiếu)",
+      "type": "textbook_mirror",
+      "author": "Bộ Giáo dục và Đào tạo",
+      "url": "https://www.scribd.com/document/1055911497/Giao-Trinh-Ch%E1%BB%A7-Ngh%C4%A9a-X%C3%A3-H%E1%BB%99i-Khoa-H%E1%BB%8Dc-K-2021",
+      "reliability": "MEDIUM",
+      "notes": "Bản trực tuyến mang tiêu đề và thông tin xuất bản K-2021, ISBN 978-604-57-6586-9; dùng để đối chiếu Chương 4, tr.107–124 và tr.149–156. Đây là bản sao do bên thứ ba đăng tải, không phải tệp PDF Drive do người dùng cung cấp; chưa xác minh đồng nhất byte với tệp Drive. Vì vậy, các câu được đánh dấu VERIFIED_TEXTBOOK là đã đối chiếu với bản K-2021 trực tuyến này, còn việc xác nhận đúng tệp Drive vẫn là giới hạn nguồn. Chapter 5 (printed pp. 165–194) was also checked in the same titled K-2021 online mirror; see the CH05 audit section. The mirror's Scribd document ID used for Chapter 5 is 617276795, while the registered source link remains the earlier K-2021 mirror record; both are third-party uploads and neither proves identity with the user's Drive PDF. For Chapter 6, an additional mirror with the same K-2021 title and ISBN was consulted: https://www.scribd.com/document/917847993/Giao-Trinh-Ch%E1%BB%A7-Ngh%C4%A9a-X%C3%A3-H%E1%BB%99i-Khoa-H%E1%BB%8Dc-K-2021 (printed pp. 195–237). This remains a third-party upload, not the user's verified Drive file. Chapter 7 was checked against the same titled K-2021 third-party mirror, printed pp. 239–262; source is not confirmed identical to the user's Drive PDF."
+    },
+    {
+      "id": "SRC009",
+      "title": "Quyết định 629/QĐ-TTg – Chiến lược phát triển gia đình Việt Nam đến năm 2020, tầm nhìn 2030",
+      "type": "official_policy",
+      "author": "Thủ tướng Chính phủ",
+      "url": "https://chinhphu.vn/default.aspx?docid=159628&pageid=27160",
+      "reliability": "HIGH",
+      "notes": "Nguồn chính thức để xác minh mục tiêu chung của Chiến lược: gia đình Việt Nam no ấm, tiến bộ, hạnh phúc, là tổ ấm và tế bào lành mạnh của xã hội."
+    },
+    {
+      "id": "SRC010",
+      "title": "Báo cáo chính trị tại Đại hội đại biểu toàn quốc lần thứ XII của Đảng",
+      "type": "official_party_document",
+      "author": "Ban Chấp hành Trung ương Đảng khóa XI",
+      "url": "https://daihoidangtoanquoc.vn/bao-cao-chinh-tri-cua-ban-chap-hanh-trung-uong-dang-khoa-xi-tai-dai-hoi-dai-bieu-toan-quoc-lan-thu-xii-cua-dang-post1582.html",
+      "reliability": "HIGH",
+      "notes": "Nguồn chính thức cho luận điểm Đại hội XII: phát huy giá trị truyền thống tốt đẹp, xây dựng gia đình no ấm, tiến bộ, hạnh phúc, văn minh."
+    },
+    {
+      "id": "SRC011",
+      "title": "Quyết định 72/2001/QĐ-TTg về Ngày Gia đình Việt Nam",
+      "type": "legal_document",
+      "author": "Thủ tướng Chính phủ",
+      "url": "https://vanban.chinhphu.vn/default.aspx?docid=8912&pageid=27160",
+      "reliability": "HIGH",
+      "notes": "Điều 1 quy định ngày 28 tháng 6 hằng năm là Ngày Gia đình Việt Nam."
+    },
+    {
+      "id": "SRC012",
+      "title": "Luật Hôn nhân và gia đình số 52/2014/QH13",
+      "type": "legal_document",
+      "author": "Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+      "url": "https://congbao.chinhphu.vn/van-ban/luat-so-52-2014-qh13-6127.htm",
+      "reliability": "HIGH",
+      "notes": "Luật ban hành năm 2014, có hiệu lực từ 01/01/2015; Luật số 22/2000/QH10 hết hiệu lực từ thời điểm đó."
+    },
+    {
+      "id": "SRC013",
+      "title": "Luật Phòng, chống bạo lực gia đình số 13/2022/QH15",
+      "type": "legal_document",
+      "author": "Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+      "url": "https://vanban.chinhphu.vn/?classid=1&docid=207711&pageid=27160",
+      "reliability": "HIGH",
+      "notes": "Luật ban hành ngày 14/11/2022, có hiệu lực từ ngày 01/07/2023; thay thế luật năm 2007."
+    },
+    {
+      "id": "SRC014",
+      "title": "Tư tưởng Hồ Chí Minh về độc lập dân tộc gắn liền với chủ nghĩa xã hội",
+      "type": "official_research",
+      "author": "Cổng thông tin Hồ Chí Minh",
+      "url": "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/noi-dung-tu-tuong-dao-duc/tu-tuong-ho-chi-minh-ve-doc-lap-dan-toc-gan-lien-voi-chu-nghia-xa-hoi-23",
+      "reliability": "HIGH",
+      "notes": "Nguồn chính thức về con đường giải phóng dân tộc theo cách mạng vô sản, độc lập dân tộc gắn liền với chủ nghĩa xã hội và nội dung giải phóng con người."
+    },
+    {
+      "id": "SRC015",
+      "title": "Chủ tịch Hồ Chí Minh: Tự do cho đồng bào tôi, độc lập cho Tổ quốc tôi",
+      "type": "official_museum_source",
+      "author": "Bảo tàng Hồ Chí Minh",
+      "url": "https://baotanghochiminh.vn/chu-tich-ho-chi-minh-tu-do-cho-dong-bao-toi-doc-lap-cho-to-quoc-toi.htm",
+      "reliability": "HIGH",
+      "notes": "Nguồn bảo tàng trích dẫn chính xác câu nói và dẫn chiếu Hồ Chí Minh: Biên niên tiểu sử, tập 1, trang 112."
+    },
+    {
+      "id": "SRC016",
+      "title": "Di sản Hồ Chí Minh trong thời đại ngày nay – tư tưởng về đoàn kết dân tộc",
+      "type": "official_party_archive",
+      "author": "Cổng Tư liệu - Văn kiện Đảng Cộng sản Việt Nam",
+      "url": "https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/book/sach-chinh-tri/di-san-ho-chi-minh-trong-thoi-dai-ngay-nay-ky-yeu-hoi-thao-khoa-hoc-quoc-te-ky-niem-120-nam-ngay-sinh-chu-265",
+      "reliability": "HIGH",
+      "notes": "Nguồn học thuật trên cổng tư liệu Đảng ghi rõ người dân tộc lớn dễ mắc bệnh kiêu ngạo, cán bộ và nhân dân địa phương có thể tự ti vì là dân tộc nhỏ."
+    },
+    {
+      "id": "SRC017",
+      "title": "Thông cáo báo chí kết quả sơ bộ Tổng điều tra Dân số và Nhà ở năm 2019",
+      "type": "official_statistics",
+      "author": "Tổng cục Thống kê Việt Nam",
+      "url": "https://www.gso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/10/thong-cao-bao-chi-ket-qua-so-bo-tong-dieu-tra-dan-so-va-nha-o-nam-2019/",
+      "reliability": "HIGH",
+      "notes": "Nguồn thống kê chính thức: người dân tộc Kinh chiếm 85,3%, người thuộc các dân tộc khác chiếm 14,7% tổng dân số."
+    },
+    {
+      "id": "SRC018",
+      "title": "Critique of the Gotha Programme – Karl Marx",
+      "type": "primary_text",
+      "author": "Karl Marx",
+      "url": "https://www.marxists.org/archive/marx/works/1875/gotha/ch01.htm",
+      "reliability": "HIGH",
+      "notes": "Văn bản gốc về giai đoạn thấp/cao của xã hội cộng sản; nhấn mạnh sự phụ thuộc của quyền phân phối vào cơ cấu kinh tế và trình độ phát triển văn hóa, cũng như điều kiện lực lượng sản xuất ở giai đoạn cao."
+    },
+    {
+      "id": "SRC019",
+      "title": "Chủ tịch Hồ Chí Minh với sự nghiệp độc lập dân tộc và thống nhất Tổ quốc",
+      "type": "official_party_archive",
+      "author": "Cổng Tư liệu - Văn kiện Đảng Cộng sản Việt Nam",
+      "url": "https://tulieuvankien.dangcongsan.vn/c-mac-angghen-lenin-ho-chi-minh/ho-chi-minh/nghien-cuu-hoc-tap-tu-tuong/chu-tich-ho-chi-minh-voi-su-nghiep-doc-lap-dan-toc-dan-toc-va-thong-nhat-to-quoc-2548",
+      "reliability": "HIGH",
+      "notes": "Nguồn chính thức nêu Hồ Chí Minh bỏ phiếu tán thành Quốc tế III (Quốc tế Cộng sản) do V.I. Lenin sáng lập."
+    },
+    {
+      "id": "SRC020",
+      "title": "Our Revolution Cannot Sell Out Or Surrender – Fidel Castro, 26 July 1993",
+      "type": "speech_transcript",
+      "author": "Fidel Castro; Granma International transcript reproduced by Marxists Internet Archive",
+      "url": "https://www.marxists.org/history/etol/newspape/independent-politics/n04-fall-1993-indpol.pdf",
+      "reliability": "MEDIUM",
+      "notes": "Bài phát biểu có câu tiếng Anh “socialism or death”; dùng kết hợp với bản ghi hình AP Archive để đối chiếu cách diễn đạt và tác giả."
+    },
+    {
+      "id": "SRC021",
+      "title": "AP Archive – Fidel Castro says “Socialism or death”",
+      "type": "archival_video",
+      "author": "Associated Press Archive",
+      "url": "https://www.youtube.com/watch?v=ZJ3n8FvxY5U",
+      "reliability": "HIGH",
+      "notes": "Bản ghi hình có phát biểu tiếng Tây Ban Nha “Socialismo o muerte”; đối chiếu với bản dịch tiếng Anh trong bản ghi phát biểu."
+    },
+    {
+      "id": "SRC022",
+      "title": "Tư tưởng Hồ Chí Minh về bản chất nhà nước dân chủ của nhân dân, do nhân dân, vì nhân dân",
+      "type": "official_military_source",
+      "author": "Cổng thông tin điện tử Bộ Quốc phòng",
+      "url": "https://btllang.mod.gov.vn/tin-tuc/tin-tong-hop/11102-tu-tuong-ho-chi-minh-ve-ban-chat-nha-nuoc-dan-chu-cua-nhan-dan-do-nhan-dan-vi-nhan-dan.html?showall=1",
+      "reliability": "HIGH",
+      "notes": "Dẫn lại bài “Đạo đức công dân” của Hồ Chí Minh, có nguyên văn câu về quyền lợi làm chủ và nghĩa vụ làm tròn bổn phận công dân."
+    },
+    {
+      "id": "SRC023",
+      "title": "Gracchus Babeuf and the Conspiracy of the Equals",
+      "type": "historical_research",
+      "author": "Marxists Internet Archive; based on Philippe Buonarroti",
+      "url": "https://www.marxists.org/history/france/revolution/conspiracy-equals/",
+      "reliability": "MEDIUM",
+      "notes": "Mô tả Babeuf và phong trào Bình đẳng: mục tiêu khởi nghĩa quần chúng bình dân và thiết lập một nền chuyên chính cách mạng trong giai đoạn chuyển tiếp; đối chiếu với nghiên cứu lịch sử của Đại học Sheffield."
+    },
+    {
+      "id": "SRC024",
+      "title": "The first industrial crisis of 1825",
+      "type": "economic_history",
+      "author": "International Monetary Fund; Open University; Economics Institute of the USSR",
+      "url": "https://www.openstax.marxists.info/subject/economy/authors/pe/pe-ch17.htm",
+      "reliability": "HIGH",
+      "notes": "Nguồn lịch sử kinh tế nêu cuộc khủng hoảng công nghiệp đầu tiên bao trùm toàn bộ nền kinh tế Anh bùng nổ năm 1825; đối chiếu với IMF và Open University."
+    },
+    {
+      "id": "SRC025",
+      "title": "Về hệ thống khái niệm cơ bản trong nghiên cứu biến đổi cơ cấu xã hội ở Việt Nam hiện nay",
+      "type": "official_academic",
+      "author": "Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam",
+      "url": "https://m.mattran.org.vn/hoi-dong-tu-van/ve-he-thong-khai-niem-co-ban-trong-nghien-cuu-bien-doi-co-cau-xa-hoi-o-viet-nam-hien-nay-9522.html",
+      "reliability": "HIGH",
+      "notes": "Định nghĩa cơ cấu xã hội - nghề nghiệp là hệ quả của phát triển sản xuất, ngành nghề và phân công lao động xã hội."
+    },
+    {
+      "id": "SRC026",
+      "title": "Pháp lệnh số 21/2004/PL-UBTVQH11 về tín ngưỡng, tôn giáo",
+      "type": "legal_document",
+      "author": "Ủy ban Thường vụ Quốc hội",
+      "url": "https://chinhphu.vn/default.aspx?docid=80644&pageid=27160",
+      "reliability": "HIGH",
+      "notes": "Định nghĩa tổ chức tôn giáo là tập hợp người cùng tin theo hệ thống giáo lý, giáo luật, lễ nghi và tổ chức theo cơ cấu nhất định."
+    },
+    {
+      "id": "SRC027",
+      "title": "The Origin of the Family, Private Property and the State",
+      "type": "primary_text",
+      "author": "Friedrich Engels",
+      "url": "https://www.gutenberg.org/cache/epub/33111/pg33111-images.html",
+      "reliability": "HIGH",
+      "notes": "Văn bản kinh điển được dùng để đối chiếu các hình thức gia đình huyết tộc, Punaluan, dòng dõi theo mẹ và sự chuyển biến sang gia đình một vợ một chồng. Đây là nguồn bổ trợ ngoài phạm vi trình bày trực tiếp của Chương 7 giáo trình K-2021."
+    },
+    {
+      "id": "SRC028",
+      "title": "Questions and Answers – 2019 Population and Housing Census",
+      "type": "official_statistics",
+      "author": "Tổng cục Thống kê Việt Nam",
+      "url": "https://datacollection.nso.gov.vn/tongcucthongke/questions-and-answers-2019-population-and-housing-census",
+      "reliability": "HIGH",
+      "notes": "Định nghĩa đơn vị hộ trong Tổng điều tra dân số: có thể là một người hoặc nhóm người ăn ở cùng nhau, không nhất thiết có quan hệ huyết thống."
+    },
+    {
+      "id": "SRC029",
+      "title": "Nationalism and Ethnicity: North America",
+      "type": "academic_reference",
+      "author": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/nationalism-and-ethnicity-north-america",
+      "reliability": "MEDIUM",
+      "notes": "Phân tích nguồn gốc thuộc địa - di cư của các quốc gia Bắc Mỹ và đặc điểm chủ nghĩa dân tộc công dân thay vì dựa chủ yếu trên quan hệ huyết thống/tộc người."
+    },
+    {
+      "id": "SRC030",
+      "title": "History – Vietnam Fundamentals",
+      "type": "official_government_history",
+      "author": "Invest Vietnam / Government of Viet Nam",
+      "url": "https://investvietnam.gov.vn/en/vietnam-fundamentals.nd/history.html",
+      "reliability": "HIGH",
+      "notes": "Nguồn chính thức tóm lược sự hình thành nhà nước Việt Nam sớm, nền nông nghiệp lúa nước, văn hóa làng xã và đấu tranh chống xâm lược."
+    },
+    {
+      "id": "SRC031",
+      "title": "Values of Vietnamese culture seen from perspectives of values of countries, regions and ethnicities",
+      "type": "official_party_research",
+      "author": "Communist Review",
+      "url": "https://en.tapchicongsan.org.vn/web/english/culture-society/-/asset_publisher/nI7yCFQ01T3T/content/values-of-vietnamese-culture-seen-from-perspectives-of-values-of-countries-regions-and-ethnicities",
+      "reliability": "HIGH",
+      "notes": "Nêu lòng yêu nước là thành tố hàng đầu trong hệ giá trị quốc gia Việt Nam và là giá trị chung của nhiều cộng đồng."
     }
   ]
 }
